@@ -1,14 +1,12 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796096477 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796183705 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
 *.1l.my.games IN CNAME .
 2performant.com IN CNAME .
 *.2performant.com IN CNAME .
-4patientcare-cdn.exponea.com IN CNAME .
-*.4patientcare-cdn.exponea.com IN CNAME .
 7eer.net IN CNAME .
 *.7eer.net IN CNAME .
 a.partner-versicherung.de IN CNAME .
@@ -401,14 +399,22 @@ app.us.adjust.com IN CNAME .
 *.app.us.adjust.com IN CNAME .
 app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
+app1a.outreach.io IN CNAME .
+*.app1a.outreach.io IN CNAME .
+app1b.outreach.io IN CNAME .
+*.app1b.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
 *.app1c.outreach.io IN CNAME .
 app1e.gateway.portal.outreach.io IN CNAME .
 *.app1e.gateway.portal.outreach.io IN CNAME .
+app1e.outreach.io IN CNAME .
+*.app1e.outreach.io IN CNAME .
 app1f.gateway.portal.outreach.io IN CNAME .
 *.app1f.gateway.portal.outreach.io IN CNAME .
+app1f.outreach.io IN CNAME .
+*.app1f.outreach.io IN CNAME .
 app2.salesmanago.pl IN CNAME .
 *.app2.salesmanago.pl IN CNAME .
 app2a.gateway.portal.outreach.io IN CNAME .
@@ -417,6 +423,8 @@ app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
 app2c.gateway.portal.outreach.io IN CNAME .
 *.app2c.gateway.portal.outreach.io IN CNAME .
+app2c.outreach.io IN CNAME .
+*.app2c.outreach.io IN CNAME .
 app3.salesmanago.pl IN CNAME .
 *.app3.salesmanago.pl IN CNAME .
 arttrk.com IN CNAME .
@@ -493,8 +501,6 @@ c2-sandbox.piano.io IN CNAME .
 *.c2-sandbox.piano.io IN CNAME .
 c2.piano.io IN CNAME .
 *.c2.piano.io IN CNAME .
-c2000.dotomi.com IN CNAME .
-*.c2000.dotomi.com IN CNAME .
 c2827.dotomi.com IN CNAME .
 *.c2827.dotomi.com IN CNAME .
 cadent-match.dotomi.com IN CNAME .
@@ -517,8 +523,6 @@ cdn-magiclinks.trackonomics.net IN CNAME .
 *.cdn-magiclinks.trackonomics.net IN CNAME .
 cdn.adsdefender.com IN CNAME .
 *.cdn.adsdefender.com IN CNAME .
-cdn.afn.instance.exponea.com IN CNAME .
-*.cdn.afn.instance.exponea.com IN CNAME .
 cdn.braze.eu IN CNAME .
 *.cdn.braze.eu IN CNAME .
 cdn.e-pfg.exponea.com IN CNAME .
@@ -759,6 +763,8 @@ csb-cdn.exponea.com IN CNAME .
 *.csb-cdn.exponea.com IN CNAME .
 csd.dotomi.com IN CNAME .
 *.csd.dotomi.com IN CNAME .
+cso-cdn.exponea.com IN CNAME .
+*.cso-cdn.exponea.com IN CNAME .
 ct.impactradius.com IN CNAME .
 *.ct.impactradius.com IN CNAME .
 ct.sendgrid.net IN CNAME .
@@ -831,6 +837,8 @@ email-link.adtidy.org IN CNAME .
 *.email-link.adtidy.org IN CNAME .
 email-tracking.infobip.com IN CNAME .
 *.email-tracking.infobip.com IN CNAME .
+email.microsoft.com IN CNAME .
+*.email.microsoft.com IN CNAME .
 email.microsoftonline.com IN CNAME .
 *.email.microsoftonline.com IN CNAME .
 email.office.com IN CNAME .
@@ -1039,6 +1047,8 @@ m-b2o72.custobar.com IN CNAME .
 *.m-b2o72.custobar.com IN CNAME .
 m-bzp7z.custobar.com IN CNAME .
 *.m-bzp7z.custobar.com IN CNAME .
+m-c5a3m.custobar.com IN CNAME .
+*.m-c5a3m.custobar.com IN CNAME .
 m-dpsxz.custobar.com IN CNAME .
 *.m-dpsxz.custobar.com IN CNAME .
 m-fi32s.custobar.com IN CNAME .
@@ -1157,6 +1167,8 @@ newslink.reuters.com IN CNAME .
 *.newslink.reuters.com IN CNAME .
 nextag.de IN CNAME .
 *.nextag.de IN CNAME .
+njih.net IN CNAME .
+*.njih.net IN CNAME .
 nonstoppartner.net IN CNAME .
 *.nonstoppartner.net IN CNAME .
 o-s.io IN CNAME .
@@ -1337,8 +1349,6 @@ referrer.disqus.com IN CNAME .
 *.referrer.disqus.com IN CNAME .
 restaurant-information.com IN CNAME .
 *.restaurant-information.com IN CNAME .
-rfgvnv6ab.cc.rs6.net IN CNAME .
-*.rfgvnv6ab.cc.rs6.net IN CNAME .
 ri-cdn.exponea.com IN CNAME .
 *.ri-cdn.exponea.com IN CNAME .
 rides.sng.link IN CNAME .
@@ -1401,8 +1411,6 @@ s8.exacttarget.com IN CNAME .
 *.s8.exacttarget.com IN CNAME .
 sailthru.com IN CNAME .
 *.sailthru.com IN CNAME .
-san-45-s12.tlsprovisioning.exacttarget.com IN CNAME .
-*.san-45-s12.tlsprovisioning.exacttarget.com IN CNAME .
 sazka-cdn.exponea.com IN CNAME .
 *.sazka-cdn.exponea.com IN CNAME .
 sctrack.sendcloud.net IN CNAME .
@@ -1459,6 +1467,8 @@ slickdeals.net IN CNAME .
 *.slickdeals.net IN CNAME .
 smart.link IN CNAME .
 *.smart.link IN CNAME .
+sofology-cdn.exponea.com IN CNAME .
+*.sofology-cdn.exponea.com IN CNAME .
 solution.weborama.fr IN CNAME .
 *.solution.weborama.fr IN CNAME .
 sp-trk.com IN CNAME .
@@ -1789,6 +1799,8 @@ tracking.s24.com IN CNAME .
 *.tracking.s24.com IN CNAME .
 tracking.socketlabs.com IN CNAME .
 *.tracking.socketlabs.com IN CNAME .
+tracking.tldrnewsletter.com IN CNAME .
+*.tracking.tldrnewsletter.com IN CNAME .
 tracking.truthfinder.com IN CNAME .
 *.tracking.truthfinder.com IN CNAME .
 tradedoubler.com IN CNAME .

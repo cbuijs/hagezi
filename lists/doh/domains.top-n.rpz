@@ -1,6 +1,6 @@
 ; RPZ "DOH-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796094944 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796181444 12h 15m 3w 3h
 2.alpo.pp.ua IN CNAME .
 *.2.alpo.pp.ua IN CNAME .
 2.baiyue.eu.org IN CNAME .
@@ -27,6 +27,8 @@ $TTL 3600
 *.2plus2equal80-dns.duckdns.org IN CNAME .
 2wired.hopto.org IN CNAME .
 *.2wired.hopto.org IN CNAME .
+3dns.eu IN CNAME .
+*.3dns.eu IN CNAME .
 45-33-113-218.ip.linodeusercontent.com IN CNAME .
 *.45-33-113-218.ip.linodeusercontent.com IN CNAME .
 45.32.17.58.vultrusercontent.com IN CNAME .
@@ -97,8 +99,6 @@ adguardhome.lucignano.cloudns.cl IN CNAME .
 *.adguardhome.lucignano.cloudns.cl IN CNAME .
 adguardnic.ddns.net IN CNAME .
 *.adguardnic.ddns.net IN CNAME .
-adl.adfilter.net IN CNAME .
-*.adl.adfilter.net IN CNAME .
 adl01.dnscry.pt IN CNAME .
 *.adl01.dnscry.pt IN CNAME .
 admin-dns.unpak.ac.id IN CNAME .
@@ -123,6 +123,8 @@ akhilkalwakurthy.dyndns.org IN CNAME .
 *.akhilkalwakurthy.dyndns.org IN CNAME .
 akl01.dnscry.pt IN CNAME .
 *.akl01.dnscry.pt IN CNAME .
+aks-doh.duckdns.org IN CNAME .
+*.aks-doh.duckdns.org IN CNAME .
 akylah.zapto.org IN CNAME .
 *.akylah.zapto.org IN CNAME .
 alex-dns-87.duckdns.org IN CNAME .
@@ -141,6 +143,8 @@ ams03.dnscry.pt IN CNAME .
 *.ams03.dnscry.pt IN CNAME .
 an81.ddns.net IN CNAME .
 *.an81.ddns.net IN CNAME .
+ananas-ns2.duckdns.org IN CNAME .
+*.ananas-ns2.duckdns.org IN CNAME .
 ancv.sytes.net IN CNAME .
 *.ancv.sytes.net IN CNAME .
 andryk111.duckdns.org IN CNAME .
@@ -541,6 +545,8 @@ dns.xyz.ddnss.eu IN CNAME .
 *.dns.xyz.ddnss.eu IN CNAME .
 dns.yandex.ru IN CNAME .
 *.dns.yandex.ru IN CNAME .
+dns.yassinserv.qzz.io IN CNAME .
+*.dns.yassinserv.qzz.io IN CNAME .
 dns.yuu-g.net IN CNAME .
 *.dns.yuu-g.net IN CNAME .
 dns0.tardishost.ru IN CNAME .
@@ -881,6 +887,8 @@ futuredns.eu.org IN CNAME .
 *.futuredns.eu.org IN CNAME .
 fwgw.orangepipc.mywire.org IN CNAME .
 *.fwgw.orangepipc.mywire.org IN CNAME .
+gailhermes.duckdns.org IN CNAME .
+*.gailhermes.duckdns.org IN CNAME .
 galileo.math.unipd.it IN CNAME .
 *.galileo.math.unipd.it IN CNAME .
 gamdns.duckdns.org IN CNAME .
@@ -1139,6 +1147,8 @@ kellerbier-home.com IN CNAME .
 *.kellerbier-home.com IN CNAME .
 kevinss-us-1.kevinss886.de5.net IN CNAME .
 *.kevinss-us-1.kevinss886.de5.net IN CNAME .
+khimki.cloudns.be IN CNAME .
+*.khimki.cloudns.be IN CNAME .
 kilo.ddns.net IN CNAME .
 *.kilo.ddns.net IN CNAME .
 kiri.nonexiste.net IN CNAME .
@@ -1169,6 +1179,8 @@ kwas24izynek74.ddns.net IN CNAME .
 *.kwas24izynek74.ddns.net IN CNAME .
 lamdtl.giize.com IN CNAME .
 *.lamdtl.giize.com IN CNAME .
+lanshiqiang.duckdns.org IN CNAME .
+*.lanshiqiang.duckdns.org IN CNAME .
 las01.dnscry.pt IN CNAME .
 *.las01.dnscry.pt IN CNAME .
 lax01.dnscry.pt IN CNAME .
@@ -1177,6 +1189,8 @@ lax02.dnscry.pt IN CNAME .
 *.lax02.dnscry.pt IN CNAME .
 ldaman.duckdns.org IN CNAME .
 *.ldaman.duckdns.org IN CNAME .
+ledns.eu IN CNAME .
+*.ledns.eu IN CNAME .
 lelux.fi IN CNAME .
 *.lelux.fi IN CNAME .
 leochen-dns.ddns.net IN CNAME .
@@ -1273,6 +1287,8 @@ mypihole.hopto.org IN CNAME .
 *.mypihole.hopto.org IN CNAME .
 myplanet22.duckdns.org IN CNAME .
 *.myplanet22.duckdns.org IN CNAME .
+myprivityddns.softether.net IN CNAME .
+*.myprivityddns.softether.net IN CNAME .
 myprivityvpn.softether.net IN CNAME .
 *.myprivityvpn.softether.net IN CNAME .
 myrdlo.ignorelist.com IN CNAME .
@@ -1303,6 +1319,8 @@ nickthedick666.duckdns.org IN CNAME .
 *.nickthedick666.duckdns.org IN CNAME .
 nicktruehome.ddns.net IN CNAME .
 *.nicktruehome.ddns.net IN CNAME .
+nikita-dns.duckdns.org IN CNAME .
+*.nikita-dns.duckdns.org IN CNAME .
 nl.dns.privex.io IN CNAME .
 *.nl.dns.privex.io IN CNAME .
 noads.ddnsgeek.com IN CNAME .
@@ -1385,8 +1403,6 @@ pdx01.dnscry.pt IN CNAME .
 *.pdx01.dnscry.pt IN CNAME .
 ped01.dnscry.pt IN CNAME .
 *.ped01.dnscry.pt IN CNAME .
-per.adfilter.net IN CNAME .
-*.per.adfilter.net IN CNAME .
 per01.dnscry.pt IN CNAME .
 *.per01.dnscry.pt IN CNAME .
 pers-dns.com IN CNAME .
@@ -1491,6 +1507,8 @@ roucious.dyndns-remote.com IN CNAME .
 *.roucious.dyndns-remote.com IN CNAME .
 rpz-public-resolver1.rrdns.pch.net IN CNAME .
 *.rpz-public-resolver1.rrdns.pch.net IN CNAME .
+rsanchez88.duckdns.org IN CNAME .
+*.rsanchez88.duckdns.org IN CNAME .
 russia5992.duckdns.org IN CNAME .
 *.russia5992.duckdns.org IN CNAME .
 sabeendns.duckdns.org IN CNAME .
@@ -1513,6 +1531,8 @@ sea01.dnscry.pt IN CNAME .
 *.sea01.dnscry.pt IN CNAME .
 sel02.dnscry.pt IN CNAME .
 *.sel02.dnscry.pt IN CNAME .
+setayou.home.kg IN CNAME .
+*.setayou.home.kg IN CNAME .
 sg1.dnswarden.com IN CNAME .
 *.sg1.dnswarden.com IN CNAME .
 sgn01.dnscry.pt IN CNAME .
@@ -1585,8 +1605,6 @@ swe.try-dns.com IN CNAME .
 *.swe.try-dns.com IN CNAME .
 sweethome.in.eu.org IN CNAME .
 *.sweethome.in.eu.org IN CNAME .
-syd.adfilter.net IN CNAME .
-*.syd.adfilter.net IN CNAME .
 syd02.dnscry.pt IN CNAME .
 *.syd02.dnscry.pt IN CNAME .
 sysdev4.duckdns.org IN CNAME .
@@ -1745,6 +1763,8 @@ xbox-dns.ru IN CNAME .
 *.xbox-dns.ru IN CNAME .
 xkariak.asuscomm.com IN CNAME .
 *.xkariak.asuscomm.com IN CNAME .
+xkit.eu.org IN CNAME .
+*.xkit.eu.org IN CNAME .
 xpen.ns01.info IN CNAME .
 *.xpen.ns01.info IN CNAME .
 yanggan.eu.org IN CNAME .

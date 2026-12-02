@@ -1,6 +1,8 @@
 ; RPZ "HOSTER-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796095070 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796181620 12h 15m 3w 3h
+000nethost.com IN CNAME .
+*.000nethost.com IN CNAME .
 000webhost.com IN CNAME .
 *.000webhost.com IN CNAME .
 000webhostapp.com IN CNAME .
@@ -359,6 +361,8 @@ hashnode.dev IN CNAME .
 *.hashnode.dev IN CNAME .
 hostingersite.com IN CNAME .
 *.hostingersite.com IN CNAME .
+hostland.pro IN CNAME .
+*.hostland.pro IN CNAME .
 hotfile.com IN CNAME .
 *.hotfile.com IN CNAME .
 hpage.com IN CNAME .
@@ -369,6 +373,8 @@ ic0.app IN CNAME .
 *.ic0.app IN CNAME .
 infinityfree.me IN CNAME .
 *.infinityfree.me IN CNAME .
+infinityfree.net IN CNAME .
+*.infinityfree.net IN CNAME .
 infinityfreeapp.com IN CNAME .
 *.infinityfreeapp.com IN CNAME .
 info-com.de IN CNAME .

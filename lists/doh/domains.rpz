@@ -1,6 +1,6 @@
 ; RPZ "DOH"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796094942 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796181442 12h 15m 3w 3h
 003153.xyz IN CNAME .
 *.003153.xyz IN CNAME .
 0815cloud.de IN CNAME .
@@ -79,6 +79,8 @@ $TTL 3600
 *.3.11i.eu IN CNAME .
 3.local-dns.noridev.moe IN CNAME .
 *.3.local-dns.noridev.moe IN CNAME .
+315201.xyz IN CNAME .
+*.315201.xyz IN CNAME .
 388024.vm.spacecore.network IN CNAME .
 *.388024.vm.spacecore.network IN CNAME .
 3dns.eu IN CNAME .
@@ -551,6 +553,8 @@ adguard.peterge.de IN CNAME .
 *.adguard.peterge.de IN CNAME .
 adguard.pggns.de IN CNAME .
 *.adguard.pggns.de IN CNAME .
+adguard.phil74.fr IN CNAME .
+*.adguard.phil74.fr IN CNAME .
 adguard.piekacz.pl IN CNAME .
 *.adguard.piekacz.pl IN CNAME .
 adguard.pmoebi.xyz IN CNAME .
@@ -655,6 +659,8 @@ adguard.wifri.space IN CNAME .
 *.adguard.wifri.space IN CNAME .
 adguard.willhotard.com IN CNAME .
 *.adguard.willhotard.com IN CNAME .
+adguard.workx.dev IN CNAME .
+*.adguard.workx.dev IN CNAME .
 adguard.x88x.xyz IN CNAME .
 *.adguard.x88x.xyz IN CNAME .
 adguard.xandersalarie.com IN CNAME .
@@ -671,6 +677,8 @@ adguard.yuki2th.xyz IN CNAME .
 *.adguard.yuki2th.xyz IN CNAME .
 adguard.zachitect.com IN CNAME .
 *.adguard.zachitect.com IN CNAME .
+adguard.zesi.org IN CNAME .
+*.adguard.zesi.org IN CNAME .
 adguard01.apexhost.net IN CNAME .
 *.adguard01.apexhost.net IN CNAME .
 adguard01.colocity.host IN CNAME .
@@ -795,8 +803,6 @@ ads.therman.eu IN CNAME .
 *.ads.therman.eu IN CNAME .
 ads.wordlez.com IN CNAME .
 *.ads.wordlez.com IN CNAME .
-ads.x88.in IN CNAME .
-*.ads.x88.in IN CNAME .
 adsl.viettel.vn IN CNAME .
 *.adsl.viettel.vn IN CNAME .
 aduhai.caksono.com IN CNAME .
@@ -941,8 +947,12 @@ akhilkalwakurthy.dyndns.org IN CNAME .
 *.akhilkalwakurthy.dyndns.org IN CNAME .
 akl01.dnscry.pt IN CNAME .
 *.akl01.dnscry.pt IN CNAME .
+aks-doh.duckdns.org IN CNAME .
+*.aks-doh.duckdns.org IN CNAME .
 akylah.zapto.org IN CNAME .
 *.akylah.zapto.org IN CNAME .
+aldai.link IN CNAME .
+*.aldai.link IN CNAME .
 alex-dns-87.duckdns.org IN CNAME .
 *.alex-dns-87.duckdns.org IN CNAME .
 alidns.51top.info IN CNAME .
@@ -995,6 +1005,8 @@ an81.ddns.net IN CNAME .
 *.an81.ddns.net IN CNAME .
 an81dns.ru IN CNAME .
 *.an81dns.ru IN CNAME .
+ananas-ns2.duckdns.org IN CNAME .
+*.ananas-ns2.duckdns.org IN CNAME .
 ancv.sytes.net IN CNAME .
 *.ancv.sytes.net IN CNAME .
 andrewnw.xyz IN CNAME .
@@ -1017,6 +1029,8 @@ ant.dns.qwer.pw IN CNAME .
 *.ant.dns.qwer.pw IN CNAME .
 antivirus.bebasid.com IN CNAME .
 *.antivirus.bebasid.com IN CNAME .
+antrekot.name IN CNAME .
+*.antrekot.name IN CNAME .
 anycast.censurfridns.dk IN CNAME .
 *.anycast.censurfridns.dk IN CNAME .
 anycast.censurfridns.nu IN CNAME .
@@ -1281,6 +1295,8 @@ cdzopi.duckdns.org IN CNAME .
 *.cdzopi.duckdns.org IN CNAME .
 cfdjb.org IN CNAME .
 *.cfdjb.org IN CNAME .
+ch.shop-wiki.com IN CNAME .
+*.ch.shop-wiki.com IN CNAME .
 chandr1000.net IN CNAME .
 *.chandr1000.net IN CNAME .
 changesmart2024.top IN CNAME .
@@ -1559,6 +1575,8 @@ dns-2.wil.cloud IN CNAME .
 *.dns-2.wil.cloud IN CNAME .
 dns-4f92fba5f9.area2.com IN CNAME .
 *.dns-4f92fba5f9.area2.com IN CNAME .
+dns-ams.workx.dev IN CNAME .
+*.dns-ams.workx.dev IN CNAME .
 dns-blr.daryllswer.net IN CNAME .
 *.dns-blr.daryllswer.net IN CNAME .
 dns-br.leonardo.tec.br IN CNAME .
@@ -1641,6 +1659,8 @@ dns.23-4.cn IN CNAME .
 *.dns.23-4.cn IN CNAME .
 dns.233py.com.cdn.cloudflare.net IN CNAME .
 *.dns.233py.com.cdn.cloudflare.net IN CNAME .
+dns.24ping.ru IN CNAME .
+*.dns.24ping.ru IN CNAME .
 dns.2poi.com IN CNAME .
 *.dns.2poi.com IN CNAME .
 dns.2t9.de IN CNAME .
@@ -1795,6 +1815,8 @@ dns.ares-taiwan.com IN CNAME .
 *.dns.ares-taiwan.com IN CNAME .
 dns.arkbotech.com IN CNAME .
 *.dns.arkbotech.com IN CNAME .
+dns.arsys.varag.es IN CNAME .
+*.dns.arsys.varag.es IN CNAME .
 dns.articrevised.cc IN CNAME .
 *.dns.articrevised.cc IN CNAME .
 dns.artikel10.org IN CNAME .
@@ -1815,6 +1837,10 @@ dns.audet.cloud IN CNAME .
 *.dns.audet.cloud IN CNAME .
 dns.auffray.org IN CNAME .
 *.dns.auffray.org IN CNAME .
+dns.aura-shield.app IN CNAME .
+*.dns.aura-shield.app IN CNAME .
+dns.avtomatika35.ru IN CNAME .
+*.dns.avtomatika35.ru IN CNAME .
 dns.azcom.dev IN CNAME .
 *.dns.azcom.dev IN CNAME .
 dns.azfar.my IN CNAME .
@@ -2123,6 +2149,8 @@ dns.dugi.io.vn IN CNAME .
 *.dns.dugi.io.vn IN CNAME .
 dns.dumk.in IN CNAME .
 *.dns.dumk.in IN CNAME .
+dns.duvy.me IN CNAME .
+*.dns.duvy.me IN CNAME .
 dns.dyn1.de IN CNAME .
 *.dns.dyn1.de IN CNAME .
 dns.dynx.pro IN CNAME .
@@ -2305,6 +2333,8 @@ dns.google IN CNAME .
 *.dns.google IN CNAME .
 dns.google.com IN CNAME .
 *.dns.google.com IN CNAME .
+dns.gord1402.xyz IN CNAME .
+*.dns.gord1402.xyz IN CNAME .
 dns.goshawk22.uk IN CNAME .
 *.dns.goshawk22.uk IN CNAME .
 dns.graybox-dev.ru IN CNAME .
@@ -2337,6 +2367,8 @@ dns.ha-dvin.pp.ua IN CNAME .
 *.dns.ha-dvin.pp.ua IN CNAME .
 dns.hahnjo.de IN CNAME .
 *.dns.hahnjo.de IN CNAME .
+dns.haihost.net IN CNAME .
+*.dns.haihost.net IN CNAME .
 dns.haka.se IN CNAME .
 *.dns.haka.se IN CNAME .
 dns.hakim.one IN CNAME .
@@ -2431,6 +2463,8 @@ dns.inforlogia.com IN CNAME .
 *.dns.inforlogia.com IN CNAME .
 dns.infosec.xyz IN CNAME .
 *.dns.infosec.xyz IN CNAME .
+dns.int0x80.xyz IN CNAME .
+*.dns.int0x80.xyz IN CNAME .
 dns.internal.espresso-tasse.de IN CNAME .
 *.dns.internal.espresso-tasse.de IN CNAME .
 dns.internal.hosmatic.com IN CNAME .
@@ -2483,6 +2517,8 @@ dns.jerrylee.uk IN CNAME .
 *.dns.jerrylee.uk IN CNAME .
 dns.jerryw.cn IN CNAME .
 *.dns.jerryw.cn IN CNAME .
+dns.jeserga.es IN CNAME .
+*.dns.jeserga.es IN CNAME .
 dns.jhangy.us IN CNAME .
 *.dns.jhangy.us IN CNAME .
 dns.jichi.io IN CNAME .
@@ -2615,6 +2651,8 @@ dns.lauraeguido.com IN CNAME .
 *.dns.lauraeguido.com IN CNAME .
 dns.lavir.com IN CNAME .
 *.dns.lavir.com IN CNAME .
+dns.lcsystems.com.br IN CNAME .
+*.dns.lcsystems.com.br IN CNAME .
 dns.lepilleur.com IN CNAME .
 *.dns.lepilleur.com IN CNAME .
 dns.lermer.nl IN CNAME .
@@ -2869,6 +2907,8 @@ dns.njal.la IN CNAME .
 *.dns.njal.la IN CNAME .
 dns.nodoa.me IN CNAME .
 *.dns.nodoa.me IN CNAME .
+dns.noidea.xin IN CNAME .
+*.dns.noidea.xin IN CNAME .
 dns.nominal.network IN CNAME .
 *.dns.nominal.network IN CNAME .
 dns.nonomi.cc IN CNAME .
@@ -3041,6 +3081,8 @@ dns.rabbitdns.org IN CNAME .
 *.dns.rabbitdns.org IN CNAME .
 dns.radiofisik.ru IN CNAME .
 *.dns.radiofisik.ru IN CNAME .
+dns.rajwebhost.com IN CNAME .
+*.dns.rajwebhost.com IN CNAME .
 dns.ramansarda.com IN CNAME .
 *.dns.ramansarda.com IN CNAME .
 dns.ramsky.my.id IN CNAME .
@@ -3101,6 +3143,8 @@ dns.rotunneling.net IN CNAME .
 *.dns.rotunneling.net IN CNAME .
 dns.rubyfish.cn IN CNAME .
 *.dns.rubyfish.cn IN CNAME .
+dns.rusmila.top IN CNAME .
+*.dns.rusmila.top IN CNAME .
 dns.safesurfer.co.nz IN CNAME .
 *.dns.safesurfer.co.nz IN CNAME .
 dns.safko.eu IN CNAME .
@@ -3457,6 +3501,8 @@ dns.wns.watch IN CNAME .
 *.dns.wns.watch IN CNAME .
 dns.woodyli.dev IN CNAME .
 *.dns.woodyli.dev IN CNAME .
+dns.workx.dev IN CNAME .
+*.dns.workx.dev IN CNAME .
 dns.wryhf.com IN CNAME .
 *.dns.wryhf.com IN CNAME .
 dns.xcapenet.ru IN CNAME .
@@ -3497,6 +3543,8 @@ dns.yameenassotally.com IN CNAME .
 *.dns.yameenassotally.com IN CNAME .
 dns.yandex.ru IN CNAME .
 *.dns.yandex.ru IN CNAME .
+dns.yassinserv.qzz.io IN CNAME .
+*.dns.yassinserv.qzz.io IN CNAME .
 dns.yatima.tv IN CNAME .
 *.dns.yatima.tv IN CNAME .
 dns.ycode.top IN CNAME .
@@ -3581,6 +3629,8 @@ dns1.irumatech.com IN CNAME .
 *.dns1.irumatech.com IN CNAME .
 dns1.it-sbs.ru IN CNAME .
 *.dns1.it-sbs.ru IN CNAME .
+dns1.jeserga.es IN CNAME .
+*.dns1.jeserga.es IN CNAME .
 dns1.kla44.de IN CNAME .
 *.dns1.kla44.de IN CNAME .
 dns1.klcd.eu IN CNAME .
@@ -3711,6 +3761,8 @@ dns2.thylacine.co.nz IN CNAME .
 *.dns2.thylacine.co.nz IN CNAME .
 dns2.vinc.me IN CNAME .
 *.dns2.vinc.me IN CNAME .
+dns2.workx.dev IN CNAME .
+*.dns2.workx.dev IN CNAME .
 dns2.ytpom.ru IN CNAME .
 *.dns2.ytpom.ru IN CNAME .
 dns3.von-ah.com IN CNAME .
@@ -4031,6 +4083,8 @@ doh.koduarve.ee IN CNAME .
 *.doh.koduarve.ee IN CNAME .
 doh.kooman.org IN CNAME .
 *.doh.kooman.org IN CNAME .
+doh.kosein.dev IN CNAME .
+*.doh.kosein.dev IN CNAME .
 doh.lacontrevoie.fr IN CNAME .
 *.doh.lacontrevoie.fr IN CNAME .
 doh.li IN CNAME .
@@ -4435,6 +4489,8 @@ fdns1.dismail.de IN CNAME .
 *.fdns1.dismail.de IN CNAME .
 fdns2.dismail.de IN CNAME .
 *.fdns2.dismail.de IN CNAME .
+fee4alpha.win IN CNAME .
+*.fee4alpha.win IN CNAME .
 feellike.mooo.com IN CNAME .
 *.feellike.mooo.com IN CNAME .
 fennec.blackyfox.net IN CNAME .
@@ -4519,6 +4575,8 @@ fwgw.orangepipc.mywire.org IN CNAME .
 *.fwgw.orangepipc.mywire.org IN CNAME .
 gaia.plonknet.com IN CNAME .
 *.gaia.plonknet.com IN CNAME .
+gailhermes.duckdns.org IN CNAME .
+*.gailhermes.duckdns.org IN CNAME .
 galileo.math.unipd.it IN CNAME .
 *.galileo.math.unipd.it IN CNAME .
 gamdns.duckdns.org IN CNAME .
@@ -4665,6 +4723,8 @@ hdns.ksyun.com IN CNAME .
 *.hdns.ksyun.com IN CNAME .
 hdnsvn.duckdns.org IN CNAME .
 *.hdnsvn.duckdns.org IN CNAME .
+headsdns.yurigamma.org IN CNAME .
+*.headsdns.yurigamma.org IN CNAME .
 heavenorhell.ru IN CNAME .
 *.heavenorhell.ru IN CNAME .
 hebe.freedynamicdns.org IN CNAME .
@@ -4731,8 +4791,6 @@ hkg03.dnscry.pt IN CNAME .
 *.hkg03.dnscry.pt IN CNAME .
 hkg2.edge.access.zznet.fun IN CNAME .
 *.hkg2.edge.access.zznet.fun IN CNAME .
-hkname.freecdn.one IN CNAME .
-*.hkname.freecdn.one IN CNAME .
 hknat.ooguy.com IN CNAME .
 *.hknat.ooguy.com IN CNAME .
 hkns.gzelvis.com IN CNAME .
@@ -4801,6 +4859,8 @@ homenet.telecomitalia.it IN CNAME .
 *.homenet.telecomitalia.it IN CNAME .
 homita.id.vn IN CNAME .
 *.homita.id.vn IN CNAME .
+hope.wozcom.ru IN CNAME .
+*.hope.wozcom.ru IN CNAME .
 horus-team.com IN CNAME .
 *.horus-team.com IN CNAME .
 host.jerry-lee.uk IN CNAME .
@@ -4813,6 +4873,8 @@ hr.i81.ru IN CNAME .
 *.hr.i81.ru IN CNAME .
 hrsm12181.duckdns.org IN CNAME .
 *.hrsm12181.duckdns.org IN CNAME .
+hs.aldea.do IN CNAME .
+*.hs.aldea.do IN CNAME .
 hshh.org IN CNAME .
 *.hshh.org IN CNAME .
 hsu.plus IN CNAME .
@@ -5105,6 +5167,8 @@ kennethhuang.com IN CNAME .
 *.kennethhuang.com IN CNAME .
 kevinss-us-1.kevinss886.de5.net IN CNAME .
 *.kevinss-us-1.kevinss886.de5.net IN CNAME .
+khimki.cloudns.be IN CNAME .
+*.khimki.cloudns.be IN CNAME .
 khome.site IN CNAME .
 *.khome.site IN CNAME .
 kids.vietdns.vn IN CNAME .
@@ -5181,6 +5245,8 @@ la-doh.stuptech.com IN CNAME .
 *.la-doh.stuptech.com IN CNAME .
 lamdtl.giize.com IN CNAME .
 *.lamdtl.giize.com IN CNAME .
+lanshiqiang.duckdns.org IN CNAME .
+*.lanshiqiang.duckdns.org IN CNAME .
 laptopdns.dr3ff1c13nt.com IN CNAME .
 *.laptopdns.dr3ff1c13nt.com IN CNAME .
 larkin.wang IN CNAME .
@@ -5337,6 +5403,8 @@ maximroot.duckdns.org IN CNAME .
 *.maximroot.duckdns.org IN CNAME .
 maxlichuan.top IN CNAME .
 *.maxlichuan.top IN CNAME .
+mccants.link IN CNAME .
+*.mccants.link IN CNAME .
 mci01.dnscry.pt IN CNAME .
 *.mci01.dnscry.pt IN CNAME .
 mcore.us.to IN CNAME .
@@ -5463,6 +5531,8 @@ mypihole.hopto.org IN CNAME .
 *.mypihole.hopto.org IN CNAME .
 myplanet22.duckdns.org IN CNAME .
 *.myplanet22.duckdns.org IN CNAME .
+myprivityddns.softether.net IN CNAME .
+*.myprivityddns.softether.net IN CNAME .
 myprivityvpn.softether.net IN CNAME .
 *.myprivityvpn.softether.net IN CNAME .
 myrdlo.ignorelist.com IN CNAME .
@@ -5549,6 +5619,8 @@ nicsezcheckfbi.gov IN CNAME .
 *.nicsezcheckfbi.gov IN CNAME .
 nidns.tehnopron.org IN CNAME .
 *.nidns.tehnopron.org IN CNAME .
+nikita-dns.duckdns.org IN CNAME .
+*.nikita-dns.duckdns.org IN CNAME .
 nilfheim.asguardian.de IN CNAME .
 *.nilfheim.asguardian.de IN CNAME .
 ningyan.top IN CNAME .
@@ -5813,6 +5885,8 @@ paskam.xyz IN CNAME .
 *.paskam.xyz IN CNAME .
 pates.services.sfr.fr.casepp.sfr.fr IN CNAME .
 *.pates.services.sfr.fr.casepp.sfr.fr IN CNAME .
+path.sg24.info IN CNAME .
+*.path.sg24.info IN CNAME .
 path1.28bafa6d.top IN CNAME .
 *.path1.28bafa6d.top IN CNAME .
 patrique.duckdns.org IN CNAME .
@@ -5903,6 +5977,8 @@ pitchforkwaydns.duckdns.org IN CNAME .
 *.pitchforkwaydns.duckdns.org IN CNAME .
 pl-waw-w-p-2.nashkan.net IN CNAME .
 *.pl-waw-w-p-2.nashkan.net IN CNAME .
+playjp2.texaslaptoprepair.com IN CNAME .
+*.playjp2.texaslaptoprepair.com IN CNAME .
 plex.skin57.de IN CNAME .
 *.plex.skin57.de IN CNAME .
 plichaa12.ddns.net IN CNAME .
@@ -5929,10 +6005,14 @@ pooblet.co.za IN CNAME .
 *.pooblet.co.za IN CNAME .
 positif4.cross.net.id IN CNAME .
 *.positif4.cross.net.id IN CNAME .
+potapov.host IN CNAME .
+*.potapov.host IN CNAME .
 pqh.ddns.net IN CNAME .
 *.pqh.ddns.net IN CNAME .
 prdot.cldsrv.es IN CNAME .
 *.prdot.cldsrv.es IN CNAME .
+prg.miskos.eu IN CNAME .
+*.prg.miskos.eu IN CNAME .
 prg01.dnscry.pt IN CNAME .
 *.prg01.dnscry.pt IN CNAME .
 privacy.plumedns.com IN CNAME .
@@ -6165,8 +6245,6 @@ rockwell.website IN CNAME .
 *.rockwell.website IN CNAME .
 roelgianotten.ddnsfree.com IN CNAME .
 *.roelgianotten.ddnsfree.com IN CNAME .
-roma.vpn.geshido.ru IN CNAME .
-*.roma.vpn.geshido.ru IN CNAME .
 romania.privacy-dns.pw IN CNAME .
 *.romania.privacy-dns.pw IN CNAME .
 ronaldvkrueger.ddns.net IN CNAME .
@@ -6185,6 +6263,8 @@ roycom.win IN CNAME .
 *.roycom.win IN CNAME .
 rpz-public-resolver1.rrdns.pch.net IN CNAME .
 *.rpz-public-resolver1.rrdns.pch.net IN CNAME .
+rsanchez88.duckdns.org IN CNAME .
+*.rsanchez88.duckdns.org IN CNAME .
 rudolphdesigns.com IN CNAME .
 *.rudolphdesigns.com IN CNAME .
 rumpelsepp.org IN CNAME .
@@ -6293,6 +6373,8 @@ service.broe.ru IN CNAME .
 *.service.broe.ru IN CNAME .
 servis4u.top IN CNAME .
 *.servis4u.top IN CNAME .
+setayou.home.kg IN CNAME .
+*.setayou.home.kg IN CNAME .
 sg-119.cattery.work IN CNAME .
 *.sg-119.cattery.work IN CNAME .
 sg-w-f-1.nashkan.net IN CNAME .
@@ -6827,6 +6909,8 @@ vladpro.ru IN CNAME .
 *.vladpro.ru IN CNAME .
 vm.delfini.online IN CNAME .
 *.vm.delfini.online IN CNAME .
+vmrack.lexiaoyao.party IN CNAME .
+*.vmrack.lexiaoyao.party IN CNAME .
 vn.dns.abpvn.com IN CNAME .
 *.vn.dns.abpvn.com IN CNAME .
 vno01.dnscry.pt IN CNAME .
@@ -7007,12 +7091,12 @@ xjpdns.354688.xyz IN CNAME .
 *.xjpdns.354688.xyz IN CNAME .
 xkariak.asuscomm.com IN CNAME .
 *.xkariak.asuscomm.com IN CNAME .
+xkit.eu.org IN CNAME .
+*.xkit.eu.org IN CNAME .
 xlmhzs.com IN CNAME .
 *.xlmhzs.com IN CNAME .
 xm.ln7371.top IN CNAME .
 *.xm.ln7371.top IN CNAME .
-xn--80aeak3akfgk.xn--p1acf IN CNAME .
-*.xn--80aeak3akfgk.xn--p1acf IN CNAME .
 xn--80aecoigf4aatn.xn--p1ai IN CNAME .
 *.xn--80aecoigf4aatn.xn--p1ai IN CNAME .
 xn--durhre-yxa.de IN CNAME .
@@ -7107,6 +7191,8 @@ zeusvps.cloudns.nz IN CNAME .
 *.zeusvps.cloudns.nz IN CNAME .
 zhang.wenru.xyz IN CNAME .
 *.zhang.wenru.xyz IN CNAME .
+zhazhadao.xyz IN CNAME .
+*.zhazhadao.xyz IN CNAME .
 zhengkaiyun.top IN CNAME .
 *.zhengkaiyun.top IN CNAME .
 zhk.13142233.xyz IN CNAME .
