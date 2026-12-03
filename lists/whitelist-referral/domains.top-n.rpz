@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796183705 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796270205 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -401,8 +401,6 @@ app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
 app1a.outreach.io IN CNAME .
 *.app1a.outreach.io IN CNAME .
-app1b.outreach.io IN CNAME .
-*.app1b.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
@@ -421,6 +419,8 @@ app2a.gateway.portal.outreach.io IN CNAME .
 *.app2a.gateway.portal.outreach.io IN CNAME .
 app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
+app2b.outreach.io IN CNAME .
+*.app2b.outreach.io IN CNAME .
 app2c.gateway.portal.outreach.io IN CNAME .
 *.app2c.gateway.portal.outreach.io IN CNAME .
 app2c.outreach.io IN CNAME .
@@ -531,6 +531,8 @@ cdn.eu1.exponea.com IN CNAME .
 *.cdn.eu1.exponea.com IN CNAME .
 cdn.exponea.com IN CNAME .
 *.cdn.exponea.com IN CNAME .
+cdn.ftspecialist.exponea.com IN CNAME .
+*.cdn.ftspecialist.exponea.com IN CNAME .
 cdn.mie.exponea.com IN CNAME .
 *.cdn.mie.exponea.com IN CNAME .
 cdn.network.exponea.com IN CNAME .
@@ -837,8 +839,6 @@ email-link.adtidy.org IN CNAME .
 *.email-link.adtidy.org IN CNAME .
 email-tracking.infobip.com IN CNAME .
 *.email-tracking.infobip.com IN CNAME .
-email.microsoft.com IN CNAME .
-*.email.microsoft.com IN CNAME .
 email.microsoftonline.com IN CNAME .
 *.email.microsoftonline.com IN CNAME .
 email.office.com IN CNAME .
@@ -1185,6 +1185,8 @@ onelink.appsflyersdk.com IN CNAME .
 *.onelink.appsflyersdk.com IN CNAME .
 onelink.me IN CNAME .
 *.onelink.me IN CNAME .
+onelnk.com IN CNAME .
+*.onelnk.com IN CNAME .
 open.spotify.com IN CNAME .
 *.open.spotify.com IN CNAME .
 opticksprotection.com IN CNAME .
@@ -1349,6 +1351,8 @@ referrer.disqus.com IN CNAME .
 *.referrer.disqus.com IN CNAME .
 restaurant-information.com IN CNAME .
 *.restaurant-information.com IN CNAME .
+rgvpmobab.cc.rs6.net IN CNAME .
+*.rgvpmobab.cc.rs6.net IN CNAME .
 ri-cdn.exponea.com IN CNAME .
 *.ri-cdn.exponea.com IN CNAME .
 rides.sng.link IN CNAME .
@@ -1449,6 +1453,8 @@ sites.hscoscdn-eu1.net IN CNAME .
 *.sites.hscoscdn-eu1.net IN CNAME .
 sites.hscoscdn-na2.net IN CNAME .
 *.sites.hscoscdn-na2.net IN CNAME .
+sites.hscoscdn-na3.net IN CNAME .
+*.sites.hscoscdn-na3.net IN CNAME .
 sites.hscoscdn00.net IN CNAME .
 *.sites.hscoscdn00.net IN CNAME .
 sites.hscoscdn10.net IN CNAME .
@@ -1541,8 +1547,8 @@ suite33.emarsys.net IN CNAME .
 *.suite33.emarsys.net IN CNAME .
 suite34.emarsys.net IN CNAME .
 *.suite34.emarsys.net IN CNAME .
-suite36-cdnnet.emarsys.net IN CNAME .
-*.suite36-cdnnet.emarsys.net IN CNAME .
+suite36.emarsys.net IN CNAME .
+*.suite36.emarsys.net IN CNAME .
 suite37.emarsys.net IN CNAME .
 *.suite37.emarsys.net IN CNAME .
 suite38-cf.emarsys.net IN CNAME .
@@ -1687,8 +1693,6 @@ tl.tradetracker.net IN CNAME .
 *.tl.tradetracker.net IN CNAME .
 tm.attrxs.de IN CNAME .
 *.tm.attrxs.de IN CNAME .
-tm.simptrack.com IN CNAME .
-*.tm.simptrack.com IN CNAME .
 tm.tradetracker.net IN CNAME .
 *.tm.tradetracker.net IN CNAME .
 tp-emea.exactag.com IN CNAME .
