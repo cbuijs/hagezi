@@ -1,6 +1,6 @@
 ; RPZ "SOCIAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796356036 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796442064 12h 15m 3w 3h
 0xdd.org.ru IN CNAME .
 *.0xdd.org.ru IN CNAME .
 101010.pl IN CNAME .
@@ -69,6 +69,8 @@ blahaj.zone IN CNAME .
 *.blahaj.zone IN CNAME .
 blog.allpurposem.at IN CNAME .
 *.blog.allpurposem.at IN CNAME .
+blog.bastii.nohost.me IN CNAME .
+*.blog.bastii.nohost.me IN CNAME .
 blog.froth.zone IN CNAME .
 *.blog.froth.zone IN CNAME .
 blog.palermo.nohost.me IN CNAME .
@@ -113,8 +115,6 @@ classe.iro.umontreal.ca IN CNAME .
 *.classe.iro.umontreal.ca IN CNAME .
 click-url.com IN CNAME .
 *.click-url.com IN CNAME .
-climatejustice.social IN CNAME .
-*.climatejustice.social IN CNAME .
 clubhouse.com IN CNAME .
 *.clubhouse.com IN CNAME .
 clubhouseapi.com IN CNAME .
@@ -127,6 +127,8 @@ crazypeople.online IN CNAME .
 *.crazypeople.online IN CNAME .
 creemoseducacioninclusiva.uma.es IN CNAME .
 *.creemoseducacioninclusiva.uma.es IN CNAME .
+csictv.csic.es IN CNAME .
+*.csictv.csic.es IN CNAME .
 curia.social-network.europa.eu IN CNAME .
 *.curia.social-network.europa.eu IN CNAME .
 cyberplace.social IN CNAME .
@@ -211,6 +213,8 @@ dzen.ru IN CNAME .
 *.dzen.ru IN CNAME .
 ec.social-network.europa.eu IN CNAME .
 *.ec.social-network.europa.eu IN CNAME .
+egl-community.com IN CNAME .
+*.egl-community.com IN CNAME .
 eientei.org IN CNAME .
 *.eientei.org IN CNAME .
 eksisozluk.com IN CNAME .
@@ -219,6 +223,8 @@ eldritch.cafe IN CNAME .
 *.eldritch.cafe IN CNAME .
 emmaus-koeln.de IN CNAME .
 *.emmaus-koeln.de IN CNAME .
+eunomia-dev.consert.eee.uniwa.gr IN CNAME .
+*.eunomia-dev.consert.eee.uniwa.gr IN CNAME .
 europe.pub IN CNAME .
 *.europe.pub IN CNAME .
 eviltoast.org IN CNAME .
@@ -277,8 +283,6 @@ fed.bashinform.ru IN CNAME .
 *.fed.bashinform.ru IN CNAME .
 fed.dyne.org IN CNAME .
 *.fed.dyne.org IN CNAME .
-fed.identify.eu.org IN CNAME .
-*.fed.identify.eu.org IN CNAME .
 feddit.dk IN CNAME .
 *.feddit.dk IN CNAME .
 feddit.it IN CNAME .
@@ -293,8 +297,6 @@ fedi.aroy-art.com IN CNAME .
 *.fedi.aroy-art.com IN CNAME .
 fedi.fyralabs.com IN CNAME .
 *.fedi.fyralabs.com IN CNAME .
-fedi.omada.cafe IN CNAME .
-*.fedi.omada.cafe IN CNAME .
 fedi.xamk.fi IN CNAME .
 *.fedi.xamk.fi IN CNAME .
 fediscience.org IN CNAME .
@@ -341,8 +343,6 @@ grapheneos.social IN CNAME .
 *.grapheneos.social IN CNAME .
 gregtech.eu IN CNAME .
 *.gregtech.eu IN CNAME .
-grimoire.eu.org IN CNAME .
-*.grimoire.eu.org IN CNAME .
 group.lt IN CNAME .
 *.group.lt IN CNAME .
 grypstube.uni-greifswald.de IN CNAME .
@@ -459,6 +459,8 @@ lemmus.org IN CNAME .
 *.lemmus.org IN CNAME .
 lemmy.4d2.org IN CNAME .
 *.lemmy.4d2.org IN CNAME .
+lemmy.b0tt0m.xyz IN CNAME .
+*.lemmy.b0tt0m.xyz IN CNAME .
 lemmy.ca IN CNAME .
 *.lemmy.ca IN CNAME .
 lemmy.dbzer0.com IN CNAME .
@@ -491,8 +493,6 @@ lemmy.scotchandsawdust.duckdns.org IN CNAME .
 *.lemmy.scotchandsawdust.duckdns.org IN CNAME .
 lemmy.sdf.org IN CNAME .
 *.lemmy.sdf.org IN CNAME .
-lemmy.skyjake.fi IN CNAME .
-*.lemmy.skyjake.fi IN CNAME .
 lemmy.stage.anoxinon.de IN CNAME .
 *.lemmy.stage.anoxinon.de IN CNAME .
 lemmy.tgxn.net IN CNAME .
@@ -501,6 +501,8 @@ lemmy.today IN CNAME .
 *.lemmy.today IN CNAME .
 lemmy.uhhoh.com IN CNAME .
 *.lemmy.uhhoh.com IN CNAME .
+lemmy.unboiled.info IN CNAME .
+*.lemmy.unboiled.info IN CNAME .
 lemmy.uninsane.org IN CNAME .
 *.lemmy.uninsane.org IN CNAME .
 lemmy.world IN CNAME .
@@ -531,8 +533,6 @@ likee.video IN CNAME .
 *.likee.video IN CNAME .
 likeevideo.com IN CNAME .
 *.likeevideo.com IN CNAME .
-liminalgici.spacc.eu.org IN CNAME .
-*.liminalgici.spacc.eu.org IN CNAME .
 lin.ee IN CNAME .
 *.lin.ee IN CNAME .
 line-apps.com IN CNAME .
@@ -569,8 +569,6 @@ lnkd.in IN CNAME .
 *.lnkd.in IN CNAME .
 lty.f5.si IN CNAME .
 *.lty.f5.si IN CNAME .
-lust4love.eu.org IN CNAME .
-*.lust4love.eu.org IN CNAME .
 m.it.hs-worms.de IN CNAME .
 *.m.it.hs-worms.de IN CNAME .
 m.me IN CNAME .
@@ -587,12 +585,12 @@ mamba.ru IN CNAME .
 *.mamba.ru IN CNAME .
 mamot.fr IN CNAME .
 *.mamot.fr IN CNAME .
+marchine.tail8bb7a3.ts.net IN CNAME .
+*.marchine.tail8bb7a3.ts.net IN CNAME .
 mas.to IN CNAME .
 *.mas.to IN CNAME .
 mast.abc.se IN CNAME .
 *.mast.abc.se IN CNAME .
-mast.eu.org IN CNAME .
-*.mast.eu.org IN CNAME .
 mast.rbg-l.de IN CNAME .
 *.mast.rbg-l.de IN CNAME .
 masto.ai IN CNAME .
@@ -761,12 +759,12 @@ media.interior.edu.uy IN CNAME .
 *.media.interior.edu.uy IN CNAME .
 media.nolog.cz IN CNAME .
 *.media.nolog.cz IN CNAME .
+media.privacyinternational.org IN CNAME .
+*.media.privacyinternational.org IN CNAME .
 mementomori.social IN CNAME .
 *.mementomori.social IN CNAME .
 meow.social IN CNAME .
 *.meow.social IN CNAME .
-merping.synth.download IN CNAME .
-*.merping.synth.download IN CNAME .
 messenger.com IN CNAME .
 *.messenger.com IN CNAME .
 metalhead.club IN CNAME .
@@ -775,8 +773,6 @@ mi.kitsunebi-ya.com IN CNAME .
 *.mi.kitsunebi-ya.com IN CNAME .
 mi.suiteru-space.net IN CNAME .
 *.mi.suiteru-space.net IN CNAME .
-micro.blogs.princeton.edu IN CNAME .
-*.micro.blogs.princeton.edu IN CNAME .
 mindly.social IN CNAME .
 *.mindly.social IN CNAME .
 mirtesen.ru IN CNAME .
@@ -787,10 +783,10 @@ misskey.argentum-lacrima.live-on.net IN CNAME .
 *.misskey.argentum-lacrima.live-on.net IN CNAME .
 misskey.io IN CNAME .
 *.misskey.io IN CNAME .
-misskey.kohakuserver.f5.si IN CNAME .
-*.misskey.kohakuserver.f5.si IN CNAME .
 misskey.nukumori-sky.net IN CNAME .
 *.misskey.nukumori-sky.net IN CNAME .
+misskey.pancakecats.qzz.io IN CNAME .
+*.misskey.pancakecats.qzz.io IN CNAME .
 misskey.soda-net.com IN CNAME .
 *.misskey.soda-net.com IN CNAME .
 mk.absturztau.be IN CNAME .
@@ -915,12 +911,8 @@ nrw.social IN CNAME .
 *.nrw.social IN CNAME .
 ntr.jp.net IN CNAME .
 *.ntr.jp.net IN CNAME .
-nukers-misskey.hpc-densi.f5.si IN CNAME .
-*.nukers-misskey.hpc-densi.f5.si IN CNAME .
 nyon.marimo-net.com IN CNAME .
 *.nyon.marimo-net.com IN CNAME .
-oddte.ch IN CNAME .
-*.oddte.ch IN CNAME .
 odycdn.com IN CNAME .
 *.odycdn.com IN CNAME .
 odysee.com IN CNAME .
@@ -1001,8 +993,6 @@ peertube.livespotting.com IN CNAME .
 *.peertube.livespotting.com IN CNAME .
 peertube.mit.edu IN CNAME .
 *.peertube.mit.edu IN CNAME .
-peertube.monlycee.net IN CNAME .
-*.peertube.monlycee.net IN CNAME .
 peertube.nadeko.net IN CNAME .
 *.peertube.nadeko.net IN CNAME .
 peertube.opencloud.lu IN CNAME .
@@ -1021,8 +1011,6 @@ people.kernel.org IN CNAME .
 *.people.kernel.org IN CNAME .
 periscope.tv IN CNAME .
 *.periscope.tv IN CNAME .
-petlover.eu.org IN CNAME .
-*.petlover.eu.org IN CNAME .
 phijkchu.com IN CNAME .
 *.phijkchu.com IN CNAME .
 phpc.social IN CNAME .
@@ -1121,6 +1109,8 @@ pixelfed.uno IN CNAME .
 *.pixelfed.uno IN CNAME .
 pixels.brunner.ninja IN CNAME .
 *.pixels.brunner.ninja IN CNAME .
+pl.chipmunk.land IN CNAME .
+*.pl.chipmunk.land IN CNAME .
 play.dotlan.net IN CNAME .
 *.play.dotlan.net IN CNAME .
 pleroma.envs.net IN CNAME .
@@ -1149,8 +1139,6 @@ pxlmo.com IN CNAME .
 *.pxlmo.com IN CNAME .
 quora.com IN CNAME .
 *.quora.com IN CNAME .
-ramen-fsm.eu.org IN CNAME .
-*.ramen-fsm.eu.org IN CNAME .
 rblind.com IN CNAME .
 *.rblind.com IN CNAME .
 reactjs.org IN CNAME .
@@ -1171,8 +1159,6 @@ reddthat.com IN CNAME .
 *.reddthat.com IN CNAME .
 retrofed.com IN CNAME .
 *.retrofed.com IN CNAME .
-rimworld.gallery IN CNAME .
-*.rimworld.gallery IN CNAME .
 ruhr.social IN CNAME .
 *.ruhr.social IN CNAME .
 s.thenautilus.net IN CNAME .
@@ -1197,14 +1183,14 @@ sfba.social IN CNAME .
 *.sfba.social IN CNAME .
 sh.itjust.works IN CNAME .
 *.sh.itjust.works IN CNAME .
-shark.octt.eu.org IN CNAME .
-*.shark.octt.eu.org IN CNAME .
 shi.meowing.de IN CNAME .
 *.shi.meowing.de IN CNAME .
 shitpisscum.mooo.com IN CNAME .
 *.shitpisscum.mooo.com IN CNAME .
 shiyi.lu.eu.org IN CNAME .
 *.shiyi.lu.eu.org IN CNAME .
+signalskey.signal-st.com IN CNAME .
+*.signalskey.signal-st.com IN CNAME .
 simonwillison.net IN CNAME .
 *.simonwillison.net IN CNAME .
 slrpnk.net IN CNAME .
@@ -1227,6 +1213,8 @@ snssdk.com IN CNAME .
 *.snssdk.com IN CNAME .
 social-md.wunderground.com IN CNAME .
 *.social-md.wunderground.com IN CNAME .
+social-t.uibk.ac.at IN CNAME .
+*.social-t.uibk.ac.at IN CNAME .
 social-test.sunet.se IN CNAME .
 *.social-test.sunet.se IN CNAME .
 social.aa.net.uk IN CNAME .
@@ -1239,6 +1227,8 @@ social.anoxinon.de IN CNAME .
 *.social.anoxinon.de IN CNAME .
 social.bitdrift.io IN CNAME .
 *.social.bitdrift.io IN CNAME .
+social.blogpreston.co.uk IN CNAME .
+*.social.blogpreston.co.uk IN CNAME .
 social.bund.de IN CNAME .
 *.social.bund.de IN CNAME .
 social.c3l.lu IN CNAME .
@@ -1331,8 +1321,6 @@ social.muenchen.de IN CNAME .
 *.social.muenchen.de IN CNAME .
 social.museus.gov.br IN CNAME .
 *.social.museus.gov.br IN CNAME .
-social.neuronal.ia.br IN CNAME .
-*.social.neuronal.ia.br IN CNAME .
 social.ngi.eu IN CNAME .
 *.social.ngi.eu IN CNAME .
 social.numerique.gouv.fr IN CNAME .
@@ -1379,12 +1367,12 @@ social.uibk.ac.at IN CNAME .
 *.social.uibk.ac.at IN CNAME .
 social.uji.es IN CNAME .
 *.social.uji.es IN CNAME .
+social.uni-muenster.de IN CNAME .
+*.social.uni-muenster.de IN CNAME .
 social.vivaldi.net IN CNAME .
 *.social.vivaldi.net IN CNAME .
 social.vlhl.dev IN CNAME .
 *.social.vlhl.dev IN CNAME .
-social.wickedsalem.com IN CNAME .
-*.social.wickedsalem.com IN CNAME .
 social.wikimedia.de IN CNAME .
 *.social.wikimedia.de IN CNAME .
 social.xwiki.com IN CNAME .
@@ -1409,8 +1397,6 @@ szmer.info IN CNAME .
 *.szmer.info IN CNAME .
 t.co IN CNAME .
 *.t.co IN CNAME .
-taicang.dpdns.org IN CNAME .
-*.taicang.dpdns.org IN CNAME .
 tardigram.com IN CNAME .
 *.tardigram.com IN CNAME .
 teapaw.org IN CNAME .
@@ -1623,8 +1609,6 @@ vhs.absturztau.be IN CNAME .
 *.vhs.absturztau.be IN CNAME .
 vid.prometheus.systems IN CNAME .
 *.vid.prometheus.systems IN CNAME .
-video.antopie.org IN CNAME .
-*.video.antopie.org IN CNAME .
 video.barcelo.ynh.fr IN CNAME .
 *.video.barcelo.ynh.fr IN CNAME .
 video.bilecik.edu.tr IN CNAME .
@@ -1663,6 +1647,8 @@ video.stuve-bamberg.de IN CNAME .
 *.video.stuve-bamberg.de IN CNAME .
 video2.jigmedatse.com IN CNAME .
 *.video2.jigmedatse.com IN CNAME .
+videos-passages.huma-num.fr IN CNAME .
+*.videos-passages.huma-num.fr IN CNAME .
 videos.cemea.org IN CNAME .
 *.videos.cemea.org IN CNAME .
 videos.cloudron.io IN CNAME .
@@ -1727,8 +1713,6 @@ welt.all.de IN CNAME .
 *.welt.all.de IN CNAME .
 wetdry.world IN CNAME .
 *.wetdry.world IN CNAME .
-wf.sofita.noho.st IN CNAME .
-*.wf.sofita.noho.st IN CNAME .
 wi2-fediverse.win.kit.edu IN CNAME .
 *.wi2-fediverse.win.kit.edu IN CNAME .
 wibes.ru IN CNAME .
@@ -1767,8 +1751,6 @@ zhihu.com IN CNAME .
 *.zhihu.com IN CNAME .
 zhimg.com IN CNAME .
 *.zhimg.com IN CNAME .
-zia.io IN CNAME .
-*.zia.io IN CNAME .
 zijieapi.com IN CNAME .
 *.zijieapi.com IN CNAME .
 zirk.us IN CNAME .

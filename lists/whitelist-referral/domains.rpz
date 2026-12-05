@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796356730 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796442540 12h 15m 3w 3h
 1-aclk.net IN CNAME .
 *.1-aclk.net IN CNAME .
 1aurl.io IN CNAME .
@@ -235,6 +235,8 @@ adservice.google.at IN CNAME .
 *.adservice.google.at IN CNAME .
 adservice.google.ca IN CNAME .
 *.adservice.google.ca IN CNAME .
+adservice.google.cc IN CNAME .
+*.adservice.google.cc IN CNAME .
 adservice.google.ch IN CNAME .
 *.adservice.google.ch IN CNAME .
 adservice.google.co.id IN CNAME .
@@ -247,6 +249,8 @@ adservice.google.co.jp IN CNAME .
 *.adservice.google.co.jp IN CNAME .
 adservice.google.co.kr IN CNAME .
 *.adservice.google.co.kr IN CNAME .
+adservice.google.co.ma IN CNAME .
+*.adservice.google.co.ma IN CNAME .
 adservice.google.co.th IN CNAME .
 *.adservice.google.co.th IN CNAME .
 adservice.google.co.uk IN CNAME .
@@ -303,6 +307,8 @@ adservice.google.ie IN CNAME .
 *.adservice.google.ie IN CNAME .
 adservice.google.it IN CNAME .
 *.adservice.google.it IN CNAME .
+adservice.google.li IN CNAME .
+*.adservice.google.li IN CNAME .
 adservice.google.lt IN CNAME .
 *.adservice.google.lt IN CNAME .
 adservice.google.nl IN CNAME .
@@ -477,6 +483,8 @@ app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
 app1a.outreach.io IN CNAME .
 *.app1a.outreach.io IN CNAME .
+app1b.outreach.io IN CNAME .
+*.app1b.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
@@ -495,8 +503,6 @@ app2a.gateway.portal.outreach.io IN CNAME .
 *.app2a.gateway.portal.outreach.io IN CNAME .
 app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
-app2b.outreach.io IN CNAME .
-*.app2b.outreach.io IN CNAME .
 app2c.gateway.portal.outreach.io IN CNAME .
 *.app2c.gateway.portal.outreach.io IN CNAME .
 app2c.outreach.io IN CNAME .
@@ -553,6 +559,8 @@ aylink.co IN CNAME .
 *.aylink.co IN CNAME .
 banners.livepartners.com IN CNAME .
 *.banners.livepartners.com IN CNAME .
+bapi-01.moengage.com IN CNAME .
+*.bapi-01.moengage.com IN CNAME .
 bapi-02.moengage.com IN CNAME .
 *.bapi-02.moengage.com IN CNAME .
 bapi-04.moengage.com IN CNAME .
@@ -807,8 +815,6 @@ click.mlsend.com IN CNAME .
 *.click.mlsend.com IN CNAME .
 click.myctm.canadiantire.ca IN CNAME .
 *.click.myctm.canadiantire.ca IN CNAME .
-click.mz.simba.taobao.com IN CNAME .
-*.click.mz.simba.taobao.com IN CNAME .
 click.o.delta.com IN CNAME .
 *.click.o.delta.com IN CNAME .
 click.pstmrk.it IN CNAME .
@@ -1045,8 +1051,6 @@ edge-east.customer.io IN CNAME .
 *.edge-east.customer.io IN CNAME .
 edge-eu.customer.io IN CNAME .
 *.edge-eu.customer.io IN CNAME .
-edge-west.customer.io IN CNAME .
-*.edge-west.customer.io IN CNAME .
 ek8.voyage-prive.com IN CNAME .
 *.ek8.voyage-prive.com IN CNAME .
 els-cdn.exponea.com IN CNAME .
@@ -1245,8 +1249,6 @@ imp.i114863.net IN CNAME .
 *.imp.i114863.net IN CNAME .
 imp.i116503.net IN CNAME .
 *.imp.i116503.net IN CNAME .
-imp.i182465.net IN CNAME .
-*.imp.i182465.net IN CNAME .
 imp.i201009.net IN CNAME .
 *.imp.i201009.net IN CNAME .
 imp.i215020.net IN CNAME .
@@ -1589,8 +1591,6 @@ mkto-ab300013.com IN CNAME .
 *.mkto-ab300013.com IN CNAME .
 mkto-ab300154.com IN CNAME .
 *.mkto-ab300154.com IN CNAME .
-mkto-ab310056.com IN CNAME .
-*.mkto-ab310056.com IN CNAME .
 mkto-ab320182.com IN CNAME .
 *.mkto-ab320182.com IN CNAME .
 mkto-ab330018.com IN CNAME .
@@ -1635,6 +1635,8 @@ mkto-ab540143.com IN CNAME .
 *.mkto-ab540143.com IN CNAME .
 mkto-ab550041.com IN CNAME .
 *.mkto-ab550041.com IN CNAME .
+mkto-ab550140.com IN CNAME .
+*.mkto-ab550140.com IN CNAME .
 mkto-ab560068.com IN CNAME .
 *.mkto-ab560068.com IN CNAME .
 mkto-ab570052.com IN CNAME .
@@ -1665,12 +1667,8 @@ mkto-abc0203.com IN CNAME .
 *.mkto-abc0203.com IN CNAME .
 mkto-abj0022.com IN CNAME .
 *.mkto-abj0022.com IN CNAME .
-mkto-abm0229.com IN CNAME .
-*.mkto-abm0229.com IN CNAME .
 mkto-cs0007.com IN CNAME .
 *.mkto-cs0007.com IN CNAME .
-mkto-d0064.com IN CNAME .
-*.mkto-d0064.com IN CNAME .
 mkto-d0071.com IN CNAME .
 *.mkto-d0071.com IN CNAME .
 mkto-e0126.com IN CNAME .
@@ -1793,6 +1791,8 @@ mkto-sj190104.com IN CNAME .
 *.mkto-sj190104.com IN CNAME .
 mkto-sj200201.com IN CNAME .
 *.mkto-sj200201.com IN CNAME .
+mkto-sj210057.com IN CNAME .
+*.mkto-sj210057.com IN CNAME .
 mkto-sj210111.com IN CNAME .
 *.mkto-sj210111.com IN CNAME .
 mkto-sj210146.com IN CNAME .
@@ -1805,6 +1805,8 @@ mkto-sj220192.com IN CNAME .
 *.mkto-sj220192.com IN CNAME .
 mkto-sj240021.com IN CNAME .
 *.mkto-sj240021.com IN CNAME .
+mkto-sj250062.com IN CNAME .
+*.mkto-sj250062.com IN CNAME .
 mkto-sj270078.com IN CNAME .
 *.mkto-sj270078.com IN CNAME .
 mkto-sj270080.com IN CNAME .
@@ -1837,6 +1839,8 @@ mkto-sjh0178.com IN CNAME .
 *.mkto-sjh0178.com IN CNAME .
 mkto-sji0183.com IN CNAME .
 *.mkto-sji0183.com IN CNAME .
+mkto-sjo0288.com IN CNAME .
+*.mkto-sjo0288.com IN CNAME .
 mkto-sn020063.com IN CNAME .
 *.mkto-sn020063.com IN CNAME .
 mkto-test.com IN CNAME .
@@ -2069,8 +2073,6 @@ redirect.tracify.ai IN CNAME .
 *.redirect.tracify.ai IN CNAME .
 redirect.viglink.com IN CNAME .
 *.redirect.viglink.com IN CNAME .
-redirect251.tagcommander.com IN CNAME .
-*.redirect251.tagcommander.com IN CNAME .
 redirect271.tagcommander.com IN CNAME .
 *.redirect271.tagcommander.com IN CNAME .
 redirect28.tagcommander.com IN CNAME .
@@ -2437,6 +2439,8 @@ suite63-cf.emarsys.net IN CNAME .
 *.suite63-cf.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
+suite67-cf.emarsys.net IN CNAME .
+*.suite67-cf.emarsys.net IN CNAME .
 suite7-cf.emarsys.net IN CNAME .
 *.suite7-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .
@@ -2489,8 +2493,6 @@ t.mmtrkr.com IN CNAME .
 *.t.mmtrkr.com IN CNAME .
 t.neory-tm.net IN CNAME .
 *.t.neory-tm.net IN CNAME .
-t.sidekickopen00-eu1.com IN CNAME .
-*.t.sidekickopen00-eu1.com IN CNAME .
 t.sidekickopen05-eu1.com IN CNAME .
 *.t.sidekickopen05-eu1.com IN CNAME .
 t.sidekickopen07-eu1.com IN CNAME .
@@ -2769,8 +2771,6 @@ trk.bc.footlocker.de IN CNAME .
 *.trk.bc.footlocker.de IN CNAME .
 trk.clptrk.com IN CNAME .
 *.trk.clptrk.com IN CNAME .
-trk.concthub.com IN CNAME .
-*.trk.concthub.com IN CNAME .
 trk.ecomm.lenovo.com IN CNAME .
 *.trk.ecomm.lenovo.com IN CNAME .
 trk.effiflw.com IN CNAME .

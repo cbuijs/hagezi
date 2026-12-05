@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796356733 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796442542 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -195,6 +195,8 @@ adservice.google.at IN CNAME .
 *.adservice.google.at IN CNAME .
 adservice.google.ca IN CNAME .
 *.adservice.google.ca IN CNAME .
+adservice.google.cc IN CNAME .
+*.adservice.google.cc IN CNAME .
 adservice.google.ch IN CNAME .
 *.adservice.google.ch IN CNAME .
 adservice.google.co.id IN CNAME .
@@ -207,6 +209,8 @@ adservice.google.co.jp IN CNAME .
 *.adservice.google.co.jp IN CNAME .
 adservice.google.co.kr IN CNAME .
 *.adservice.google.co.kr IN CNAME .
+adservice.google.co.ma IN CNAME .
+*.adservice.google.co.ma IN CNAME .
 adservice.google.co.th IN CNAME .
 *.adservice.google.co.th IN CNAME .
 adservice.google.co.uk IN CNAME .
@@ -263,6 +267,8 @@ adservice.google.ie IN CNAME .
 *.adservice.google.ie IN CNAME .
 adservice.google.it IN CNAME .
 *.adservice.google.it IN CNAME .
+adservice.google.li IN CNAME .
+*.adservice.google.li IN CNAME .
 adservice.google.lt IN CNAME .
 *.adservice.google.lt IN CNAME .
 adservice.google.nl IN CNAME .
@@ -401,6 +407,8 @@ app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
 app1a.outreach.io IN CNAME .
 *.app1a.outreach.io IN CNAME .
+app1b.outreach.io IN CNAME .
+*.app1b.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
@@ -419,8 +427,6 @@ app2a.gateway.portal.outreach.io IN CNAME .
 *.app2a.gateway.portal.outreach.io IN CNAME .
 app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
-app2b.outreach.io IN CNAME .
-*.app2b.outreach.io IN CNAME .
 app2c.gateway.portal.outreach.io IN CNAME .
 *.app2c.gateway.portal.outreach.io IN CNAME .
 app2c.outreach.io IN CNAME .
@@ -447,6 +453,8 @@ awstrack.me IN CNAME .
 *.awstrack.me IN CNAME .
 aylink.co IN CNAME .
 *.aylink.co IN CNAME .
+bapi-01.moengage.com IN CNAME .
+*.bapi-01.moengage.com IN CNAME .
 bapi-02.moengage.com IN CNAME .
 *.bapi-02.moengage.com IN CNAME .
 bapi-04.moengage.com IN CNAME .
@@ -653,8 +661,6 @@ click.mlsend.com IN CNAME .
 *.click.mlsend.com IN CNAME .
 click.myctm.canadiantire.ca IN CNAME .
 *.click.myctm.canadiantire.ca IN CNAME .
-click.mz.simba.taobao.com IN CNAME .
-*.click.mz.simba.taobao.com IN CNAME .
 click.o.delta.com IN CNAME .
 *.click.o.delta.com IN CNAME .
 click.pstmrk.it IN CNAME .
@@ -777,8 +783,6 @@ cts.vresp.com IN CNAME .
 *.cts.vresp.com IN CNAME .
 customtraffic.impactradius.com IN CNAME .
 *.customtraffic.impactradius.com IN CNAME .
-d-edgeconnect.media IN CNAME .
-*.d-edgeconnect.media IN CNAME .
 d.agkn.com IN CNAME .
 *.d.agkn.com IN CNAME .
 d.hodes.com IN CNAME .
@@ -827,8 +831,6 @@ edge-east.customer.io IN CNAME .
 *.edge-east.customer.io IN CNAME .
 edge-eu.customer.io IN CNAME .
 *.edge-eu.customer.io IN CNAME .
-edge-west.customer.io IN CNAME .
-*.edge-west.customer.io IN CNAME .
 ek8.voyage-prive.com IN CNAME .
 *.ek8.voyage-prive.com IN CNAME .
 els-cdn.exponea.com IN CNAME .
@@ -1295,8 +1297,6 @@ redirect.tracify.ai IN CNAME .
 *.redirect.tracify.ai IN CNAME .
 redirect.viglink.com IN CNAME .
 *.redirect.viglink.com IN CNAME .
-redirect251.tagcommander.com IN CNAME .
-*.redirect251.tagcommander.com IN CNAME .
 redirect271.tagcommander.com IN CNAME .
 *.redirect271.tagcommander.com IN CNAME .
 redirect28.tagcommander.com IN CNAME .
@@ -1607,6 +1607,8 @@ suite63-cf.emarsys.net IN CNAME .
 *.suite63-cf.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
+suite67-cf.emarsys.net IN CNAME .
+*.suite67-cf.emarsys.net IN CNAME .
 suite7-cf.emarsys.net IN CNAME .
 *.suite7-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .

@@ -1,6 +1,6 @@
 ; RPZ "NATIVE-WINOFFICE-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796354585 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796440804 12h 15m 3w 3h
 a-ring-fallback.msedge.net IN CNAME .
 *.a-ring-fallback.msedge.net IN CNAME .
 a-ring.msedge.net IN CNAME .
@@ -49,8 +49,6 @@ adstore.response.gcp.eastus.trafficmanager.net IN CNAME .
 *.adstore.response.gcp.eastus.trafficmanager.net IN CNAME .
 adsyndication.msn.com IN CNAME .
 *.adsyndication.msn.com IN CNAME .
-adsyndication.msn.com.nsatc.net IN CNAME .
-*.adsyndication.msn.com.nsatc.net IN CNAME .
 advertising.jp.msn.com IN CNAME .
 *.advertising.jp.msn.com IN CNAME .
 advertising.microsoft.com IN CNAME .
@@ -275,10 +273,6 @@ eaus2watcab01.blob.core.windows.net IN CNAME .
 *.eaus2watcab01.blob.core.windows.net IN CNAME .
 eaus2watcab02.blob.core.windows.net IN CNAME .
 *.eaus2watcab02.blob.core.windows.net IN CNAME .
-ecs.nel.measure.office.net.edf.fr IN CNAME .
-*.ecs.nel.measure.office.net.edf.fr IN CNAME .
-ecs.nel.measure.office.net.grt.edf.fr IN CNAME .
-*.ecs.nel.measure.office.net.grt.edf.fr IN CNAME .
 esc-visio-telemetry.officeapps.live.com IN CNAME .
 *.esc-visio-telemetry.officeapps.live.com IN CNAME .
 euc-excel-telemetry.officeapps.live.com IN CNAME .
@@ -365,6 +359,8 @@ i1.services.social.microsoft.com IN CNAME .
 *.i1.services.social.microsoft.com IN CNAME .
 ieonline.microsoft.com IN CNAME .
 *.ieonline.microsoft.com IN CNAME .
+in-asimov-leafs-events-data.trafficmanager.net IN CNAME .
+*.in-asimov-leafs-events-data.trafficmanager.net IN CNAME .
 in.appcenter.ms IN CNAME .
 *.in.appcenter.ms IN CNAME .
 in.applicationinsights.azure.cn IN CNAME .
@@ -477,12 +473,16 @@ partnerfraudevents.trafficmanager.net IN CNAME .
 *.partnerfraudevents.trafficmanager.net IN CNAME .
 pgtbr1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtbr1-excel-telemetry-vip.officeapps.live.com IN CNAME .
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
+*.pgtbr1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
 pgtbr2-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtbr2-excel-telemetry-vip.officeapps.live.com IN CNAME .
 pgtbr2-word-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtbr2-word-telemetry-vip.officeapps.live.com IN CNAME .
 pgtca1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgtca1-excel-telemetry-vip.officeapps.live.com IN CNAME .
+pgtca1-word-telemetry-vip.officeapps.live.com IN CNAME .
+*.pgtca1-word-telemetry-vip.officeapps.live.com IN CNAME .
 pgteu1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 *.pgteu1-excel-telemetry-vip.officeapps.live.com IN CNAME .
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com IN CNAME .
@@ -683,6 +683,8 @@ stjjp.msn.com IN CNAME .
 *.stjjp.msn.com IN CNAME .
 swiftanalyticsprod.servicebus.windows.net IN CNAME .
 *.swiftanalyticsprod.servicebus.windows.net IN CNAME .
+t-ring-fallback-s2.msedge.net IN CNAME .
+*.t-ring-fallback-s2.msedge.net IN CNAME .
 t-ring-fallback.msedge.net IN CNAME .
 *.t-ring-fallback.msedge.net IN CNAME .
 t-ring-fallbacks1.msedge.net IN CNAME .
@@ -737,8 +739,6 @@ ukc-onenote-telemetry.officeapps.live.com IN CNAME .
 *.ukc-onenote-telemetry.officeapps.live.com IN CNAME .
 ukc-visio-telemetry.officeapps.live.com IN CNAME .
 *.ukc-visio-telemetry.officeapps.live.com IN CNAME .
-us-mesh-events-data-leafs.trafficmanager.net IN CNAME .
-*.us-mesh-events-data-leafs.trafficmanager.net IN CNAME .
 us1-excel-telemetry.officeapps.live.com IN CNAME .
 *.us1-excel-telemetry.officeapps.live.com IN CNAME .
 us1-powerpoint-telemetry.officeapps.live.com IN CNAME .
