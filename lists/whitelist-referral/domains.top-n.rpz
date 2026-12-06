@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796442542 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796529066 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -303,6 +303,8 @@ af.moshimo.com IN CNAME .
 *.af.moshimo.com IN CNAME .
 affiliate.api.rakuten.com.tw IN CNAME .
 *.affiliate.api.rakuten.com.tw IN CNAME .
+affiliate.logitravel.com IN CNAME .
+*.affiliate.logitravel.com IN CNAME .
 affiliatefuture.com IN CNAME .
 *.affiliatefuture.com IN CNAME .
 affilired.com IN CNAME .
@@ -407,8 +409,6 @@ app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
 app1a.outreach.io IN CNAME .
 *.app1a.outreach.io IN CNAME .
-app1b.outreach.io IN CNAME .
-*.app1b.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
@@ -509,6 +509,8 @@ c2.piano.io IN CNAME .
 *.c2.piano.io IN CNAME .
 c2827.dotomi.com IN CNAME .
 *.c2827.dotomi.com IN CNAME .
+c2990.dotomi.com IN CNAME .
+*.c2990.dotomi.com IN CNAME .
 cadent-match.dotomi.com IN CNAME .
 *.cadent-match.dotomi.com IN CNAME .
 callback.api.qgraph.io IN CNAME .
@@ -537,8 +539,6 @@ cdn.eu1.exponea.com IN CNAME .
 *.cdn.eu1.exponea.com IN CNAME .
 cdn.exponea.com IN CNAME .
 *.cdn.exponea.com IN CNAME .
-cdn.ftspecialist.exponea.com IN CNAME .
-*.cdn.ftspecialist.exponea.com IN CNAME .
 cdn.mie.exponea.com IN CNAME .
 *.cdn.mie.exponea.com IN CNAME .
 cdn.network.exponea.com IN CNAME .
@@ -1141,8 +1141,6 @@ micpn.com IN CNAME .
 *.micpn.com IN CNAME .
 mjt.lu IN CNAME .
 *.mjt.lu IN CNAME .
-mkto-mailer.jetbrains.com IN CNAME .
-*.mkto-mailer.jetbrains.com IN CNAME .
 mkto-test.com IN CNAME .
 *.mkto-test.com IN CNAME .
 mkto-trk.cisco.com IN CNAME .
@@ -1453,6 +1451,8 @@ sites.hscoscdn-eu1.net IN CNAME .
 *.sites.hscoscdn-eu1.net IN CNAME .
 sites.hscoscdn-na2.net IN CNAME .
 *.sites.hscoscdn-na2.net IN CNAME .
+sites.hscoscdn-na3.net IN CNAME .
+*.sites.hscoscdn-na3.net IN CNAME .
 sites.hscoscdn00.net IN CNAME .
 *.sites.hscoscdn00.net IN CNAME .
 sites.hscoscdn10.net IN CNAME .
@@ -1545,6 +1545,8 @@ suite33.emarsys.net IN CNAME .
 *.suite33.emarsys.net IN CNAME .
 suite34.emarsys.net IN CNAME .
 *.suite34.emarsys.net IN CNAME .
+suite36-cdnnet.emarsys.net IN CNAME .
+*.suite36-cdnnet.emarsys.net IN CNAME .
 suite37.emarsys.net IN CNAME .
 *.suite37.emarsys.net IN CNAME .
 suite38-cf.emarsys.net IN CNAME .
@@ -1597,8 +1599,6 @@ suite58.emarsys.net IN CNAME .
 *.suite58.emarsys.net IN CNAME .
 suite59.emarsys.net IN CNAME .
 *.suite59.emarsys.net IN CNAME .
-suite6-cf.emarsys.net IN CNAME .
-*.suite6-cf.emarsys.net IN CNAME .
 suite6.emarsys.net IN CNAME .
 *.suite6.emarsys.net IN CNAME .
 suite60.emarsys.net IN CNAME .
@@ -1607,8 +1607,6 @@ suite63-cf.emarsys.net IN CNAME .
 *.suite63-cf.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
-suite67-cf.emarsys.net IN CNAME .
-*.suite67-cf.emarsys.net IN CNAME .
 suite7-cf.emarsys.net IN CNAME .
 *.suite7-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .

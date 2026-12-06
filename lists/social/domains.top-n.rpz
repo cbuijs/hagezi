@@ -1,6 +1,6 @@
 ; RPZ "SOCIAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796442064 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796528613 12h 15m 3w 3h
 0xdd.org.ru IN CNAME .
 *.0xdd.org.ru IN CNAME .
 101010.pl IN CNAME .
@@ -423,6 +423,8 @@ kaiheila.cn IN CNAME .
 *.kaiheila.cn IN CNAME .
 kbin.earth IN CNAME .
 *.kbin.earth IN CNAME .
+kbin.melroy.org IN CNAME .
+*.kbin.melroy.org IN CNAME .
 kino.kompot.si IN CNAME .
 *.kino.kompot.si IN CNAME .
 kiwi.soda.jp.eu.org IN CNAME .
@@ -469,8 +471,6 @@ lemmy.frozeninferno.xyz IN CNAME .
 *.lemmy.frozeninferno.xyz IN CNAME .
 lemmy.funami.tech IN CNAME .
 *.lemmy.funami.tech IN CNAME .
-lemmy.grey.fail IN CNAME .
-*.lemmy.grey.fail IN CNAME .
 lemmy.helvetet.eu IN CNAME .
 *.lemmy.helvetet.eu IN CNAME .
 lemmy.hogru.ch IN CNAME .
@@ -589,16 +589,12 @@ marchine.tail8bb7a3.ts.net IN CNAME .
 *.marchine.tail8bb7a3.ts.net IN CNAME .
 mas.to IN CNAME .
 *.mas.to IN CNAME .
-mast.abc.se IN CNAME .
-*.mast.abc.se IN CNAME .
 mast.rbg-l.de IN CNAME .
 *.mast.rbg-l.de IN CNAME .
 masto.ai IN CNAME .
 *.masto.ai IN CNAME .
 masto.craftcms.com IN CNAME .
 *.masto.craftcms.com IN CNAME .
-masto.es IN CNAME .
-*.masto.es IN CNAME .
 masto.hackers.town IN CNAME .
 *.masto.hackers.town IN CNAME .
 masto.host IN CNAME .
@@ -657,8 +653,6 @@ mastodon.gamedev.place IN CNAME .
 *.mastodon.gamedev.place IN CNAME .
 mastodon.green IN CNAME .
 *.mastodon.green IN CNAME .
-mastodon.grey.fail IN CNAME .
-*.mastodon.grey.fail IN CNAME .
 mastodon.grin.hu IN CNAME .
 *.mastodon.grin.hu IN CNAME .
 mastodon.haojia-wu.com IN CNAME .
@@ -831,8 +825,6 @@ myamisskey.ddo.jp IN CNAME .
 *.myamisskey.ddo.jp IN CNAME .
 mycdn.me IN CNAME .
 *.mycdn.me IN CNAME .
-nerdculture.de IN CNAME .
-*.nerdculture.de IN CNAME .
 newsie.social IN CNAME .
 *.newsie.social IN CNAME .
 newskey.ja-jp.org IN CNAME .
