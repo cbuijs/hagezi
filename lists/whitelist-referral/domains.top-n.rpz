@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796788544 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1796875057 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -191,6 +191,8 @@ ads.revjet.com IN CNAME .
 *.ads.revjet.com IN CNAME .
 adservice.google.ae IN CNAME .
 *.adservice.google.ae IN CNAME .
+adservice.google.at IN CNAME .
+*.adservice.google.at IN CNAME .
 adservice.google.ca IN CNAME .
 *.adservice.google.ca IN CNAME .
 adservice.google.co.id IN CNAME .
@@ -245,8 +247,6 @@ adservice.google.dk IN CNAME .
 *.adservice.google.dk IN CNAME .
 adservice.google.es IN CNAME .
 *.adservice.google.es IN CNAME .
-adservice.google.fi IN CNAME .
-*.adservice.google.fi IN CNAME .
 adservice.google.fr IN CNAME .
 *.adservice.google.fr IN CNAME .
 adservice.google.gr IN CNAME .
@@ -267,8 +267,6 @@ adservice.google.no IN CNAME .
 *.adservice.google.no IN CNAME .
 adservice.google.pl IN CNAME .
 *.adservice.google.pl IN CNAME .
-adservice.google.ro IN CNAME .
-*.adservice.google.ro IN CNAME .
 adservice.google.rs IN CNAME .
 *.adservice.google.rs IN CNAME .
 adservice.google.ru IN CNAME .
@@ -307,8 +305,6 @@ amazon-value-service.com IN CNAME .
 *.amazon-value-service.com IN CNAME .
 amnet.tw IN CNAME .
 *.amnet.tw IN CNAME .
-amway-cdn.exponea.com IN CNAME .
-*.amway-cdn.exponea.com IN CNAME .
 analytics-eu.trustyou.com IN CNAME .
 *.analytics-eu.trustyou.com IN CNAME .
 analytics-prd.aws.wehaa.net IN CNAME .
@@ -417,8 +413,6 @@ app2a.gateway.portal.outreach.io IN CNAME .
 *.app2a.gateway.portal.outreach.io IN CNAME .
 app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
-app2c.gateway.portal.outreach.io IN CNAME .
-*.app2c.gateway.portal.outreach.io IN CNAME .
 app2c.outreach.io IN CNAME .
 *.app2c.outreach.io IN CNAME .
 app3.salesmanago.pl IN CNAME .
@@ -693,8 +687,6 @@ clk.im-apps.net IN CNAME .
 *.clk.im-apps.net IN CNAME .
 clk.wargaming.net IN CNAME .
 *.clk.wargaming.net IN CNAME .
-cloudmail15.netcore.co.in IN CNAME .
-*.cloudmail15.netcore.co.in IN CNAME .
 cloudmail17.netcore.co.in IN CNAME .
 *.cloudmail17.netcore.co.in IN CNAME .
 cloudmail18.netcore.co.in IN CNAME .
@@ -821,8 +813,6 @@ email-link.adtidy.org IN CNAME .
 *.email-link.adtidy.org IN CNAME .
 email-tracking.infobip.com IN CNAME .
 *.email-tracking.infobip.com IN CNAME .
-email.microsoft.com IN CNAME .
-*.email.microsoft.com IN CNAME .
 email.microsoftonline.com IN CNAME .
 *.email.microsoftonline.com IN CNAME .
 email.office.com IN CNAME .
@@ -953,6 +943,8 @@ jsv3.recruitics.com IN CNAME .
 *.jsv3.recruitics.com IN CNAME .
 judge.me IN CNAME .
 *.judge.me IN CNAME .
+k.cocooncenter.com IN CNAME .
+*.k.cocooncenter.com IN CNAME .
 kelkoogroup.net IN CNAME .
 *.kelkoogroup.net IN CNAME .
 khb-cdn.exponea.com IN CNAME .
@@ -1017,6 +1009,8 @@ m-7uz3v.custobar.com IN CNAME .
 *.m-7uz3v.custobar.com IN CNAME .
 m-ax.custobar.com IN CNAME .
 *.m-ax.custobar.com IN CNAME .
+m-b2o72.custobar.com IN CNAME .
+*.m-b2o72.custobar.com IN CNAME .
 m-bcta6.custobar.com IN CNAME .
 *.m-bcta6.custobar.com IN CNAME .
 m-bzp7z.custobar.com IN CNAME .
@@ -1027,6 +1021,8 @@ m-fi32s.custobar.com IN CNAME .
 *.m-fi32s.custobar.com IN CNAME .
 m-gs5w6.custobar.com IN CNAME .
 *.m-gs5w6.custobar.com IN CNAME .
+m-gzmk5.custobar.com IN CNAME .
+*.m-gzmk5.custobar.com IN CNAME .
 m-hbr.custobar.com IN CNAME .
 *.m-hbr.custobar.com IN CNAME .
 m-hju7x.custobar.com IN CNAME .
@@ -1041,8 +1037,6 @@ m-lka.custobar.com IN CNAME .
 *.m-lka.custobar.com IN CNAME .
 m-mmasd.custobar.com IN CNAME .
 *.m-mmasd.custobar.com IN CNAME .
-m-nxt.custobar.com IN CNAME .
-*.m-nxt.custobar.com IN CNAME .
 m-oszhr.custobar.com IN CNAME .
 *.m-oszhr.custobar.com IN CNAME .
 m-s6iau.custobar.com IN CNAME .
@@ -1057,10 +1051,10 @@ m-so.custobar.com IN CNAME .
 *.m-so.custobar.com IN CNAME .
 m-stz.custobar.com IN CNAME .
 *.m-stz.custobar.com IN CNAME .
-m-swt.custobar.com IN CNAME .
-*.m-swt.custobar.com IN CNAME .
 m-szy.custobar.com IN CNAME .
 *.m-szy.custobar.com IN CNAME .
+m-tfe.custobar.com IN CNAME .
+*.m-tfe.custobar.com IN CNAME .
 m-tmsif.custobar.com IN CNAME .
 *.m-tmsif.custobar.com IN CNAME .
 m-tp3tv.custobar.com IN CNAME .
@@ -1231,6 +1225,8 @@ redir.wargaming.net IN CNAME .
 *.redir.wargaming.net IN CNAME .
 redirect.appmetrica.yandex.com IN CNAME .
 *.redirect.appmetrica.yandex.com IN CNAME .
+redirect.appmetrica.yandex.ru IN CNAME .
+*.redirect.appmetrica.yandex.ru IN CNAME .
 redirect.prod.experiment.routing.cloudfront.aws.a2z.com IN CNAME .
 *.redirect.prod.experiment.routing.cloudfront.aws.a2z.com IN CNAME .
 redirect.stripe1.prod.experiment.routing.cloudfront.aws.a2z.com IN CNAME .
@@ -1301,8 +1297,6 @@ rides.sng.link IN CNAME .
 *.rides.sng.link IN CNAME .
 rozetka-cdn.exponea.com IN CNAME .
 *.rozetka-cdn.exponea.com IN CNAME .
-rqkmqleab.cc.rs6.net IN CNAME .
-*.rqkmqleab.cc.rs6.net IN CNAME .
 run.admost.com IN CNAME .
 *.run.admost.com IN CNAME .
 rxnpit6ab.cc.rs6.net IN CNAME .
@@ -1421,6 +1415,42 @@ sp-trk.com IN CNAME .
 *.sp-trk.com IN CNAME .
 spgo.io IN CNAME .
 *.spgo.io IN CNAME .
+sponsored-ads.amazon.ae IN CNAME .
+*.sponsored-ads.amazon.ae IN CNAME .
+sponsored-ads.amazon.ca IN CNAME .
+*.sponsored-ads.amazon.ca IN CNAME .
+sponsored-ads.amazon.co.jp IN CNAME .
+*.sponsored-ads.amazon.co.jp IN CNAME .
+sponsored-ads.amazon.co.uk IN CNAME .
+*.sponsored-ads.amazon.co.uk IN CNAME .
+sponsored-ads.amazon.co.za IN CNAME .
+*.sponsored-ads.amazon.co.za IN CNAME .
+sponsored-ads.amazon.com IN CNAME .
+*.sponsored-ads.amazon.com IN CNAME .
+sponsored-ads.amazon.com.au IN CNAME .
+*.sponsored-ads.amazon.com.au IN CNAME .
+sponsored-ads.amazon.com.br IN CNAME .
+*.sponsored-ads.amazon.com.br IN CNAME .
+sponsored-ads.amazon.com.mx IN CNAME .
+*.sponsored-ads.amazon.com.mx IN CNAME .
+sponsored-ads.amazon.com.tr IN CNAME .
+*.sponsored-ads.amazon.com.tr IN CNAME .
+sponsored-ads.amazon.de IN CNAME .
+*.sponsored-ads.amazon.de IN CNAME .
+sponsored-ads.amazon.eg IN CNAME .
+*.sponsored-ads.amazon.eg IN CNAME .
+sponsored-ads.amazon.es IN CNAME .
+*.sponsored-ads.amazon.es IN CNAME .
+sponsored-ads.amazon.fr IN CNAME .
+*.sponsored-ads.amazon.fr IN CNAME .
+sponsored-ads.amazon.in IN CNAME .
+*.sponsored-ads.amazon.in IN CNAME .
+sponsored-ads.amazon.it IN CNAME .
+*.sponsored-ads.amazon.it IN CNAME .
+sponsored-ads.amazon.sa IN CNAME .
+*.sponsored-ads.amazon.sa IN CNAME .
+sponsored-ads.amazon.sg IN CNAME .
+*.sponsored-ads.amazon.sg IN CNAME .
 ssl.hurra.com IN CNAME .
 *.ssl.hurra.com IN CNAME .
 static-eu-ovh.cleverpush.com IN CNAME .
@@ -1433,8 +1463,6 @@ static.cleverpush.com IN CNAME .
 *.static.cleverpush.com IN CNAME .
 suite1-cf.emarsys.net IN CNAME .
 *.suite1-cf.emarsys.net IN CNAME .
-suite1.emarsys.net IN CNAME .
-*.suite1.emarsys.net IN CNAME .
 suite10.emarsys.net IN CNAME .
 *.suite10.emarsys.net IN CNAME .
 suite11.emarsys.net IN CNAME .
@@ -1447,6 +1475,8 @@ suite15.emarsys.net IN CNAME .
 *.suite15.emarsys.net IN CNAME .
 suite16.emarsys.net IN CNAME .
 *.suite16.emarsys.net IN CNAME .
+suite17.emarsys.net IN CNAME .
+*.suite17.emarsys.net IN CNAME .
 suite20.emarsys.net IN CNAME .
 *.suite20.emarsys.net IN CNAME .
 suite22-cf.emarsys.net IN CNAME .
@@ -1457,22 +1487,20 @@ suite24.emarsys.net IN CNAME .
 *.suite24.emarsys.net IN CNAME .
 suite25.emarsys.net IN CNAME .
 *.suite25.emarsys.net IN CNAME .
-suite26.emarsys.net IN CNAME .
-*.suite26.emarsys.net IN CNAME .
 suite27.emarsys.net IN CNAME .
 *.suite27.emarsys.net IN CNAME .
 suite29.emarsys.net IN CNAME .
 *.suite29.emarsys.net IN CNAME .
-suite3-cf.emarsys.net IN CNAME .
-*.suite3-cf.emarsys.net IN CNAME .
+suite3.emarsys.net IN CNAME .
+*.suite3.emarsys.net IN CNAME .
+suite30-cdnnet.emarsys.net IN CNAME .
+*.suite30-cdnnet.emarsys.net IN CNAME .
 suite30-cf.emarsys.net IN CNAME .
 *.suite30-cf.emarsys.net IN CNAME .
 suite30.emarsys.net IN CNAME .
 *.suite30.emarsys.net IN CNAME .
 suite31-cf.emarsys.net IN CNAME .
 *.suite31-cf.emarsys.net IN CNAME .
-suite33-cf.emarsys.net IN CNAME .
-*.suite33-cf.emarsys.net IN CNAME .
 suite33.emarsys.net IN CNAME .
 *.suite33.emarsys.net IN CNAME .
 suite34.emarsys.net IN CNAME .
@@ -1491,6 +1519,8 @@ suite41.emarsys.net IN CNAME .
 *.suite41.emarsys.net IN CNAME .
 suite45-cf.emarsys.net IN CNAME .
 *.suite45-cf.emarsys.net IN CNAME .
+suite45.emarsys.net IN CNAME .
+*.suite45.emarsys.net IN CNAME .
 suite46.emarsys.net IN CNAME .
 *.suite46.emarsys.net IN CNAME .
 suite48.emarsys.net IN CNAME .
@@ -1501,8 +1531,6 @@ suite50.emarsys.net IN CNAME .
 *.suite50.emarsys.net IN CNAME .
 suite51.emarsys.net IN CNAME .
 *.suite51.emarsys.net IN CNAME .
-suite52-cf.emarsys.net IN CNAME .
-*.suite52-cf.emarsys.net IN CNAME .
 suite52.emarsys.net IN CNAME .
 *.suite52.emarsys.net IN CNAME .
 suite54-cf.emarsys.net IN CNAME .
@@ -1685,8 +1713,6 @@ track34102166105.effiliation.com IN CNAME .
 *.track34102166105.effiliation.com IN CNAME .
 track34102167160.effiliation.com IN CNAME .
 *.track34102167160.effiliation.com IN CNAME .
-track35190150.effiliation.com IN CNAME .
-*.track35190150.effiliation.com IN CNAME .
 track35201101145.effiliation.com IN CNAME .
 *.track35201101145.effiliation.com IN CNAME .
 trackcmp.net IN CNAME .
