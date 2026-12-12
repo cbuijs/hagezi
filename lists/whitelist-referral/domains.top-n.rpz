@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1796961163 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797048110 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -269,8 +269,6 @@ adservice.google.ru IN CNAME .
 *.adservice.google.ru IN CNAME .
 adservice.google.se IN CNAME .
 *.adservice.google.se IN CNAME .
-adservice.google.sk IN CNAME .
-*.adservice.google.sk IN CNAME .
 adservice.google.vg IN CNAME .
 *.adservice.google.vg IN CNAME .
 adsmeasurement.com IN CNAME .
@@ -517,8 +515,6 @@ cdn.eu1.exponea.com IN CNAME .
 *.cdn.eu1.exponea.com IN CNAME .
 cdn.exponea.com IN CNAME .
 *.cdn.exponea.com IN CNAME .
-cdn.ftspecialist.exponea.com IN CNAME .
-*.cdn.ftspecialist.exponea.com IN CNAME .
 cdn.mie.exponea.com IN CNAME .
 *.cdn.mie.exponea.com IN CNAME .
 cdn.network.exponea.com IN CNAME .
@@ -649,8 +645,6 @@ click.s.kohls.com IN CNAME .
 *.click.s.kohls.com IN CNAME .
 click.s91.exacttarget.com IN CNAME .
 *.click.s91.exacttarget.com IN CNAME .
-click.simba.taobao.com IN CNAME .
-*.click.simba.taobao.com IN CNAME .
 click.taobao.com IN CNAME .
 *.click.taobao.com IN CNAME .
 click.trackier.io IN CNAME .
@@ -803,8 +797,6 @@ edge-east.customer.io IN CNAME .
 *.edge-east.customer.io IN CNAME .
 edge-eu.customer.io IN CNAME .
 *.edge-eu.customer.io IN CNAME .
-ek8.voyage-prive.com IN CNAME .
-*.ek8.voyage-prive.com IN CNAME .
 els-cdn.exponea.com IN CNAME .
 *.els-cdn.exponea.com IN CNAME .
 email-link.adtidy.org IN CNAME .
@@ -1015,6 +1007,8 @@ m-bzp7z.custobar.com IN CNAME .
 *.m-bzp7z.custobar.com IN CNAME .
 m-c5a3m.custobar.com IN CNAME .
 *.m-c5a3m.custobar.com IN CNAME .
+m-dsrbu.custobar.com IN CNAME .
+*.m-dsrbu.custobar.com IN CNAME .
 m-fi32s.custobar.com IN CNAME .
 *.m-fi32s.custobar.com IN CNAME .
 m-gs5w6.custobar.com IN CNAME .
@@ -1039,16 +1033,12 @@ m-oszhr.custobar.com IN CNAME .
 *.m-oszhr.custobar.com IN CNAME .
 m-s6iau.custobar.com IN CNAME .
 *.m-s6iau.custobar.com IN CNAME .
-m-sdcm5.custobar.com IN CNAME .
-*.m-sdcm5.custobar.com IN CNAME .
 m-sgd5h.custobar.com IN CNAME .
 *.m-sgd5h.custobar.com IN CNAME .
 m-she3s.custobar.com IN CNAME .
 *.m-she3s.custobar.com IN CNAME .
 m-so.custobar.com IN CNAME .
 *.m-so.custobar.com IN CNAME .
-m-stz.custobar.com IN CNAME .
-*.m-stz.custobar.com IN CNAME .
 m-szy.custobar.com IN CNAME .
 *.m-szy.custobar.com IN CNAME .
 m-tfe.custobar.com IN CNAME .
@@ -1485,16 +1475,18 @@ suite24.emarsys.net IN CNAME .
 *.suite24.emarsys.net IN CNAME .
 suite25.emarsys.net IN CNAME .
 *.suite25.emarsys.net IN CNAME .
+suite26.emarsys.net IN CNAME .
+*.suite26.emarsys.net IN CNAME .
 suite27.emarsys.net IN CNAME .
 *.suite27.emarsys.net IN CNAME .
 suite29.emarsys.net IN CNAME .
 *.suite29.emarsys.net IN CNAME .
+suite3-cf.emarsys.net IN CNAME .
+*.suite3-cf.emarsys.net IN CNAME .
 suite3.emarsys.net IN CNAME .
 *.suite3.emarsys.net IN CNAME .
 suite30-cdnnet.emarsys.net IN CNAME .
 *.suite30-cdnnet.emarsys.net IN CNAME .
-suite30-cf.emarsys.net IN CNAME .
-*.suite30-cf.emarsys.net IN CNAME .
 suite30.emarsys.net IN CNAME .
 *.suite30.emarsys.net IN CNAME .
 suite31-cf.emarsys.net IN CNAME .
@@ -1529,6 +1521,8 @@ suite50.emarsys.net IN CNAME .
 *.suite50.emarsys.net IN CNAME .
 suite51.emarsys.net IN CNAME .
 *.suite51.emarsys.net IN CNAME .
+suite52-cf.emarsys.net IN CNAME .
+*.suite52-cf.emarsys.net IN CNAME .
 suite52.emarsys.net IN CNAME .
 *.suite52.emarsys.net IN CNAME .
 suite54-cf.emarsys.net IN CNAME .
@@ -1557,12 +1551,10 @@ suite6.emarsys.net IN CNAME .
 *.suite6.emarsys.net IN CNAME .
 suite60.emarsys.net IN CNAME .
 *.suite60.emarsys.net IN CNAME .
-suite63-cf.emarsys.net IN CNAME .
-*.suite63-cf.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
-suite7-cf.emarsys.net IN CNAME .
-*.suite7-cf.emarsys.net IN CNAME .
+suite67-cf.emarsys.net IN CNAME .
+*.suite67-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .
 *.suite7.emarsys.net IN CNAME .
 suite8.emarsys.net IN CNAME .
