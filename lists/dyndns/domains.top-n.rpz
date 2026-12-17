@@ -1,6 +1,6 @@
 ; RPZ "DYNDNS-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797391048 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797477463 12h 15m 3w 3h
 1cooldns.com IN CNAME .
 *.1cooldns.com IN CNAME .
 25u.com IN CNAME .
@@ -229,6 +229,8 @@ dnsrd.com IN CNAME .
 *.dnsrd.com IN CNAME .
 does-it.net IN CNAME .
 *.does-it.net IN CNAME .
+doesntexist.com IN CNAME .
+*.doesntexist.com IN CNAME .
 dpdns.org IN CNAME .
 *.dpdns.org IN CNAME .
 drayddns.com IN CNAME .
@@ -821,6 +823,8 @@ sdp-mos.ru IN CNAME .
 *.sdp-mos.ru IN CNAME .
 securitytactics.com IN CNAME .
 *.securitytactics.com IN CNAME .
+selfip.biz IN CNAME .
+*.selfip.biz IN CNAME .
 selfip.com IN CNAME .
 *.selfip.com IN CNAME .
 selfip.info IN CNAME .
@@ -985,8 +989,6 @@ wicp.net IN CNAME .
 *.wicp.net IN CNAME .
 wikaba.com IN CNAME .
 *.wikaba.com IN CNAME .
-winco.com.br IN CNAME .
-*.winco.com.br IN CNAME .
 work.gd IN CNAME .
 *.work.gd IN CNAME .
 workisboring.com IN CNAME .
