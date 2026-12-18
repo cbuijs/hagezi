@@ -1,6 +1,6 @@
 ; RPZ "ANTI-PIRACY-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797477016 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797563416 12h 15m 3w 3h
 004430.xyz IN CNAME .
 *.004430.xyz IN CNAME .
 0123456789nonexistent.com IN CNAME .
@@ -45,6 +45,8 @@ $TTL 3600
 *.123movies-to.org IN CNAME .
 123movies-x.com IN CNAME .
 *.123movies-x.com IN CNAME .
+123movies-xyz.com IN CNAME .
+*.123movies-xyz.com IN CNAME .
 123movies.co.com IN CNAME .
 *.123movies.co.com IN CNAME .
 123movies.online IN CNAME .
@@ -317,8 +319,6 @@ anistar.org IN CNAME .
 *.anistar.org IN CNAME .
 anitube.in.ua IN CNAME .
 *.anitube.in.ua IN CNAME .
-aniwatch.ch IN CNAME .
-*.aniwatch.ch IN CNAME .
 aniwaves.ru IN CNAME .
 *.aniwaves.ru IN CNAME .
 aniworld.to IN CNAME .
@@ -619,6 +619,8 @@ cb01-ai.com IN CNAME .
 *.cb01-ai.com IN CNAME .
 cb01one.com IN CNAME .
 *.cb01one.com IN CNAME .
+cb01one.org IN CNAME .
+*.cb01one.org IN CNAME .
 cb01one.stream IN CNAME .
 *.cb01one.stream IN CNAME .
 cb01one.uno IN CNAME .
@@ -1029,8 +1031,6 @@ f4cineplex.myftp.org IN CNAME .
 *.f4cineplex.myftp.org IN CNAME .
 facai-tv.com IN CNAME .
 *.facai-tv.com IN CNAME .
-fandango.com IN CNAME .
-*.fandango.com IN CNAME .
 farma-lordfilm.art IN CNAME .
 *.farma-lordfilm.art IN CNAME .
 fast-torrent.ru IN CNAME .
@@ -1135,8 +1135,12 @@ flemmix.land IN CNAME .
 *.flemmix.land IN CNAME .
 flemmix.rip IN CNAME .
 *.flemmix.rip IN CNAME .
+flemmix.run IN CNAME .
+*.flemmix.run IN CNAME .
 flemmix.studio IN CNAME .
 *.flemmix.studio IN CNAME .
+flemmix.uno IN CNAME .
+*.flemmix.uno IN CNAME .
 flickeraddon.pages.dev IN CNAME .
 *.flickeraddon.pages.dev IN CNAME .
 flickermini.netlify.app IN CNAME .
@@ -1239,6 +1243,12 @@ futemax.engineer IN CNAME .
 *.futemax.engineer IN CNAME .
 futemax.feedback IN CNAME .
 *.futemax.feedback IN CNAME .
+futemax.gmbh IN CNAME .
+*.futemax.gmbh IN CNAME .
+futemax.holdings IN CNAME .
+*.futemax.holdings IN CNAME .
+futemax.limited IN CNAME .
+*.futemax.limited IN CNAME .
 futurenet-bd.com IN CNAME .
 *.futurenet-bd.com IN CNAME .
 fxtt.ru IN CNAME .
@@ -1373,6 +1383,10 @@ hdencode.org IN CNAME .
 *.hdencode.org IN CNAME .
 hdfilmcehennemi.land IN CNAME .
 *.hdfilmcehennemi.land IN CNAME .
+hdfilms.pro IN CNAME .
+*.hdfilms.pro IN CNAME .
+hdfilmy.pro IN CNAME .
+*.hdfilmy.pro IN CNAME .
 hdfilmyzilla.in IN CNAME .
 *.hdfilmyzilla.in IN CNAME .
 hdhome.org IN CNAME .
@@ -1393,8 +1407,6 @@ hdrezka-home.tv IN CNAME .
 *.hdrezka-home.tv IN CNAME .
 hdrezka-ua.com IN CNAME .
 *.hdrezka-ua.com IN CNAME .
-hdrezka.ag IN CNAME .
-*.hdrezka.ag IN CNAME .
 hdrtorrents.net IN CNAME .
 *.hdrtorrents.net IN CNAME .
 hdtoday.one IN CNAME .
@@ -1581,8 +1593,6 @@ katmoviehd.top IN CNAME .
 *.katmoviehd.top IN CNAME .
 katworld.net IN CNAME .
 *.katworld.net IN CNAME .
-kayoanime.com IN CNAME .
-*.kayoanime.com IN CNAME .
 kazah-lordfilm-online.ru IN CNAME .
 *.kazah-lordfilm-online.ru IN CNAME .
 kazakh-lordfilm-online.ru IN CNAME .
@@ -1691,6 +1701,8 @@ kuyhaa-me.com IN CNAME .
 *.kuyhaa-me.com IN CNAME .
 kuyhaa.me IN CNAME .
 *.kuyhaa.me IN CNAME .
+la18hd.su IN CNAME .
+*.la18hd.su IN CNAME .
 labtor.tv IN CNAME .
 *.labtor.tv IN CNAME .
 lagrimapsicodelica5.blogspot.com IN CNAME .
@@ -1703,22 +1715,38 @@ laroza-perfume.com IN CNAME .
 *.laroza-perfume.com IN CNAME .
 laroza-tv.cfd IN CNAME .
 *.laroza-tv.cfd IN CNAME .
+laroza-tv.click IN CNAME .
+*.laroza-tv.click IN CNAME .
 laroza-tv.lat IN CNAME .
 *.laroza-tv.lat IN CNAME .
 laroza.buzz IN CNAME .
 *.laroza.buzz IN CNAME .
+laroza1.bond IN CNAME .
+*.laroza1.bond IN CNAME .
 laroza1.cfd IN CNAME .
 *.laroza1.cfd IN CNAME .
 laroza1.lat IN CNAME .
 *.laroza1.lat IN CNAME .
+laroza1.lol IN CNAME .
+*.laroza1.lol IN CNAME .
 laroza1.mom IN CNAME .
 *.laroza1.mom IN CNAME .
+laroza1.quest IN CNAME .
+*.laroza1.quest IN CNAME .
 laroza1.rest IN CNAME .
 *.laroza1.rest IN CNAME .
+laroza1.sbs IN CNAME .
+*.laroza1.sbs IN CNAME .
+laroza1.shop IN CNAME .
+*.laroza1.shop IN CNAME .
+laroza1.site IN CNAME .
+*.laroza1.site IN CNAME .
 laroza1.study IN CNAME .
 *.laroza1.study IN CNAME .
 laroza1.surf IN CNAME .
 *.laroza1.surf IN CNAME .
+laroza1.website IN CNAME .
+*.laroza1.website IN CNAME .
 larozaa.casa IN CNAME .
 *.larozaa.casa IN CNAME .
 le.precheur.free.fr IN CNAME .
@@ -1831,8 +1859,6 @@ lordfilm1.you IN CNAME .
 *.lordfilm1.you IN CNAME .
 lordfilm2.fyi IN CNAME .
 *.lordfilm2.fyi IN CNAME .
-lordfilm3.art IN CNAME .
-*.lordfilm3.art IN CNAME .
 lordfilm5.pro IN CNAME .
 *.lordfilm5.pro IN CNAME .
 lordfilm7.art IN CNAME .
@@ -2049,8 +2075,6 @@ motchill.eu.com IN CNAME .
 *.motchill.eu.com IN CNAME .
 motchilla.mx IN CNAME .
 *.motchilla.mx IN CNAME .
-motchillv.pro IN CNAME .
-*.motchillv.pro IN CNAME .
 movie-web-me.vercel.app IN CNAME .
 *.movie-web-me.vercel.app IN CNAME .
 movie-web.app IN CNAME .
@@ -2069,6 +2093,12 @@ movierulz.eu.cc IN CNAME .
 *.movierulz.eu.cc IN CNAME .
 movierulz.in.net IN CNAME .
 *.movierulz.in.net IN CNAME .
+movierulz5.co IN CNAME .
+*.movierulz5.co IN CNAME .
+movierulzhs.online IN CNAME .
+*.movierulzhs.online IN CNAME .
+movierulzps.online IN CNAME .
+*.movierulzps.online IN CNAME .
 movierulzz.info IN CNAME .
 *.movierulzz.info IN CNAME .
 movies-free.net IN CNAME .
@@ -2153,6 +2183,8 @@ mycima.ar.uptodown.com IN CNAME .
 *.mycima.ar.uptodown.com IN CNAME .
 mycima.cc IN CNAME .
 *.mycima.cc IN CNAME .
+mycima.house IN CNAME .
+*.mycima.house IN CNAME .
 myflixer-tv.com IN CNAME .
 *.myflixer-tv.com IN CNAME .
 myflixer.art IN CNAME .
@@ -2201,6 +2233,8 @@ netmirror.gold IN CNAME .
 *.netmirror.gold IN CNAME .
 netmirror.plus IN CNAME .
 *.netmirror.plus IN CNAME .
+netu.tv IN CNAME .
+*.netu.tv IN CNAME .
 nevernye-lordfilm.art IN CNAME .
 *.nevernye-lordfilm.art IN CNAME .
 nevskij-blizkij-vrag-lordfilm.art IN CNAME .
@@ -2425,6 +2459,8 @@ pelisflix1.cool IN CNAME .
 *.pelisflix1.cool IN CNAME .
 pelisflix1.dog IN CNAME .
 *.pelisflix1.dog IN CNAME .
+pelisflix1.kim IN CNAME .
+*.pelisflix1.kim IN CNAME .
 pelisflix200.dog IN CNAME .
 *.pelisflix200.dog IN CNAME .
 pelisflixhd.love IN CNAME .
@@ -2523,6 +2559,10 @@ privatehd.to IN CNAME .
 *.privatehd.to IN CNAME .
 prmovies.coffee IN CNAME .
 *.prmovies.coffee IN CNAME .
+prmovies.coupons IN CNAME .
+*.prmovies.coupons IN CNAME .
+prmovies.kids IN CNAME .
+*.prmovies.kids IN CNAME .
 prmovies.style IN CNAME .
 *.prmovies.style IN CNAME .
 pro-windows.net IN CNAME .
@@ -2631,8 +2671,6 @@ reelzone.vercel.app IN CNAME .
 *.reelzone.vercel.app IN CNAME .
 reggae-lossless.no-ip.org IN CNAME .
 *.reggae-lossless.no-ip.org IN CNAME .
-region.nl1.privex.cc IN CNAME .
-*.region.nl1.privex.cc IN CNAME .
 rekcart.duckdns.org IN CNAME .
 *.rekcart.duckdns.org IN CNAME .
 rep-art.ynh.fr IN CNAME .
@@ -3051,8 +3089,12 @@ streaming-community.dev IN CNAME .
 *.streaming-community.dev IN CNAME .
 streaming-community.farm IN CNAME .
 *.streaming-community.farm IN CNAME .
+streaming-community.moe IN CNAME .
+*.streaming-community.moe IN CNAME .
 streaming-community.toys IN CNAME .
 *.streaming-community.toys IN CNAME .
+streamingcommunityz.boo IN CNAME .
+*.streamingcommunityz.boo IN CNAME .
 streamingcommunityz.build IN CNAME .
 *.streamingcommunityz.build IN CNAME .
 streamingcommunityz.dad IN CNAME .
@@ -3095,8 +3137,6 @@ strem.io IN CNAME .
 *.strem.io IN CNAME .
 strikeout.im IN CNAME .
 *.strikeout.im IN CNAME .
-strumyk.cv IN CNAME .
-*.strumyk.cv IN CNAME .
 su-data.com IN CNAME .
 *.su-data.com IN CNAME .
 sub.kamigami.org IN CNAME .
@@ -3203,8 +3243,6 @@ thejigsawpuzzles.com IN CNAME .
 *.thejigsawpuzzles.com IN CNAME .
 theoldschool.cc IN CNAME .
 *.theoldschool.cc IN CNAME .
-thepibay.site IN CNAME .
-*.thepibay.site IN CNAME .
 thepiratebay-us.org IN CNAME .
 *.thepiratebay-us.org IN CNAME .
 thepiratebay.ae.org IN CNAME .
@@ -3355,6 +3393,8 @@ torrentdownloads.me IN CNAME .
 *.torrentdownloads.me IN CNAME .
 torrentdownloads.pro IN CNAME .
 *.torrentdownloads.pro IN CNAME .
+torrentela.com IN CNAME .
+*.torrentela.com IN CNAME .
 torrentfunk.com IN CNAME .
 *.torrentfunk.com IN CNAME .
 torrentgalaxy.one IN CNAME .
@@ -3503,8 +3543,6 @@ tracker.cangku.moe IN CNAME .
 *.tracker.cangku.moe IN CNAME .
 tracker.cgpeers.to IN CNAME .
 *.tracker.cgpeers.to IN CNAME .
-tracker.christianbro.pw IN CNAME .
-*.tracker.christianbro.pw IN CNAME .
 tracker.cinemaz.to IN CNAME .
 *.tracker.cinemaz.to IN CNAME .
 tracker.cl IN CNAME .
@@ -3771,8 +3809,6 @@ tracker1.bt.moack.co.kr IN CNAME .
 *.tracker1.bt.moack.co.kr IN CNAME .
 tracker1.itzmx.com IN CNAME .
 *.tracker1.itzmx.com IN CNAME .
-tracker2.christianbro.pw IN CNAME .
-*.tracker2.christianbro.pw IN CNAME .
 tracker2.dler.com IN CNAME .
 *.tracker2.dler.com IN CNAME .
 tracker2.indowebster.com IN CNAME .
@@ -3915,6 +3951,8 @@ usenet.farm IN CNAME .
 *.usenet.farm IN CNAME .
 usenetexpress.com IN CNAME .
 *.usenetexpress.com IN CNAME .
+usenext.de IN CNAME .
+*.usenext.de IN CNAME .
 uslovnyj-ment-lordfilm.art IN CNAME .
 *.uslovnyj-ment-lordfilm.art IN CNAME .
 utorrent.com IN CNAME .
@@ -3945,6 +3983,12 @@ vegamovies.latino IN CNAME .
 *.vegamovies.latino IN CNAME .
 vegamovies.lease IN CNAME .
 *.vegamovies.lease IN CNAME .
+vegamovies2.com IN CNAME .
+*.vegamovies2.com IN CNAME .
+vegamovies2v.com IN CNAME .
+*.vegamovies2v.com IN CNAME .
+vegamovies7.co.in IN CNAME .
+*.vegamovies7.co.in IN CNAME .
 vegamoviesfree.xyz IN CNAME .
 *.vegamoviesfree.xyz IN CNAME .
 vegamoviess.army IN CNAME .
@@ -4069,6 +4113,8 @@ watchanimeworld.one IN CNAME .
 *.watchanimeworld.one IN CNAME .
 watchluna.com IN CNAME .
 *.watchluna.com IN CNAME .
+watchmovierulz.jetzt IN CNAME .
+*.watchmovierulz.jetzt IN CNAME .
 watchmovierulz.mobi IN CNAME .
 *.watchmovierulz.mobi IN CNAME .
 watchmovierulz.rip IN CNAME .
@@ -4219,6 +4265,8 @@ yomovies.futbol IN CNAME .
 *.yomovies.futbol IN CNAME .
 yomovies.irish IN CNAME .
 *.yomovies.irish IN CNAME .
+yomovies.kids IN CNAME .
+*.yomovies.kids IN CNAME .
 yomovies.rocks IN CNAME .
 *.yomovies.rocks IN CNAME .
 yomovies.wine IN CNAME .
