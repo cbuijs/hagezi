@@ -1,6 +1,6 @@
 ; RPZ "ULTIMATE-MINI-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797566317 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797652960 12h 15m 3w 3h
 0--0-0-0apache-metric-ejemplo.supertms.com IN CNAME .
 *.0--0-0-0apache-metric-ejemplo.supertms.com IN CNAME .
 0-0-0apache-metric.supertms.com IN CNAME .
@@ -11,6 +11,8 @@ $TTL 3600
 *.0-0-documents-metrics.supertms.com IN CNAME .
 0-02.net IN CNAME .
 *.0-02.net IN CNAME .
+0-analytics.securegatewayaccess.com IN CNAME .
+*.0-analytics.securegatewayaccess.com IN CNAME .
 0-btc.com IN CNAME .
 *.0-btc.com IN CNAME .
 0-ejemplo-metric-0-ejemplo.supertms.com IN CNAME .
@@ -101,8 +103,6 @@ $TTL 3600
 *.1013665878.got-bag.com IN CNAME .
 101m3.com IN CNAME .
 *.101m3.com IN CNAME .
-106-okta-network-metrics-s3p-sbsgcustomerbookingtwitch-git.paytmfirstgames.com IN CNAME .
-*.106-okta-network-metrics-s3p-sbsgcustomerbookingtwitch-git.paytmfirstgames.com IN CNAME .
 10bet.com IN CNAME .
 *.10bet.com IN CNAME .
 10gbedavaa.dx.am IN CNAME .
@@ -179,8 +179,6 @@ $TTL 3600
 *.1500020991.vodplayer.wxamedia.com IN CNAME .
 150m.com IN CNAME .
 *.150m.com IN CNAME .
-152media.info IN CNAME .
-*.152media.info IN CNAME .
 1542460881.staycoldapparel.com IN CNAME .
 *.1542460881.staycoldapparel.com IN CNAME .
 1548164934.rsc.cdn77.org IN CNAME .
@@ -191,8 +189,6 @@ $TTL 3600
 *.15gifts.com IN CNAME .
 1617381779.rsc.cdn77.org IN CNAME .
 *.1617381779.rsc.cdn77.org IN CNAME .
-163.com.com IN CNAME .
-*.163.com.com IN CNAME .
 166-google.com IN CNAME .
 *.166-google.com IN CNAME .
 1738964797.armedangels.com IN CNAME .
@@ -707,8 +703,6 @@ $TTL 3600
 *.93n6tx.net IN CNAME .
 95dm-5yn-bm6a-5bmc1-d0qto.pages.dev IN CNAME .
 *.95dm-5yn-bm6a-5bmc1-d0qto.pages.dev IN CNAME .
-9800.com IN CNAME .
-*.9800.com IN CNAME .
 991.com IN CNAME .
 *.991.com IN CNAME .
 99kia.com IN CNAME .
@@ -769,8 +763,6 @@ a-collector.errors.ea.com IN CNAME .
 *.a-collector.errors.ea.com IN CNAME .
 a-cross.com IN CNAME .
 *.a-cross.com IN CNAME .
-a-engine.hktdc.com IN CNAME .
-*.a-engine.hktdc.com IN CNAME .
 a-fast.com IN CNAME .
 *.a-fast.com IN CNAME .
 a-fds.playbackquality.tv2.no IN CNAME .
@@ -1599,8 +1591,6 @@ ad-api.trendcleanapp.com IN CNAME .
 *.ad-api.trendcleanapp.com IN CNAME .
 ad-api.vid-browser.com IN CNAME .
 *.ad-api.vid-browser.com IN CNAME .
-ad-api.weathernews.jp IN CNAME .
-*.ad-api.weathernews.jp IN CNAME .
 ad-arrow.com IN CNAME .
 *.ad-arrow.com IN CNAME .
 ad-assets.bbbgame.net IN CNAME .
@@ -1919,6 +1909,8 @@ ad-tj-gorgon.ntes53.netease.com IN CNAME .
 *.ad-tj-gorgon.ntes53.netease.com IN CNAME .
 ad-tj.ntes53.netease.com IN CNAME .
 *.ad-tj.ntes53.netease.com IN CNAME .
+ad-track.fliggy.com IN CNAME .
+*.ad-track.fliggy.com IN CNAME .
 ad-tracker-777690811792.us-east4.run.app IN CNAME .
 *.ad-tracker-777690811792.us-east4.run.app IN CNAME .
 ad-tracker.network IN CNAME .
@@ -2049,6 +2041,8 @@ ad.clarkson.edu IN CNAME .
 *.ad.clarkson.edu IN CNAME .
 ad.clicrbs.com.br IN CNAME .
 *.ad.clicrbs.com.br IN CNAME .
+ad.cloudflare.net IN CNAME .
+*.ad.cloudflare.net IN CNAME .
 ad.cmvideo.cn IN CNAME .
 *.ad.cmvideo.cn IN CNAME .
 ad.cnr.cn IN CNAME .
@@ -2277,8 +2271,6 @@ ad.mail.ru IN CNAME .
 *.ad.mail.ru IN CNAME .
 ad.mailo.com IN CNAME .
 *.ad.mailo.com IN CNAME .
-ad.maoyan.com IN CNAME .
-*.ad.maoyan.com IN CNAME .
 ad.mcloud.139.com IN CNAME .
 *.ad.mcloud.139.com IN CNAME .
 ad.meetyouintl.com IN CNAME .
@@ -2325,6 +2317,8 @@ ad.particlenews.com IN CNAME .
 *.ad.particlenews.com IN CNAME .
 ad.partner.gifshow.com IN CNAME .
 *.ad.partner.gifshow.com IN CNAME .
+ad.partners.paysafecard.com IN CNAME .
+*.ad.partners.paysafecard.com IN CNAME .
 ad.passport.weibo.cn IN CNAME .
 *.ad.passport.weibo.cn IN CNAME .
 ad.period-calendar.com IN CNAME .
@@ -2353,8 +2347,6 @@ ad.rosszlanyok.hu IN CNAME .
 *.ad.rosszlanyok.hu IN CNAME .
 ad.rus.xiaomi.com IN CNAME .
 *.ad.rus.xiaomi.com IN CNAME .
-ad.saas.sonatype.dev IN CNAME .
-*.ad.saas.sonatype.dev IN CNAME .
 ad.scrollx.org IN CNAME .
 *.ad.scrollx.org IN CNAME .
 ad.search.ch IN CNAME .
@@ -2397,6 +2389,8 @@ ad.sp.mbga.jp IN CNAME .
 *.ad.sp.mbga.jp IN CNAME .
 ad.sprinthost.ru IN CNAME .
 *.ad.sprinthost.ru IN CNAME .
+ad.students.ubc.ca IN CNAME .
+*.ad.students.ubc.ca IN CNAME .
 ad.style IN CNAME .
 *.ad.style IN CNAME .
 ad.syr.edu IN CNAME .
@@ -2421,8 +2415,6 @@ ad.toutiao.com IN CNAME .
 *.ad.toutiao.com IN CNAME .
 ad.transferapp.navitime.jp IN CNAME .
 *.ad.transferapp.navitime.jp IN CNAME .
-ad.tri.sbc.com IN CNAME .
-*.ad.tri.sbc.com IN CNAME .
 ad.trw.com IN CNAME .
 *.ad.trw.com IN CNAME .
 ad.ttdcdn.org IN CNAME .
@@ -3359,12 +3351,12 @@ adopsboost.com IN CNAME .
 *.adopsboost.com IN CNAME .
 adoptimix.com IN CNAME .
 *.adoptimix.com IN CNAME .
-adora.network IN CNAME .
-*.adora.network IN CNAME .
 adorablebass.com IN CNAME .
 *.adorablebass.com IN CNAME .
 adorablebonnet.biz IN CNAME .
 *.adorablebonnet.biz IN CNAME .
+adorableflag.com IN CNAME .
+*.adorableflag.com IN CNAME .
 adorch.makemytrip.com IN CNAME .
 *.adorch.makemytrip.com IN CNAME .
 adoric-om.com IN CNAME .
@@ -3479,6 +3471,10 @@ ads-abc.com IN CNAME .
 *.ads-abc.com IN CNAME .
 ads-acc.qqbrowser.qq.com IN CNAME .
 *.ads-acc.qqbrowser.qq.com IN CNAME .
+ads-adfinix-staging.sgp1.cdn.digitaloceanspaces.com IN CNAME .
+*.ads-adfinix-staging.sgp1.cdn.digitaloceanspaces.com IN CNAME .
+ads-adfinix-staging.sgp1.digitaloceanspaces.com IN CNAME .
+*.ads-adfinix-staging.sgp1.digitaloceanspaces.com IN CNAME .
 ads-adnet-drcn.cloud.honor.com IN CNAME .
 *.ads-adnet-drcn.cloud.honor.com IN CNAME .
 ads-alb-seoul-newid-384848694.ap-northeast-2.elb.amazonaws.com IN CNAME .
@@ -3943,6 +3939,8 @@ ads.adrivo.com IN CNAME .
 *.ads.adrivo.com IN CNAME .
 ads.adsvelio.com IN CNAME .
 *.ads.adsvelio.com IN CNAME .
+ads.adswag.ai IN CNAME .
+*.ads.adswag.ai IN CNAME .
 ads.adultdvdtalk.com IN CNAME .
 *.ads.adultdvdtalk.com IN CNAME .
 ads.aiir.net IN CNAME .
@@ -4239,8 +4237,6 @@ ads.faktor.mk IN CNAME .
 *.ads.faktor.mk IN CNAME .
 ads.fbplay.vip IN CNAME .
 *.ads.fbplay.vip IN CNAME .
-ads.fcrmedia.com IN CNAME .
-*.ads.fcrmedia.com IN CNAME .
 ads.femina.mk IN CNAME .
 *.ads.femina.mk IN CNAME .
 ads.filezilla-project.org IN CNAME .
@@ -4545,6 +4541,8 @@ ads.netflix.com IN CNAME .
 *.ads.netflix.com IN CNAME .
 ads.networksolutions.com IN CNAME .
 *.ads.networksolutions.com IN CNAME .
+ads.neuwo.ai IN CNAME .
+*.ads.neuwo.ai IN CNAME .
 ads.newgrounds.com IN CNAME .
 *.ads.newgrounds.com IN CNAME .
 ads.newsbook.com.mt IN CNAME .
@@ -4701,8 +4699,6 @@ ads.rapt-c-1.net IN CNAME .
 *.ads.rapt-c-1.net IN CNAME .
 ads.rapt-i-i-1.net IN CNAME .
 *.ads.rapt-i-i-1.net IN CNAME .
-ads.rapt-i-rnf-1.net IN CNAME .
-*.ads.rapt-i-rnf-1.net IN CNAME .
 ads.raptivecdn.net IN CNAME .
 *.ads.raptivecdn.net IN CNAME .
 ads.razorpay.com IN CNAME .
@@ -4777,6 +4773,8 @@ ads.siamphone.com IN CNAME .
 *.ads.siamphone.com IN CNAME .
 ads.sisal.it IN CNAME .
 *.ads.sisal.it IN CNAME .
+ads.skku.edu IN CNAME .
+*.ads.skku.edu IN CNAME .
 ads.smaapis.de IN CNAME .
 *.ads.smaapis.de IN CNAME .
 ads.smartnews.com IN CNAME .
@@ -5295,8 +5293,6 @@ adserver-alb-prod-1154786121.us-east-1.elb.amazonaws.com IN CNAME .
 *.adserver-alb-prod-1154786121.us-east-1.elb.amazonaws.com IN CNAME .
 adserver-api-loadbalancer-492808818.ap-south-1.elb.amazonaws.com IN CNAME .
 *.adserver-api-loadbalancer-492808818.ap-south-1.elb.amazonaws.com IN CNAME .
-adserver-atlas.paytmfirstgames.com IN CNAME .
-*.adserver-atlas.paytmfirstgames.com IN CNAME .
 adserver-ingress-direct-euw1.nativo-prod.life360.com IN CNAME .
 *.adserver-ingress-direct-euw1.nativo-prod.life360.com IN CNAME .
 adserver-ingress-direct-use1.nativo-prod.life360.com IN CNAME .
@@ -5319,8 +5315,6 @@ adserver-pub1-272492606.eu-central-1.elb.amazonaws.com IN CNAME .
 *.adserver-pub1-272492606.eu-central-1.elb.amazonaws.com IN CNAME .
 adserver-sdk.nativo.com IN CNAME .
 *.adserver-sdk.nativo.com IN CNAME .
-adserver.0pg.paytmfirstgames.com IN CNAME .
-*.adserver.0pg.paytmfirstgames.com IN CNAME .
 adserver.4x4community.co.za IN CNAME .
 *.adserver.4x4community.co.za IN CNAME .
 adserver.adotmob.com.cdn.cloudflare.net IN CNAME .
@@ -6093,8 +6087,6 @@ advertising-cdn.samsclub.com.akadns.net IN CNAME .
 *.advertising-cdn.samsclub.com.akadns.net IN CNAME .
 advertising-cdn.target.dpgmedia.cloud IN CNAME .
 *.advertising-cdn.target.dpgmedia.cloud IN CNAME .
-advertising-feed.api.dpgmedia.cloud IN CNAME .
-*.advertising-feed.api.dpgmedia.cloud IN CNAME .
 advertising-module-nonprod.api.dpgmedia.cloud IN CNAME .
 *.advertising-module-nonprod.api.dpgmedia.cloud IN CNAME .
 advertising-module.api.dpgmedia.cloud IN CNAME .
@@ -6177,6 +6169,8 @@ advertising.usatoday.com IN CNAME .
 *.advertising.usatoday.com IN CNAME .
 advertising.viasat.com IN CNAME .
 *.advertising.viasat.com IN CNAME .
+advertising.web.grindr.com IN CNAME .
+*.advertising.web.grindr.com IN CNAME .
 advertising.yahoo.com IN CNAME .
 *.advertising.yahoo.com IN CNAME .
 advertising.yahooinc.com IN CNAME .
@@ -6325,8 +6319,6 @@ adx-open-service.youku.com IN CNAME .
 *.adx-open-service.youku.com IN CNAME .
 adx-t.com IN CNAME .
 *.adx-t.com IN CNAME .
-adx-tracking.netpop.app IN CNAME .
-*.adx-tracking.netpop.app IN CNAME .
 adx-u-fr.heytapmobile.com IN CNAME .
 *.adx-u-fr.heytapmobile.com IN CNAME .
 adx-u-in-heytapmobile-a-9ae47.in-s01.cngw.heytapmobile.com IN CNAME .
@@ -6561,8 +6553,6 @@ affiliate-api.marketing.us.platform.afterpay.com IN CNAME .
 *.affiliate-api.marketing.us.platform.afterpay.com IN CNAME .
 affiliate-b.com IN CNAME .
 *.affiliate-b.com IN CNAME .
-affiliate-programconfig.jobs.amazon.eg IN CNAME .
-*.affiliate-programconfig.jobs.amazon.eg IN CNAME .
 affiliate-script-pr.firebaseapp.com IN CNAME .
 *.affiliate-script-pr.firebaseapp.com IN CNAME .
 affiliate.1800flowers.com IN CNAME .
@@ -6713,6 +6703,8 @@ agency2.ru IN CNAME .
 *.agency2.ru IN CNAME .
 agencyanalytics.com IN CNAME .
 *.agencyanalytics.com IN CNAME .
+agencysignals.com IN CNAME .
+*.agencysignals.com IN CNAME .
 agent-server.sc-api.seaart.ai IN CNAME .
 *.agent-server.sc-api.seaart.ai IN CNAME .
 agent-telemetry.charter-prod.hosted.cujo.io IN CNAME .
@@ -7345,6 +7337,8 @@ amazonshopbop.sc.omtrdc.net IN CNAME .
 *.amazonshopbop.sc.omtrdc.net IN CNAME .
 amazonwebservices.d2.sc.omtrdc.net IN CNAME .
 *.amazonwebservices.d2.sc.omtrdc.net IN CNAME .
+ambersequence.com IN CNAME .
+*.ambersequence.com IN CNAME .
 ambientdsp.com IN CNAME .
 *.ambientdsp.com IN CNAME .
 amc.yandex.ru IN CNAME .
@@ -8345,8 +8339,6 @@ analytics-log.withhive.com IN CNAME .
 *.analytics-log.withhive.com IN CNAME .
 analytics-log.withhive.com.finder.co.kr IN CNAME .
 *.analytics-log.withhive.com.finder.co.kr IN CNAME .
-analytics-logging.skyway.ntt.com IN CNAME .
-*.analytics-logging.skyway.ntt.com IN CNAME .
 analytics-m.alyac.com IN CNAME .
 *.analytics-m.alyac.com IN CNAME .
 analytics-mania.ck.page IN CNAME .
@@ -8445,8 +8437,6 @@ analytics-rc.highrise.game IN CNAME .
 *.analytics-rc.highrise.game IN CNAME .
 analytics-read.funplus.com IN CNAME .
 *.analytics-read.funplus.com IN CNAME .
-analytics-redirect.cloud.thoughtfarmer.com IN CNAME .
-*.analytics-redirect.cloud.thoughtfarmer.com IN CNAME .
 analytics-redirector.ziffmedia.app IN CNAME .
 *.analytics-redirector.ziffmedia.app IN CNAME .
 analytics-relay.tesla.com IN CNAME .
@@ -8719,8 +8709,6 @@ analytics.afirstsoft.cn IN CNAME .
 *.analytics.afirstsoft.cn IN CNAME .
 analytics.afirstsoft.cn.cdn.cloudflare.net IN CNAME .
 *.analytics.afirstsoft.cn.cdn.cloudflare.net IN CNAME .
-analytics.agentfire.com IN CNAME .
-*.analytics.agentfire.com IN CNAME .
 analytics.agentur-circle.com IN CNAME .
 *.analytics.agentur-circle.com IN CNAME .
 analytics.agoda.com IN CNAME .
@@ -9383,8 +9371,6 @@ analytics.coop.co.uk IN CNAME .
 *.analytics.coop.co.uk IN CNAME .
 analytics.copernicus.eu IN CNAME .
 *.analytics.copernicus.eu IN CNAME .
-analytics.core-app.se.usea1.prod.idp.johndeerecloud.com IN CNAME .
-*.analytics.core-app.se.usea1.prod.idp.johndeerecloud.com IN CNAME .
 analytics.core.doutorfinancas.pt IN CNAME .
 *.analytics.core.doutorfinancas.pt IN CNAME .
 analytics.corepoweryoga.com IN CNAME .
@@ -9811,8 +9797,6 @@ analytics.fernuni-hagen.de IN CNAME .
 *.analytics.fernuni-hagen.de IN CNAME .
 analytics.ff.avast.com IN CNAME .
 *.analytics.ff.avast.com IN CNAME .
-analytics.ffbad.org IN CNAME .
-*.analytics.ffbad.org IN CNAME .
 analytics.ffh.de IN CNAME .
 *.analytics.ffh.de IN CNAME .
 analytics.fh-dortmund.de IN CNAME .
@@ -9847,6 +9831,8 @@ analytics.firefly-iii.org IN CNAME .
 *.analytics.firefly-iii.org IN CNAME .
 analytics.firespring.com IN CNAME .
 *.analytics.firespring.com IN CNAME .
+analytics.firstcitizens.com IN CNAME .
+*.analytics.firstcitizens.com IN CNAME .
 analytics.fitflop.com IN CNAME .
 *.analytics.fitflop.com IN CNAME .
 analytics.flatex.de IN CNAME .
@@ -10607,8 +10593,6 @@ analytics.localstack.cloud IN CNAME .
 *.analytics.localstack.cloud IN CNAME .
 analytics.locketcamera.com IN CNAME .
 *.analytics.locketcamera.com IN CNAME .
-analytics.loft.rocks IN CNAME .
-*.analytics.loft.rocks IN CNAME .
 analytics.lokale-stimme.de IN CNAME .
 *.analytics.lokale-stimme.de IN CNAME .
 analytics.lomadee.com.br IN CNAME .
@@ -10751,8 +10735,6 @@ analytics.metrobyt-mobile.com.edgekey.net IN CNAME .
 *.analytics.metrobyt-mobile.com.edgekey.net IN CNAME .
 analytics.mgm.gov.tr IN CNAME .
 *.analytics.mgm.gov.tr IN CNAME .
-analytics.mhp.com IN CNAME .
-*.analytics.mhp.com IN CNAME .
 analytics.michaelkors.com IN CNAME .
 *.analytics.michaelkors.com IN CNAME .
 analytics.middlesexhealth.org IN CNAME .
@@ -10897,8 +10879,6 @@ analytics.navo.niedersachsen.de IN CNAME .
 *.analytics.navo.niedersachsen.de IN CNAME .
 analytics.nbsp.de IN CNAME .
 *.analytics.nbsp.de IN CNAME .
-analytics.necenzurirano.si IN CNAME .
-*.analytics.necenzurirano.si IN CNAME .
 analytics.nemtudo.me IN CNAME .
 *.analytics.nemtudo.me IN CNAME .
 analytics.neon.tech IN CNAME .
@@ -11031,6 +11011,8 @@ analytics.offprice-data.zalan.do IN CNAME .
 *.analytics.offprice-data.zalan.do IN CNAME .
 analytics.ohrs.oarc.ucla.edu IN CNAME .
 *.analytics.ohrs.oarc.ucla.edu IN CNAME .
+analytics.okorder.com IN CNAME .
+*.analytics.okorder.com IN CNAME .
 analytics.olay.com IN CNAME .
 *.analytics.olay.com IN CNAME .
 analytics.oldthing.de IN CNAME .
@@ -11335,8 +11317,6 @@ analytics.pypestream.com IN CNAME .
 *.analytics.pypestream.com IN CNAME .
 analytics.python.org IN CNAME .
 *.analytics.python.org IN CNAME .
-analytics.qas.vidaxl.it IN CNAME .
-*.analytics.qas.vidaxl.it IN CNAME .
 analytics.qbrick.com IN CNAME .
 *.analytics.qbrick.com IN CNAME .
 analytics.qdrant.tech IN CNAME .
@@ -11781,8 +11761,6 @@ analytics.sportverein-aachen.de IN CNAME .
 *.analytics.sportverein-aachen.de IN CNAME .
 analytics.spotern.com IN CNAME .
 *.analytics.spotern.com IN CNAME .
-analytics.spotgroningen.nl IN CNAME .
-*.analytics.spotgroningen.nl IN CNAME .
 analytics.spotify.com IN CNAME .
 *.analytics.spotify.com IN CNAME .
 analytics.spotpet.com IN CNAME .
@@ -12049,8 +12027,6 @@ analytics.thonhotels.com IN CNAME .
 *.analytics.thonhotels.com IN CNAME .
 analytics.thonhotels.no IN CNAME .
 *.analytics.thonhotels.no IN CNAME .
-analytics.thoughtfarmer.com IN CNAME .
-*.analytics.thoughtfarmer.com IN CNAME .
 analytics.three-2-one.com IN CNAME .
 *.analytics.three-2-one.com IN CNAME .
 analytics.thumpnews.com IN CNAME .
@@ -12991,8 +12967,6 @@ antgain.app IN CNAME .
 *.antgain.app IN CNAME .
 anthropologie-us.attn.tv IN CNAME .
 *.anthropologie-us.attn.tv IN CNAME .
-anthropologie.attn.tv IN CNAME .
-*.anthropologie.attn.tv IN CNAME .
 anti-ad.org IN CNAME .
 *.anti-ad.org IN CNAME .
 anti-robot-3abf.web.app IN CNAME .
@@ -13597,6 +13571,8 @@ api.eventbus.me IN CNAME .
 *.api.eventbus.me IN CNAME .
 api.exponea.com IN CNAME .
 *.api.exponea.com IN CNAME .
+api.fanzz.tech IN CNAME .
+*.api.fanzz.tech IN CNAME .
 api.findmykids.org IN CNAME .
 *.api.findmykids.org IN CNAME .
 api.flipdesk.jp IN CNAME .
@@ -14825,6 +14801,8 @@ ardalio.com IN CNAME .
 *.ardalio.com IN CNAME .
 ardance.org IN CNAME .
 *.ardance.org IN CNAME .
+arditaconiaggenza-it.com IN CNAME .
+*.arditaconiaggenza-it.com IN CNAME .
 aretteauxil.qpon IN CNAME .
 *.aretteauxil.qpon IN CNAME .
 areyouwatchingthis.com IN CNAME .
@@ -14869,6 +14847,8 @@ ars-sante.fr IN CNAME .
 *.ars-sante.fr IN CNAME .
 art-spire.com IN CNAME .
 *.art-spire.com IN CNAME .
+artelia-boutique.com IN CNAME .
+*.artelia-boutique.com IN CNAME .
 artfut.com IN CNAME .
 *.artfut.com IN CNAME .
 artibot.ai IN CNAME .
@@ -15081,6 +15061,8 @@ assemblyexchange.com IN CNAME .
 *.assemblyexchange.com IN CNAME .
 asset1.bitdefender.com IN CNAME .
 *.asset1.bitdefender.com IN CNAME .
+assetproxy-raw.done-63.workers.dev IN CNAME .
+*.assetproxy-raw.done-63.workers.dev IN CNAME .
 assets-cdn.getbento.com IN CNAME .
 *.assets-cdn.getbento.com IN CNAME .
 assets-momentum.akamaized.net IN CNAME .
@@ -15319,8 +15301,6 @@ atiads.tv IN CNAME .
 *.atiads.tv IN CNAME .
 aticdn.net IN CNAME .
 *.aticdn.net IN CNAME .
-atinternet.com IN CNAME .
-*.atinternet.com IN CNAME .
 atix-vs-log-apm.greentube.com IN CNAME .
 *.atix-vs-log-apm.greentube.com IN CNAME .
 atlas-endpoint.data.n8s.jp IN CNAME .
@@ -15345,8 +15325,6 @@ atmel-studio-metrics.s3-website-us-west-2.amazonaws.com IN CNAME .
 *.atmel-studio-metrics.s3-website-us-west-2.amazonaws.com IN CNAME .
 atmtd.com IN CNAME .
 *.atmtd.com IN CNAME .
-atom-log-api.joycityglobal.com IN CNAME .
-*.atom-log-api.joycityglobal.com IN CNAME .
 atomatic.rai.it IN CNAME .
 *.atomatic.rai.it IN CNAME .
 atomex.net IN CNAME .
@@ -15435,8 +15413,6 @@ aty.sohu.com IN CNAME .
 *.aty.sohu.com IN CNAME .
 au-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.au-ad-lgsmartad-com.aws-prd.net IN CNAME .
-au-globallink.com IN CNAME .
-*.au-globallink.com IN CNAME .
 au-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.au-info-lgsmartad-com.aws-prd.net IN CNAME .
 au-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
@@ -15715,8 +15691,6 @@ aweme.snssdk.com IN CNAME .
 *.aweme.snssdk.com IN CNAME .
 awesomeoval.info IN CNAME .
 *.awesomeoval.info IN CNAME .
-awin-tracking.golf.com IN CNAME .
-*.awin-tracking.golf.com IN CNAME .
 awltovhc.com IN CNAME .
 *.awltovhc.com IN CNAME .
 awpya.com IN CNAME .
@@ -16129,6 +16103,8 @@ banner.ws.pho.to IN CNAME .
 *.banner.ws.pho.to IN CNAME .
 banner.youversionapi.com IN CNAME .
 *.banner.youversionapi.com IN CNAME .
+banner.za-1.mimecastcybergraph.com IN CNAME .
+*.banner.za-1.mimecastcybergraph.com IN CNAME .
 bannerflow.com IN CNAME .
 *.bannerflow.com IN CNAME .
 bannerflow.net IN CNAME .
@@ -16561,6 +16537,8 @@ beacon.dradis.netflix.com IN CNAME .
 *.beacon.dradis.netflix.com IN CNAME .
 beacon.dropbox.com IN CNAME .
 *.beacon.dropbox.com IN CNAME .
+beacon.ent.sirsidynix.net IN CNAME .
+*.beacon.ent.sirsidynix.net IN CNAME .
 beacon.etfflows.com IN CNAME .
 *.beacon.etfflows.com IN CNAME .
 beacon.everskies.com IN CNAME .
@@ -16761,8 +16739,6 @@ bearsmyip.com IN CNAME .
 *.bearsmyip.com IN CNAME .
 bearspice.mobi IN CNAME .
 *.bearspice.mobi IN CNAME .
-beatracing.net IN CNAME .
-*.beatracing.net IN CNAME .
 beats.churchdesk.com IN CNAME .
 *.beats.churchdesk.com IN CNAME .
 becon-21768.firebaseapp.com IN CNAME .
@@ -16993,8 +16969,6 @@ betonred-casino-france.fr IN CNAME .
 *.betonred-casino-france.fr IN CNAME .
 betonred.com IN CNAME .
 *.betonred.com IN CNAME .
-betportal-tracking.cxaff.com IN CNAME .
-*.betportal-tracking.cxaff.com IN CNAME .
 betrad.com IN CNAME .
 *.betrad.com IN CNAME .
 betriviera-france.fr IN CNAME .
@@ -17041,8 +17015,6 @@ bf-tools.net IN CNAME .
 *.bf-tools.net IN CNAME .
 bfds.sberbank.ru IN CNAME .
 *.bfds.sberbank.ru IN CNAME .
-bff-scms.cupshe.com IN CNAME .
-*.bff-scms.cupshe.com IN CNAME .
 bfi2-france.fr IN CNAME .
 *.bfi2-france.fr IN CNAME .
 bfmio.com IN CNAME .
@@ -17357,8 +17329,6 @@ biowebb-data.s3.amazonaws.com IN CNAME .
 *.biowebb-data.s3.amazonaws.com IN CNAME .
 biprx.n12.co.il IN CNAME .
 *.biprx.n12.co.il IN CNAME .
-birchlane-us.attn.tv IN CNAME .
-*.birchlane-us.attn.tv IN CNAME .
 birdgesdk.com IN CNAME .
 *.birdgesdk.com IN CNAME .
 birdie.so IN CNAME .
@@ -17401,8 +17371,6 @@ bitlife-client-tracking.goodgamestudios.com IN CNAME .
 *.bitlife-client-tracking.goodgamestudios.com IN CNAME .
 bitly.cx IN CNAME .
 *.bitly.cx IN CNAME .
-bitmedianetwork.com IN CNAME .
-*.bitmedianetwork.com IN CNAME .
 bitmex.com IN CNAME .
 *.bitmex.com IN CNAME .
 bitminer24-solo-tracker.proud-dawn-de10.workers.dev IN CNAME .
@@ -17593,8 +17561,6 @@ blue.bestreviews.com IN CNAME .
 *.blue.bestreviews.com IN CNAME .
 blue.fox2now.com IN CNAME .
 *.blue.fox2now.com IN CNAME .
-blue.fox4kc.com IN CNAME .
-*.blue.fox4kc.com IN CNAME .
 blue.fox59.com IN CNAME .
 *.blue.fox59.com IN CNAME .
 blue.fox8.com IN CNAME .
@@ -17619,8 +17585,6 @@ blue.thehill.com IN CNAME .
 *.blue.thehill.com IN CNAME .
 blue.valleycentral.com IN CNAME .
 *.blue.valleycentral.com IN CNAME .
-blue.wane.com IN CNAME .
-*.blue.wane.com IN CNAME .
 blue.wavy.com IN CNAME .
 *.blue.wavy.com IN CNAME .
 blue.wfla.com IN CNAME .
@@ -17629,8 +17593,6 @@ blue.wgntv.com IN CNAME .
 *.blue.wgntv.com IN CNAME .
 blue.who13.com IN CNAME .
 *.blue.who13.com IN CNAME .
-blue.wkbn.com IN CNAME .
-*.blue.wkbn.com IN CNAME .
 blue.woodtv.com IN CNAME .
 *.blue.woodtv.com IN CNAME .
 bluecava.com IN CNAME .
@@ -17767,8 +17729,6 @@ boitim.oss-eu-west-2.aliyuncs.com IN CNAME .
 *.boitim.oss-eu-west-2.aliyuncs.com IN CNAME .
 boldem.cz IN CNAME .
 *.boldem.cz IN CNAME .
-boldledgithance-app.net IN CNAME .
-*.boldledgithance-app.net IN CNAME .
 boldmetrics.io IN CNAME .
 *.boldmetrics.io IN CNAME .
 boldthrives.com IN CNAME .
@@ -17793,8 +17753,6 @@ bondeddarkenedswerve.com IN CNAME .
 *.bondeddarkenedswerve.com IN CNAME .
 bongacams.com IN CNAME .
 *.bongacams.com IN CNAME .
-bongacams11.com IN CNAME .
-*.bongacams11.com IN CNAME .
 bongacams7.com IN CNAME .
 *.bongacams7.com IN CNAME .
 bongacash.com IN CNAME .
@@ -17875,6 +17833,8 @@ bot.cdn.adeo.cloud IN CNAME .
 *.bot.cdn.adeo.cloud IN CNAME .
 bot.talkappi.com IN CNAME .
 *.bot.talkappi.com IN CNAME .
+botdealers.st IN CNAME .
+*.botdealers.st IN CNAME .
 botfaqtor.ru IN CNAME .
 *.botfaqtor.ru IN CNAME .
 bottegaveneta-france.fr IN CNAME .
@@ -18047,6 +18007,8 @@ bricks-co.com IN CNAME .
 *.bricks-co.com IN CNAME .
 bridge-hubweb.wixstudio.com IN CNAME .
 *.bridge-hubweb.wixstudio.com IN CNAME .
+bridge.beteen.tech IN CNAME .
+*.bridge.beteen.tech IN CNAME .
 bridged.media IN CNAME .
 *.bridged.media IN CNAME .
 bridgeoos.com IN CNAME .
@@ -18739,8 +18701,12 @@ c00158-dl.urbanairship.com IN CNAME .
 *.c00158-dl.urbanairship.com IN CNAME .
 c00162-dl.urbanairship.com IN CNAME .
 *.c00162-dl.urbanairship.com IN CNAME .
+c00168-dl.urbanairship.com IN CNAME .
+*.c00168-dl.urbanairship.com IN CNAME .
 c00178-dl.urbanairship.com IN CNAME .
 *.c00178-dl.urbanairship.com IN CNAME .
+c00180-dl.urbanairship.com IN CNAME .
+*.c00180-dl.urbanairship.com IN CNAME .
 c00186-dl.urbanairship.com IN CNAME .
 *.c00186-dl.urbanairship.com IN CNAME .
 c00191-dl.urbanairship.com IN CNAME .
@@ -18773,8 +18739,6 @@ c00359-dl.urbanairship.com IN CNAME .
 *.c00359-dl.urbanairship.com IN CNAME .
 c00375-dl.urbanairship.com IN CNAME .
 *.c00375-dl.urbanairship.com IN CNAME .
-c00381-dl.urbanairship.com IN CNAME .
-*.c00381-dl.urbanairship.com IN CNAME .
 c00382-dl.urbanairship.com IN CNAME .
 *.c00382-dl.urbanairship.com IN CNAME .
 c00387-dl.urbanairship.com IN CNAME .
@@ -18963,14 +18927,8 @@ calltrackingmetrics.com IN CNAME .
 *.calltrackingmetrics.com IN CNAME .
 calltrk.com IN CNAME .
 *.calltrk.com IN CNAME .
-calpak-us.attn.tv IN CNAME .
-*.calpak-us.attn.tv IN CNAME .
-calpak.attn.tv IN CNAME .
-*.calpak.attn.tv IN CNAME .
 caltimes.edge.nc0.co IN CNAME .
 *.caltimes.edge.nc0.co IN CNAME .
-calvinklein-us.attn.tv IN CNAME .
-*.calvinklein-us.attn.tv IN CNAME .
 calvinklein.com.greylabeldelivery.com IN CNAME .
 *.calvinklein.com.greylabeldelivery.com IN CNAME .
 calvinklein.de.greylabeldelivery.com IN CNAME .
@@ -19101,6 +19059,8 @@ capig.smartcarting.com IN CNAME .
 *.capig.smartcarting.com IN CNAME .
 capinfoproreport.batiactu.com IN CNAME .
 *.capinfoproreport.batiactu.com IN CNAME .
+capitalheritage-fr.com IN CNAME .
+*.capitalheritage-fr.com IN CNAME .
 capitalhospitals.org IN CNAME .
 *.capitalhospitals.org IN CNAME .
 capitalone.md-apis.medallia.com IN CNAME .
@@ -19117,8 +19077,6 @@ caprofitx.com IN CNAME .
 *.caprofitx.com IN CNAME .
 captainx-download.captainleontian.workers.dev IN CNAME .
 *.captainx-download.captainleontian.workers.dev IN CNAME .
-capture-api.ap3prod.com IN CNAME .
-*.capture-api.ap3prod.com IN CNAME .
 capturehighered.net IN CNAME .
 *.capturehighered.net IN CNAME .
 car.blog IN CNAME .
@@ -19227,8 +19185,6 @@ caseid1008593748795734565.web.app IN CNAME .
 *.caseid1008593748795734565.web.app IN CNAME .
 casely-us.attn.tv IN CNAME .
 *.casely-us.attn.tv IN CNAME .
-casestudy.html5.qq.com IN CNAME .
-*.casestudy.html5.qq.com IN CNAME .
 cashback.co.uk IN CNAME .
 *.cashback.co.uk IN CNAME .
 cashed-casino-france.fr IN CNAME .
@@ -19379,8 +19335,6 @@ cb-pixel.onrender.com.cdn.cloudflare.net IN CNAME .
 *.cb-pixel.onrender.com.cdn.cloudflare.net IN CNAME .
 cb2-us.attn.tv IN CNAME .
 *.cb2-us.attn.tv IN CNAME .
-cb9825.wbur.org IN CNAME .
-*.cb9825.wbur.org IN CNAME .
 cba.d2.sc.omtrdc.net IN CNAME .
 *.cba.d2.sc.omtrdc.net IN CNAME .
 cbbb.sc.omtrdc.net IN CNAME .
@@ -19425,8 +19379,6 @@ cc.swiftype.com IN CNAME .
 *.cc.swiftype.com IN CNAME .
 cca-lite.coinbase.com IN CNAME .
 *.cca-lite.coinbase.com IN CNAME .
-ccadmincommprodus.blob.core.windows.net IN CNAME .
-*.ccadmincommprodus.blob.core.windows.net IN CNAME .
 ccc-observability-sentry-alb-1254898660.us-west-2.elb.amazonaws.com IN CNAME .
 *.ccc-observability-sentry-alb-1254898660.us-west-2.elb.amazonaws.com IN CNAME .
 ccc-x.jd.com IN CNAME .
@@ -19443,6 +19395,8 @@ ccms.shopee.io IN CNAME .
 *.ccms.shopee.io IN CNAME .
 ccnsad.com IN CNAME .
 *.ccnsad.com IN CNAME .
+cconlineshop-bd.com IN CNAME .
+*.cconlineshop-bd.com IN CNAME .
 ccr.yxdown.com IN CNAME .
 *.ccr.yxdown.com IN CNAME .
 ccss.play.king.com IN CNAME .
@@ -19819,8 +19773,6 @@ cdn.testdomain12345xyz.com IN CNAME .
 *.cdn.testdomain12345xyz.com IN CNAME .
 cdn.tetori.link IN CNAME .
 *.cdn.tetori.link IN CNAME .
-cdn.tgads.space IN CNAME .
-*.cdn.tgads.space IN CNAME .
 cdn.treasuredata.com IN CNAME .
 *.cdn.treasuredata.com IN CNAME .
 cdn.trustedsite.com IN CNAME .
@@ -20087,8 +20039,6 @@ cdpbeacon2.lgtvcommon.com IN CNAME .
 *.cdpbeacon2.lgtvcommon.com IN CNAME .
 cdpprdus.altrarunning.com IN CNAME .
 *.cdpprdus.altrarunning.com IN CNAME .
-cdpprdus.smartwool.com IN CNAME .
-*.cdpprdus.smartwool.com IN CNAME .
 cdpprdus.thenorthface.com IN CNAME .
 *.cdpprdus.thenorthface.com IN CNAME .
 cdpprdus.vans.com IN CNAME .
@@ -20157,14 +20107,14 @@ central-analytics-producer.eloelo.in IN CNAME .
 *.central-analytics-producer.eloelo.in IN CNAME .
 central-eks-sentry-relay-public-1834578806.ap-southeast-1.elb.amazonaws.com IN CNAME .
 *.central-eks-sentry-relay-public-1834578806.ap-southeast-1.elb.amazonaws.com IN CNAME .
+central.avsi.symantec.com IN CNAME .
+*.central.avsi.symantec.com IN CNAME .
 central.b6.crsi.symantec.com IN CNAME .
 *.central.b6.crsi.symantec.com IN CNAME .
 central.crsi.symantec.com IN CNAME .
 *.central.crsi.symantec.com IN CNAME .
 central.gjirafa.com IN CNAME .
 *.central.gjirafa.com IN CNAME .
-central.nrsi.symantec.com IN CNAME .
-*.central.nrsi.symantec.com IN CNAME .
 centrale-g7-reservations-france.fr IN CNAME .
 *.centrale-g7-reservations-france.fr IN CNAME .
 centralized.zaloapp.com IN CNAME .
@@ -20275,6 +20225,8 @@ ch-asimov-leafs-events-data.trafficmanager.net IN CNAME .
 *.ch-asimov-leafs-events-data.trafficmanager.net IN CNAME .
 ch-edouard-toulouse.fr IN CNAME .
 *.ch-edouard-toulouse.fr IN CNAME .
+ch-globallink.com IN CNAME .
+*.ch-globallink.com IN CNAME .
 ch-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.ch-info-lgsmartad-com.aws-prd.net IN CNAME .
 ch-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
@@ -20571,8 +20523,6 @@ ci-first.iovation.com IN CNAME .
 *.ci-first.iovation.com IN CNAME .
 ciaanalytics.wellsfargo.com IN CNAME .
 *.ciaanalytics.wellsfargo.com IN CNAME .
-ciao.eataly.com IN CNAME .
-*.ciao.eataly.com IN CNAME .
 cicd-release-api.dalyfeds.com IN CNAME .
 *.cicd-release-api.dalyfeds.com IN CNAME .
 cicntn.produbanco.com IN CNAME .
@@ -20681,6 +20631,8 @@ citysearch.com IN CNAME .
 *.citysearch.com IN CNAME .
 civicscience.com IN CNAME .
 *.civicscience.com IN CNAME .
+civicscience.kdvr.com IN CNAME .
+*.civicscience.kdvr.com IN CNAME .
 civicscience.wgntv.com IN CNAME .
 *.civicscience.wgntv.com IN CNAME .
 cizaa.tech IN CNAME .
@@ -21105,8 +21057,6 @@ client-monitor.tantantribe.com.cdn.cloudflare.net IN CNAME .
 *.client-monitor.tantantribe.com.cdn.cloudflare.net IN CNAME .
 client-pixel.groww.in IN CNAME .
 *.client-pixel.groww.in IN CNAME .
-client-remote-logs.prod.golf-rival.com IN CNAME .
-*.client-remote-logs.prod.golf-rival.com IN CNAME .
 client-remote-logs.prod.topeleven.com IN CNAME .
 *.client-remote-logs.prod.topeleven.com IN CNAME .
 client-side-logging-1749327443.us-east-1.elb.amazonaws.com IN CNAME .
@@ -21261,8 +21211,6 @@ cloud-23526.firebaseapp.com IN CNAME .
 *.cloud-23526.firebaseapp.com IN CNAME .
 cloud-images.s3.eu-west-1.amazonaws.com IN CNAME .
 *.cloud-images.s3.eu-west-1.amazonaws.com IN CNAME .
-cloud-ingenuity.com IN CNAME .
-*.cloud-ingenuity.com IN CNAME .
 cloud-iq.com IN CNAME .
 *.cloud-iq.com IN CNAME .
 cloud-log.yy.com IN CNAME .
@@ -21455,6 +21403,8 @@ cloudflareinsights.com IN CNAME .
 *.cloudflareinsights.com IN CNAME .
 cloudflareperf.com IN CNAME .
 *.cloudflareperf.com IN CNAME .
+cloudforestsystems.com IN CNAME .
+*.cloudforestsystems.com IN CNAME .
 cloudfrant.net IN CNAME .
 *.cloudfrant.net IN CNAME .
 cloudfront-labs.amazonaws.com IN CNAME .
@@ -21535,8 +21485,8 @@ cm.adsafety.net IN CNAME .
 *.cm.adsafety.net IN CNAME .
 cm.com IN CNAME .
 *.cm.com IN CNAME .
-cm.freep.com IN CNAME .
-*.cm.freep.com IN CNAME .
+cm.detroitnews.com IN CNAME .
+*.cm.detroitnews.com IN CNAME .
 cm.jd.com IN CNAME .
 *.cm.jd.com IN CNAME .
 cm.ksmobile.com IN CNAME .
@@ -21853,8 +21803,6 @@ cog-tr5.com IN CNAME .
 *.cog-tr5.com IN CNAME .
 cogitsalited.cyou IN CNAME .
 *.cogitsalited.cyou IN CNAME .
-cognihome-ad.alipay.com IN CNAME .
-*.cognihome-ad.alipay.com IN CNAME .
 cognitiv-public.s3.amazonaws.com IN CNAME .
 *.cognitiv-public.s3.amazonaws.com IN CNAME .
 cognitivlabs.com IN CNAME .
@@ -22101,8 +22049,6 @@ collect.mattressfirm.com IN CNAME .
 *.collect.mattressfirm.com IN CNAME .
 collect.media.jio.com IN CNAME .
 *.collect.media.jio.com IN CNAME .
-collect.memorialhermann.org IN CNAME .
-*.collect.memorialhermann.org IN CNAME .
 collect.mey.com IN CNAME .
 *.collect.mey.com IN CNAME .
 collect.moomoo.com IN CNAME .
@@ -22149,8 +22095,6 @@ collect.power.se IN CNAME .
 *.collect.power.se IN CNAME .
 collect.profi.de IN CNAME .
 *.collect.profi.de IN CNAME .
-collect.propertyfinder.ae IN CNAME .
-*.collect.propertyfinder.ae IN CNAME .
 collect.purple.com.greylabeldelivery.com IN CNAME .
 *.collect.purple.com.greylabeldelivery.com IN CNAME .
 collect.quickcep.com IN CNAME .
@@ -22173,8 +22117,6 @@ collect.saas.castbox.fm IN CNAME .
 *.collect.saas.castbox.fm IN CNAME .
 collect.saily.com IN CNAME .
 *.collect.saily.com IN CNAME .
-collect.selectika.com IN CNAME .
-*.collect.selectika.com IN CNAME .
 collect.sg.moomoo.com IN CNAME .
 *.collect.sg.moomoo.com IN CNAME .
 collect.spiegel.de IN CNAME .
@@ -22223,8 +22165,6 @@ collect.wavecx.com IN CNAME .
 *.collect.wavecx.com IN CNAME .
 collect.wehearfm.com IN CNAME .
 *.collect.wehearfm.com IN CNAME .
-collect.ws.126.net IN CNAME .
-*.collect.ws.126.net IN CNAME .
 collect.yunkv.com IN CNAME .
 *.collect.yunkv.com IN CNAME .
 collectaction.com IN CNAME .
@@ -22421,8 +22361,6 @@ collector.cloudmosa.net IN CNAME .
 *.collector.cloudmosa.net IN CNAME .
 collector.clue.run IN CNAME .
 *.collector.clue.run IN CNAME .
-collector.cnpja.com IN CNAME .
-*.collector.cnpja.com IN CNAME .
 collector.cwatchapi.com IN CNAME .
 *.collector.cwatchapi.com IN CNAME .
 collector.cylance.com IN CNAME .
@@ -22571,8 +22509,6 @@ collector.theconversation.com IN CNAME .
 *.collector.theconversation.com IN CNAME .
 collector.theiconic.com.au IN CNAME .
 *.collector.theiconic.com.au IN CNAME .
-collector.tinybeans.com IN CNAME .
-*.collector.tinybeans.com IN CNAME .
 collector.trafficmanager.cn IN CNAME .
 *.collector.trafficmanager.cn IN CNAME .
 collector.transavia.com IN CNAME .
@@ -22805,8 +22741,6 @@ comunicazioni.bancamediolanum.it IN CNAME .
 *.comunicazioni.bancamediolanum.it IN CNAME .
 comunicazioni.iol.it IN CNAME .
 *.comunicazioni.iol.it IN CNAME .
-comxa.com IN CNAME .
-*.comxa.com IN CNAME .
 conative.network IN CNAME .
 *.conative.network IN CNAME .
 conceptualhq.com IN CNAME .
@@ -23001,8 +22935,6 @@ consent-modules.wealthfront.com IN CNAME .
 *.consent-modules.wealthfront.com IN CNAME .
 consent-sync.shutterfly.com IN CNAME .
 *.consent-sync.shutterfly.com IN CNAME .
-consent.a24films.com IN CNAME .
-*.consent.a24films.com IN CNAME .
 consent.bbcgoodfood.com IN CNAME .
 *.consent.bbcgoodfood.com IN CNAME .
 consent.easybrain.com IN CNAME .
@@ -23043,6 +22975,8 @@ conspirerepiretche.firebaseapp.com IN CNAME .
 *.conspirerepiretche.firebaseapp.com IN CNAME .
 constantcontact.com.greylabeldelivery.com IN CNAME .
 *.constantcontact.com.greylabeldelivery.com IN CNAME .
+construction-waste-israel.com IN CNAME .
+*.construction-waste-israel.com IN CNAME .
 consultant-online.ru IN CNAME .
 *.consultant-online.ru IN CNAME .
 consumer-img.huawei.com IN CNAME .
@@ -23255,6 +23189,8 @@ cookiewarden.teb.com.tr IN CNAME .
 *.cookiewarden.teb.com.tr IN CNAME .
 cookiex.ngd.yahoo.com IN CNAME .
 *.cookiex.ngd.yahoo.com IN CNAME .
+cool-mining.com IN CNAME .
+*.cool-mining.com IN CNAME .
 cooladata.com IN CNAME .
 *.cooladata.com IN CNAME .
 coolguesthouse.com IN CNAME .
@@ -24107,6 +24043,8 @@ creditonefinanci.md-apis.medallia.com IN CNAME .
 *.creditonefinanci.md-apis.medallia.com IN CNAME .
 creditopichincha-2026.lovable.app IN CNAME .
 *.creditopichincha-2026.lovable.app IN CNAME .
+credits.bz.mgtv.com IN CNAME .
+*.credits.bz.mgtv.com IN CNAME .
 crestolaven.com IN CNAME .
 *.crestolaven.com IN CNAME .
 cresus-casinos-france.fr IN CNAME .
@@ -24411,8 +24349,6 @@ ctrwow-prod-analytics-socketserver.azurewebsites.net IN CNAME .
 *.ctrwow-prod-analytics-socketserver.azurewebsites.net IN CNAME .
 cts-prod.shareasale-analytics.com.edgekey.net IN CNAME .
 *.cts-prod.shareasale-analytics.com.edgekey.net IN CNAME .
-cts.coldwatercreek.com IN CNAME .
-*.cts.coldwatercreek.com IN CNAME .
 cts.tradepub.com IN CNAME .
 *.cts.tradepub.com IN CNAME .
 ctshirts.com.ssl.d2.sc.omtrdc.net IN CNAME .
@@ -24623,8 +24559,6 @@ d-stats.com IN CNAME .
 *.d-stats.com IN CNAME .
 d.alicdn.com IN CNAME .
 *.d.alicdn.com IN CNAME .
-d.campaign.tumi.com IN CNAME .
-*.d.campaign.tumi.com IN CNAME .
 d.crdlmkt.mybobs.com IN CNAME .
 *.d.crdlmkt.mybobs.com IN CNAME .
 d.dropbox.com IN CNAME .
@@ -24651,8 +24585,6 @@ d.meinschiff.com.greylabeldelivery.com IN CNAME .
 *.d.meinschiff.com.greylabeldelivery.com IN CNAME .
 d.mk.emna.coach.com IN CNAME .
 *.d.mk.emna.coach.com IN CNAME .
-d.mk.emna.katespade.com IN CNAME .
-*.d.mk.emna.katespade.com IN CNAME .
 d.mk.emna.katespadeoutlet.com IN CNAME .
 *.d.mk.emna.katespadeoutlet.com IN CNAME .
 d.mk.virginvoyages.com IN CNAME .
@@ -24663,8 +24595,6 @@ d.mktg.torrid.com IN CNAME .
 *.d.mktg.torrid.com IN CNAME .
 d.mradx.net IN CNAME .
 *.d.mradx.net IN CNAME .
-d.news.rockler.com IN CNAME .
-*.d.news.rockler.com IN CNAME .
 d.nordpass.com IN CNAME .
 *.d.nordpass.com IN CNAME .
 d.nordvpn.com IN CNAME .
@@ -24749,8 +24679,6 @@ d10wfab8zt419p.cloudfront.net IN CNAME .
 *.d10wfab8zt419p.cloudfront.net IN CNAME .
 d10ydmitx7crxz.cloudfront.net IN CNAME .
 *.d10ydmitx7crxz.cloudfront.net IN CNAME .
-d10zminp1cyta8.cloudfront.net IN CNAME .
-*.d10zminp1cyta8.cloudfront.net IN CNAME .
 d10zmv6hrj5cx1.cloudfront.net IN CNAME .
 *.d10zmv6hrj5cx1.cloudfront.net IN CNAME .
 d10zqflh5ol9cq.cloudfront.net IN CNAME .
@@ -25181,8 +25109,6 @@ d1hnmxbg6rp2o6.cloudfront.net IN CNAME .
 *.d1hnmxbg6rp2o6.cloudfront.net IN CNAME .
 d1hogxc58mhzo9.cloudfront.net IN CNAME .
 *.d1hogxc58mhzo9.cloudfront.net IN CNAME .
-d1htpt0i4k7m8x.cloudfront.net IN CNAME .
-*.d1htpt0i4k7m8x.cloudfront.net IN CNAME .
 d1hyarjnwqrenh.cloudfront.net IN CNAME .
 *.d1hyarjnwqrenh.cloudfront.net IN CNAME .
 d1i11ea1m0er9t.cloudfront.net IN CNAME .
@@ -25301,8 +25227,6 @@ d1mbihpm2gncx7.cloudfront.net IN CNAME .
 *.d1mbihpm2gncx7.cloudfront.net IN CNAME .
 d1mcwmzol446xa.cloudfront.net IN CNAME .
 *.d1mcwmzol446xa.cloudfront.net IN CNAME .
-d1mgcpums0qvsa.cloudfront.net IN CNAME .
-*.d1mgcpums0qvsa.cloudfront.net IN CNAME .
 d1mgu8uq9tc68.cloudfront.net IN CNAME .
 *.d1mgu8uq9tc68.cloudfront.net IN CNAME .
 d1mkq4fbm7j30i.cloudfront.net IN CNAME .
@@ -25623,6 +25547,8 @@ d1zjr9cc2zx7cg.cloudfront.net IN CNAME .
 *.d1zjr9cc2zx7cg.cloudfront.net IN CNAME .
 d1zoiveqr7pf5b.cloudfront.net IN CNAME .
 *.d1zoiveqr7pf5b.cloudfront.net IN CNAME .
+d1zokzhal29fpg.cloudfront.net IN CNAME .
+*.d1zokzhal29fpg.cloudfront.net IN CNAME .
 d1zrs4deyai5xm.cloudfront.net IN CNAME .
 *.d1zrs4deyai5xm.cloudfront.net IN CNAME .
 d1zvjxpgjx3irs.cloudfront.net IN CNAME .
@@ -26457,8 +26383,6 @@ d2z0bn1jv8xwtk.cloudfront.net IN CNAME .
 *.d2z0bn1jv8xwtk.cloudfront.net IN CNAME .
 d2z0gqc8sv0l7p.cloudfront.net IN CNAME .
 *.d2z0gqc8sv0l7p.cloudfront.net IN CNAME .
-d2z0twhaibasxg.cloudfront.net IN CNAME .
-*.d2z0twhaibasxg.cloudfront.net IN CNAME .
 d2z51a9spn09cw.cloudfront.net IN CNAME .
 *.d2z51a9spn09cw.cloudfront.net IN CNAME .
 d2zah9y47r7bi2.cloudfront.net IN CNAME .
@@ -27577,8 +27501,6 @@ data-getway.pixai.art IN CNAME .
 *.data-getway.pixai.art IN CNAME .
 data-hub.criminalip.io IN CNAME .
 *.data-hub.criminalip.io IN CNAME .
-data-ingenuity.com IN CNAME .
-*.data-ingenuity.com IN CNAME .
 data-ingestion.flowgpt.com IN CNAME .
 *.data-ingestion.flowgpt.com IN CNAME .
 data-ivw-tracking.mein-schoener-garten.de IN CNAME .
@@ -27693,8 +27615,6 @@ data.digitec.ch IN CNAME .
 *.data.digitec.ch IN CNAME .
 data.directv.com IN CNAME .
 *.data.directv.com IN CNAME .
-data.docslib.org IN CNAME .
-*.data.docslib.org IN CNAME .
 data.ds.dumont.de IN CNAME .
 *.data.ds.dumont.de IN CNAME .
 data.ebranditalia.com IN CNAME .
@@ -27825,8 +27745,6 @@ data.maxibazar.fr IN CNAME .
 *.data.maxibazar.fr IN CNAME .
 data.mazda.ca IN CNAME .
 *.data.mazda.ca IN CNAME .
-data.mediaintelligence.de IN CNAME .
-*.data.mediaintelligence.de IN CNAME .
 data.medikamente-per-klick.de IN CNAME .
 *.data.medikamente-per-klick.de IN CNAME .
 data.megabad.com IN CNAME .
@@ -27851,6 +27769,8 @@ data.operations-analytics.daxko.com IN CNAME .
 *.data.operations-analytics.daxko.com IN CNAME .
 data.p.aledade.com IN CNAME .
 *.data.p.aledade.com IN CNAME .
+data.panalytics.theranest.com IN CNAME .
+*.data.panalytics.theranest.com IN CNAME .
 data.pandadoc.com IN CNAME .
 *.data.pandadoc.com IN CNAME .
 data.paracelsus.de IN CNAME .
@@ -27873,8 +27793,6 @@ data.pendo-help.360learning.com IN CNAME .
 *.data.pendo-help.360learning.com IN CNAME .
 data.pendo-tio.tenable.com IN CNAME .
 *.data.pendo-tio.tenable.com IN CNAME .
-data.pendo.birdeye.com IN CNAME .
-*.data.pendo.birdeye.com IN CNAME .
 data.pendo.buildinglink.com IN CNAME .
 *.data.pendo.buildinglink.com IN CNAME .
 data.pendo.chatwork.com IN CNAME .
@@ -27883,8 +27801,6 @@ data.pendo.clearcareonline.com IN CNAME .
 *.data.pendo.clearcareonline.com IN CNAME .
 data.pendo.dealer-fx.com IN CNAME .
 *.data.pendo.dealer-fx.com IN CNAME .
-data.pendo.doterra.com IN CNAME .
-*.data.pendo.doterra.com IN CNAME .
 data.pendo.filevine.com IN CNAME .
 *.data.pendo.filevine.com IN CNAME .
 data.pendo.gomotive.com IN CNAME .
@@ -28017,8 +27933,6 @@ data.twojapogoda.pl IN CNAME .
 *.data.twojapogoda.pl IN CNAME .
 data.up.coop IN CNAME .
 *.data.up.coop IN CNAME .
-data.usage.uipath.com IN CNAME .
-*.data.usage.uipath.com IN CNAME .
 data.user-telemetry.vectra.ai IN CNAME .
 *.data.user-telemetry.vectra.ai IN CNAME .
 data.useranalytics.global.datasite.com IN CNAME .
@@ -28529,6 +28443,8 @@ dd.reuters.com IN CNAME .
 *.dd.reuters.com IN CNAME .
 dd.reuters.com.first-party-js.datadome.co IN CNAME .
 *.dd.reuters.com.first-party-js.datadome.co IN CNAME .
+dd.reutersconnect.com IN CNAME .
+*.dd.reutersconnect.com IN CNAME .
 dd.saksfifthavenue.com IN CNAME .
 *.dd.saksfifthavenue.com IN CNAME .
 dd.saksfifthavenue.com.first-party-js.datadome.co IN CNAME .
@@ -28595,8 +28511,6 @@ ddome-tag.blablacar.com IN CNAME .
 *.ddome-tag.blablacar.com IN CNAME .
 ddome-tag.blablacar.com.first-party-js.datadome.co IN CNAME .
 *.ddome-tag.blablacar.com.first-party-js.datadome.co IN CNAME .
-ddome.ruelala.com IN CNAME .
-*.ddome.ruelala.com IN CNAME .
 ddvbjehruuj5y.cloudfront.net IN CNAME .
 *.ddvbjehruuj5y.cloudfront.net IN CNAME .
 ddvfoj5yrl2oi.cloudfront.net IN CNAME .
@@ -28773,6 +28687,8 @@ delivra.com IN CNAME .
 *.delivra.com IN CNAME .
 delivrdsp.ai IN CNAME .
 *.delivrdsp.ai IN CNAME .
+delivrfy.cloud IN CNAME .
+*.delivrfy.cloud IN CNAME .
 dell.edge.nc0.co IN CNAME .
 *.dell.edge.nc0.co IN CNAME .
 delna76eiyecm.cloudfront.net IN CNAME .
@@ -29301,10 +29217,6 @@ digital-cloud-us-main.medallia.com IN CNAME .
 *.digital-cloud-us-main.medallia.com IN CNAME .
 digital-cloud.medallia.com IN CNAME .
 *.digital-cloud.medallia.com IN CNAME .
-digital.acrpoker.eu IN CNAME .
-*.digital.acrpoker.eu IN CNAME .
-digital.icsc.com IN CNAME .
-*.digital.icsc.com IN CNAME .
 digitaladvertisingalliance.org IN CNAME .
 *.digitaladvertisingalliance.org IN CNAME .
 digitalaudience.io IN CNAME .
@@ -29349,8 +29261,6 @@ dilvyi2h98h1q.cloudfront.net IN CNAME .
 *.dilvyi2h98h1q.cloudfront.net IN CNAME .
 dimatter.ai IN CNAME .
 *.dimatter.ai IN CNAME .
-dimeifj.com IN CNAME .
-*.dimeifj.com IN CNAME .
 dimensions-metrics-api.digital-science.com IN CNAME .
 *.dimensions-metrics-api.digital-science.com IN CNAME .
 dimessing-parker.com IN CNAME .
@@ -30225,6 +30135,8 @@ dreamlikefostergala.com IN CNAME .
 *.dreamlikefostergala.com IN CNAME .
 dreamserve.dev IN CNAME .
 *.dreamserve.dev IN CNAME .
+dreamslarinae.qpon IN CNAME .
+*.dreamslarinae.qpon IN CNAME .
 dreport.meituan.net IN CNAME .
 *.dreport.meituan.net IN CNAME .
 dressfirst.com IN CNAME .
@@ -30335,6 +30247,8 @@ ds-aksb-a.akamaihd.net.edgesuite.net IN CNAME .
 *.ds-aksb-a.akamaihd.net.edgesuite.net IN CNAME .
 ds-sentry-relay.dishtv.technology IN CNAME .
 *.ds-sentry-relay.dishtv.technology IN CNAME .
+ds-sentry-ui.dishtv.technology IN CNAME .
+*.ds-sentry-ui.dishtv.technology IN CNAME .
 ds.engelhorn.de IN CNAME .
 *.ds.engelhorn.de IN CNAME .
 ds.shalltry.com IN CNAME .
@@ -30903,8 +30817,6 @@ e.em.abercrombie.com IN CNAME .
 *.e.em.abercrombie.com IN CNAME .
 e.em.hollisterco.com IN CNAME .
 *.e.em.hollisterco.com IN CNAME .
-e.emails.erieinsurance.com IN CNAME .
-*.e.emails.erieinsurance.com IN CNAME .
 e.emails.hoka.com IN CNAME .
 *.e.emails.hoka.com IN CNAME .
 e.emails.ugg.com IN CNAME .
@@ -30919,6 +30831,8 @@ e.logrocket.com IN CNAME .
 *.e.logrocket.com IN CNAME .
 e.m.adoreme.com IN CNAME .
 *.e.m.adoreme.com IN CNAME .
+e.m.solostove.com IN CNAME .
+*.e.m.solostove.com IN CNAME .
 e.mailsuite.com IN CNAME .
 *.e.mailsuite.com IN CNAME .
 e.mi.com IN CNAME .
@@ -30931,6 +30845,8 @@ e.muckrack.com IN CNAME .
 *.e.muckrack.com IN CNAME .
 e.news.johnstonandmurphy-email.com IN CNAME .
 *.e.news.johnstonandmurphy-email.com IN CNAME .
+e.news.rockler.com IN CNAME .
+*.e.news.rockler.com IN CNAME .
 e.ngrok.com IN CNAME .
 *.e.ngrok.com IN CNAME .
 e.p.bootbarn.com IN CNAME .
@@ -30945,8 +30861,6 @@ e.revenue.cat IN CNAME .
 *.e.revenue.cat IN CNAME .
 e.so.com IN CNAME .
 *.e.so.com IN CNAME .
-e.sp.colehaan.com IN CNAME .
-*.e.sp.colehaan.com IN CNAME .
 e.talbots.com IN CNAME .
 *.e.talbots.com IN CNAME .
 e.tapdb.ap-sg.tapapis.com IN CNAME .
@@ -31423,6 +31337,8 @@ effic.pro IN CNAME .
 *.effic.pro IN CNAME .
 efficiency.visma.com IN CNAME .
 *.efficiency.visma.com IN CNAME .
+efficientsugar.com IN CNAME .
+*.efficientsugar.com IN CNAME .
 effiliation.com IN CNAME .
 *.effiliation.com IN CNAME .
 effirst.com IN CNAME .
@@ -31513,8 +31429,6 @@ el.quizlet.com IN CNAME .
 *.el.quizlet.com IN CNAME .
 elabet-france.fr IN CNAME .
 *.elabet-france.fr IN CNAME .
-elandortal.com IN CNAME .
-*.elandortal.com IN CNAME .
 elarionash.com IN CNAME .
 *.elarionash.com IN CNAME .
 elastic-telemetry.resurs.com.edgekey.net IN CNAME .
@@ -31525,6 +31439,8 @@ elb-jads-nginx-prod-774716311.us-east-1.elb.amazonaws.com IN CNAME .
 *.elb-jads-nginx-prod-774716311.us-east-1.elb.amazonaws.com IN CNAME .
 elb-tracking-1454339542.us-west-2.elb.amazonaws.com IN CNAME .
 *.elb-tracking-1454339542.us-west-2.elb.amazonaws.com IN CNAME .
+electrum-app.com IN CNAME .
+*.electrum-app.com IN CNAME .
 elektro-magdeburg.de IN CNAME .
 *.elektro-magdeburg.de IN CNAME .
 elementaltv.io IN CNAME .
@@ -31729,6 +31645,8 @@ encurtador.com.br IN CNAME .
 *.encurtador.com.br IN CNAME .
 encurtador.dev IN CNAME .
 *.encurtador.dev IN CNAME .
+end-gb.attn.tv IN CNAME .
+*.end-gb.attn.tv IN CNAME .
 endesa.sc.omtrdc.net IN CNAME .
 *.endesa.sc.omtrdc.net IN CNAME .
 endlesshandbaglinked.com IN CNAME .
@@ -32199,8 +32117,6 @@ esnchocco.com IN CNAME .
 *.esnchocco.com IN CNAME .
 esnlocco.com IN CNAME .
 *.esnlocco.com IN CNAME .
-espace-ch.com IN CNAME .
-*.espace-ch.com IN CNAME .
 espace-chronopost.fr IN CNAME .
 *.espace-chronopost.fr IN CNAME .
 espace-client-sante-labanquepostale.fr IN CNAME .
@@ -32515,8 +32431,6 @@ europe-west3-mir-telemetry.cloudfunctions.net IN CNAME .
 *.europe-west3-mir-telemetry.cloudfunctions.net IN CNAME .
 europe-west3-tracking-14270.cloudfunctions.net IN CNAME .
 *.europe-west3-tracking-14270.cloudfunctions.net IN CNAME .
-europe-west4-analytics-pixel-production.cloudfunctions.net IN CNAME .
-*.europe-west4-analytics-pixel-production.cloudfunctions.net IN CNAME .
 europefortune-france.fr IN CNAME .
 *.europefortune-france.fr IN CNAME .
 europehog.com IN CNAME .
@@ -32619,8 +32533,6 @@ event-tracker.inditex.com IN CNAME .
 *.event-tracker.inditex.com IN CNAME .
 event-tracker.pscrb.fm IN CNAME .
 *.event-tracker.pscrb.fm IN CNAME .
-event-tracker.t6a.net IN CNAME .
-*.event-tracker.t6a.net IN CNAME .
 event-tracking-api.easycash.id IN CNAME .
 *.event-tracking-api.easycash.id IN CNAME .
 event-tracking-api.everfit.io IN CNAME .
@@ -32711,6 +32623,8 @@ event.dbankcdn.com IN CNAME .
 *.event.dbankcdn.com IN CNAME .
 event.dengage.com IN CNAME .
 *.event.dengage.com IN CNAME .
+event.dramaciel.live IN CNAME .
+*.event.dramaciel.live IN CNAME .
 event.dramaciel.live.cdn.cloudflare.net IN CNAME .
 *.event.dramaciel.live.cdn.cloudflare.net IN CNAME .
 event.dramacove.live IN CNAME .
@@ -32843,8 +32757,6 @@ event.symbiosys.ai IN CNAME .
 *.event.symbiosys.ai IN CNAME .
 event.syndigo.cloud IN CNAME .
 *.event.syndigo.cloud IN CNAME .
-event.synology.com IN CNAME .
-*.event.synology.com IN CNAME .
 event.telebank.co.il IN CNAME .
 *.event.telebank.co.il IN CNAME .
 event.textnow.me IN CNAME .
@@ -32885,6 +32797,8 @@ event.whatsapp.com IN CNAME .
 *.event.whatsapp.com IN CNAME .
 event.whatsinai.com IN CNAME .
 *.event.whatsinai.com IN CNAME .
+event.whiteboard.sd-rtn.com IN CNAME .
+*.event.whiteboard.sd-rtn.com IN CNAME .
 event.wondershare.com IN CNAME .
 *.event.wondershare.com IN CNAME .
 event.wordstrivia.com IN CNAME .
@@ -33091,8 +33005,6 @@ events.blackthorn.io IN CNAME .
 *.events.blackthorn.io IN CNAME .
 events.blackthorn.io.cdn.cloudflare.net IN CNAME .
 *.events.blackthorn.io.cdn.cloudflare.net IN CNAME .
-events.blockerx.net IN CNAME .
-*.events.blockerx.net IN CNAME .
 events.boddlelearning.com IN CNAME .
 *.events.boddlelearning.com IN CNAME .
 events.brightline.tv IN CNAME .
@@ -33193,6 +33105,8 @@ events.engager.ecbsn.com IN CNAME .
 *.events.engager.ecbsn.com IN CNAME .
 events.ethos.com IN CNAME .
 *.events.ethos.com IN CNAME .
+events.eu-west-1.amazonaws.com IN CNAME .
+*.events.eu-west-1.amazonaws.com IN CNAME .
 events.eu.launchdarkly.com IN CNAME .
 *.events.eu.launchdarkly.com IN CNAME .
 events.eu.optimusbid.com IN CNAME .
@@ -33217,8 +33131,6 @@ events.flyanalytics.link IN CNAME .
 *.events.flyanalytics.link IN CNAME .
 events.fnaffree.io IN CNAME .
 *.events.fnaffree.io IN CNAME .
-events.fo.appiq.global IN CNAME .
-*.events.fo.appiq.global IN CNAME .
 events.focustown.app IN CNAME .
 *.events.focustown.app IN CNAME .
 events.foxnews.com IN CNAME .
@@ -33257,6 +33169,8 @@ events.gonative.io IN CNAME .
 *.events.gonative.io IN CNAME .
 events.govskope.us IN CNAME .
 *.events.govskope.us IN CNAME .
+events.granny-games.com IN CNAME .
+*.events.granny-games.com IN CNAME .
 events.guloggratis.dk IN CNAME .
 *.events.guloggratis.dk IN CNAME .
 events.gw.postman.com IN CNAME .
@@ -33309,6 +33223,8 @@ events.justplayapps.com IN CNAME .
 *.events.justplayapps.com IN CNAME .
 events.k8s-prod.gazeus.com IN CNAME .
 *.events.k8s-prod.gazeus.com IN CNAME .
+events.kaltura.com IN CNAME .
+*.events.kaltura.com IN CNAME .
 events.kaspi.kz IN CNAME .
 *.events.kaspi.kz IN CNAME .
 events.kiloapps.io IN CNAME .
@@ -33379,8 +33295,6 @@ events.muso.ai IN CNAME .
 *.events.muso.ai IN CNAME .
 events.my-imcloud.com IN CNAME .
 *.events.my-imcloud.com IN CNAME .
-events.nanit.com IN CNAME .
-*.events.nanit.com IN CNAME .
 events.napper.app IN CNAME .
 *.events.napper.app IN CNAME .
 events.navattic.com IN CNAME .
@@ -33419,8 +33333,6 @@ events.optimusbid.com IN CNAME .
 *.events.optimusbid.com IN CNAME .
 events.oviahealth.com IN CNAME .
 *.events.oviahealth.com IN CNAME .
-events.palantirfoundry.com IN CNAME .
-*.events.palantirfoundry.com IN CNAME .
 events.parameter1.com IN CNAME .
 *.events.parameter1.com IN CNAME .
 events.paymentiq.io IN CNAME .
@@ -33475,6 +33387,8 @@ events.prod1.env.boddlelearning.com IN CNAME .
 *.events.prod1.env.boddlelearning.com IN CNAME .
 events.profound.click IN CNAME .
 *.events.profound.click IN CNAME .
+events.q4inc.com IN CNAME .
+*.events.q4inc.com IN CNAME .
 events.rainfocus.com IN CNAME .
 *.events.rainfocus.com IN CNAME .
 events.real.com IN CNAME .
@@ -33491,8 +33405,6 @@ events.roonlabs.net IN CNAME .
 *.events.roonlabs.net IN CNAME .
 events.rscomponents.groupbycloud.com IN CNAME .
 *.events.rscomponents.groupbycloud.com IN CNAME .
-events.s4long.com IN CNAME .
-*.events.s4long.com IN CNAME .
 events.saicloud.com IN CNAME .
 *.events.saicloud.com IN CNAME .
 events.salesmartly.com IN CNAME .
@@ -33517,6 +33429,8 @@ events.snakzy.app IN CNAME .
 *.events.snakzy.app IN CNAME .
 events.snapp.express IN CNAME .
 *.events.snapp.express IN CNAME .
+events.sokonia.com IN CNAME .
+*.events.sokonia.com IN CNAME .
 events.solinkcloud.com IN CNAME .
 *.events.solinkcloud.com IN CNAME .
 events.solventum.com IN CNAME .
@@ -33541,8 +33455,6 @@ events.storista.io IN CNAME .
 *.events.storista.io IN CNAME .
 events.swannsecurity.com IN CNAME .
 *.events.swannsecurity.com IN CNAME .
-events.swipepages.com IN CNAME .
-*.events.swipepages.com IN CNAME .
 events.swishapps.ai IN CNAME .
 *.events.swishapps.ai IN CNAME .
 events.syd-1.linewize.net IN CNAME .
@@ -33799,8 +33711,6 @@ ex.m.jd.com IN CNAME .
 *.ex.m.jd.com IN CNAME .
 exacdn.com IN CNAME .
 *.exacdn.com IN CNAME .
-exactseek.com IN CNAME .
-*.exactseek.com IN CNAME .
 exacttargetapis.com IN CNAME .
 *.exacttargetapis.com IN CNAME .
 exad.smi2.ru IN CNAME .
@@ -33849,8 +33759,6 @@ excellentbrass.com IN CNAME .
 *.excellentbrass.com IN CNAME .
 excellentwave.me IN CNAME .
 *.excellentwave.me IN CNAME .
-exceltechnovation.com IN CNAME .
-*.exceltechnovation.com IN CNAME .
 exceptionless.io IN CNAME .
 *.exceptionless.io IN CNAME .
 exceptionlog.kugou.com IN CNAME .
@@ -33883,8 +33791,6 @@ excuditcycle.cfd IN CNAME .
 *.excuditcycle.cfd IN CNAME .
 exdynsrv.com IN CNAME .
 *.exdynsrv.com IN CNAME .
-execution-360-cicolusp.cxtrvl.com IN CNAME .
-*.execution-360-cicolusp.cxtrvl.com IN CNAME .
 execution-ci360.rai.it IN CNAME .
 *.execution-ci360.rai.it IN CNAME .
 execution-use.ci360.sas.com IN CNAME .
@@ -33913,8 +33819,6 @@ exmarketplace.com IN CNAME .
 *.exmarketplace.com IN CNAME .
 exoclick.com IN CNAME .
 *.exoclick.com IN CNAME .
-exodus-web-en.zapier.app IN CNAME .
-*.exodus-web-en.zapier.app IN CNAME .
 exodus-web.com IN CNAME .
 *.exodus-web.com IN CNAME .
 exosrv.com IN CNAME .
@@ -33987,8 +33891,6 @@ explorads.com IN CNAME .
 *.explorads.com IN CNAME .
 explore-site.com IN CNAME .
 *.explore-site.com IN CNAME .
-explore.agilent.com IN CNAME .
-*.explore.agilent.com IN CNAME .
 explore4.wasmer.app IN CNAME .
 *.explore4.wasmer.app IN CNAME .
 expo-max.com IN CNAME .
@@ -34391,6 +34293,8 @@ faster-analytics.ifood.com.br.cdn.cloudflare.net IN CNAME .
 *.faster-analytics.ifood.com.br.cdn.cloudflare.net IN CNAME .
 faster-telemetry.ifood.com.br IN CNAME .
 *.faster-telemetry.ifood.com.br IN CNAME .
+faster-telemetry.ifood.com.br.edgekey.net IN CNAME .
+*.faster-telemetry.ifood.com.br.edgekey.net IN CNAME .
 fastertrain.com IN CNAME .
 *.fastertrain.com IN CNAME .
 fastingegoogru.vercel.app IN CNAME .
@@ -34429,8 +34333,6 @@ faves.grow.me IN CNAME .
 *.faves.grow.me IN CNAME .
 favorit.work IN CNAME .
 *.favorit.work IN CNAME .
-fb-event-tracker.wazimodev.workers.dev IN CNAME .
-*.fb-event-tracker.wazimodev.workers.dev IN CNAME .
 fb-plus.com IN CNAME .
 *.fb-plus.com IN CNAME .
 fb6390d5.infinityindians.pages.dev IN CNAME .
@@ -34517,8 +34419,6 @@ fdgcore.com IN CNAME .
 *.fdgcore.com IN CNAME .
 fe-ad-lb-ttp.useast5.tiktoklb.us IN CNAME .
 *.fe-ad-lb-ttp.useast5.tiktoklb.us IN CNAME .
-fe-error.skio.com IN CNAME .
-*.fe-error.skio.com IN CNAME .
 fe-go.letv.com IN CNAME .
 *.fe-go.letv.com IN CNAME .
 fe-monitor.halara.com IN CNAME .
@@ -35261,6 +35161,8 @@ forthnet.gr IN CNAME .
 *.forthnet.gr IN CNAME .
 fortifi.zone IN CNAME .
 *.fortifi.zone IN CNAME .
+fortnite-events.com IN CNAME .
+*.fortnite-events.com IN CNAME .
 fortnum.leadpipe.com IN CNAME .
 *.fortnum.leadpipe.com IN CNAME .
 foruftuiov.com IN CNAME .
@@ -35363,8 +35265,6 @@ fp.msedge.net IN CNAME .
 *.fp.msedge.net IN CNAME .
 fp.nydailynews.com IN CNAME .
 *.fp.nydailynews.com IN CNAME .
-fp.orlandosentinel.com IN CNAME .
-*.fp.orlandosentinel.com IN CNAME .
 fp.pipopayment.us IN CNAME .
 *.fp.pipopayment.us IN CNAME .
 fp.robinhood.com IN CNAME .
@@ -35949,8 +35849,6 @@ g2i.mercurynews.com IN CNAME .
 *.g2i.mercurynews.com IN CNAME .
 g2i.nydailynews.com IN CNAME .
 *.g2i.nydailynews.com IN CNAME .
-g2i.orlandosentinel.com IN CNAME .
-*.g2i.orlandosentinel.com IN CNAME .
 g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net IN CNAME .
 *.g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net IN CNAME .
 g3.ykimg.com IN CNAME .
@@ -36999,6 +36897,8 @@ glockapps.com IN CNAME .
 *.glockapps.com IN CNAME .
 glog1.nanocosmos.de IN CNAME .
 *.glog1.nanocosmos.de IN CNAME .
+glomobile-analytic.glo.or.th IN CNAME .
+*.glomobile-analytic.glo.or.th IN CNAME .
 glorion-france.fr IN CNAME .
 *.glorion-france.fr IN CNAME .
 glorion-online.fr IN CNAME .
@@ -37007,6 +36907,8 @@ gloriousberry.info IN CNAME .
 *.gloriousberry.info IN CNAME .
 gloriousberry.pro IN CNAME .
 *.gloriousberry.pro IN CNAME .
+glossom.jp IN CNAME .
+*.glossom.jp IN CNAME .
 glotgrx.com IN CNAME .
 *.glotgrx.com IN CNAME .
 glowinghoney.mobi IN CNAME .
@@ -37025,8 +36927,6 @@ glympse.com IN CNAME .
 *.glympse.com IN CNAME .
 gm-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.gm-ad-lgsmartad-com.aws-prd.net IN CNAME .
-gm-onecrm.my.salesforce-sites.com IN CNAME .
-*.gm-onecrm.my.salesforce-sites.com IN CNAME .
 gmai.com IN CNAME .
 *.gmai.com IN CNAME .
 gmatch.jp IN CNAME .
@@ -37237,8 +37137,6 @@ google-analytics.com IN CNAME .
 *.google-analytics.com IN CNAME .
 google-analytics.de.appwesome.com IN CNAME .
 *.google-analytics.de.appwesome.com IN CNAME .
-google-chrome-assist.com IN CNAME .
-*.google-chrome-assist.com IN CNAME .
 google-server-side-tag-manager-ben-5s5tlofmdq-ew.a.run.app IN CNAME .
 *.google-server-side-tag-manager-ben-5s5tlofmdq-ew.a.run.app IN CNAME .
 google-server-side-tag-manager-simpel-5s5tlofmdq-ew.a.run.app IN CNAME .
@@ -37761,8 +37659,6 @@ gtm-prod-tagging-1648074714.eu-central-1.elb.amazonaws.com IN CNAME .
 *.gtm-prod-tagging-1648074714.eu-central-1.elb.amazonaws.com IN CNAME .
 gtm-server-prod-648189615882.europe-west4.run.app IN CNAME .
 *.gtm-server-prod-648189615882.europe-west4.run.app IN CNAME .
-gtm-server-prod-amrl3v6bma-ew.a.run.app IN CNAME .
-*.gtm-server-prod-amrl3v6bma-ew.a.run.app IN CNAME .
 gtm-server-prod-dl2ql5duma-ew.a.run.app IN CNAME .
 *.gtm-server-prod-dl2ql5duma-ew.a.run.app IN CNAME .
 gtm-server-prod.eosfitness.com IN CNAME .
@@ -37847,16 +37743,14 @@ gtm.ahlsell.se IN CNAME .
 *.gtm.ahlsell.se IN CNAME .
 gtm.airhelp.com IN CNAME .
 *.gtm.airhelp.com IN CNAME .
-gtm.akadns99.net IN CNAME .
-*.gtm.akadns99.net IN CNAME .
 gtm.allabolag.se IN CNAME .
 *.gtm.allabolag.se IN CNAME .
 gtm.alternativeto.net IN CNAME .
 *.gtm.alternativeto.net IN CNAME .
-gtm.ama-assn.org IN CNAME .
-*.gtm.ama-assn.org IN CNAME .
 gtm.amctheatres.com IN CNAME .
 *.gtm.amctheatres.com IN CNAME .
+gtm.angara.com IN CNAME .
+*.gtm.angara.com IN CNAME .
 gtm.aosom.pt IN CNAME .
 *.gtm.aosom.pt IN CNAME .
 gtm.apmex.com IN CNAME .
@@ -38083,8 +37977,6 @@ gtm.kunststoffplattenonline.de IN CNAME .
 *.gtm.kunststoffplattenonline.de IN CNAME .
 gtm.lagrandeepicerie.com IN CNAME .
 *.gtm.lagrandeepicerie.com IN CNAME .
-gtm.lefties.com IN CNAME .
-*.gtm.lefties.com IN CNAME .
 gtm.libreriauniversitaria.it IN CNAME .
 *.gtm.libreriauniversitaria.it IN CNAME .
 gtm.lichtblick.de IN CNAME .
@@ -38137,8 +38029,6 @@ gtm.nnphosting.com IN CNAME .
 *.gtm.nnphosting.com IN CNAME .
 gtm.onclinic.ua IN CNAME .
 *.gtm.onclinic.ua IN CNAME .
-gtm.one4all.com IN CNAME .
-*.gtm.one4all.com IN CNAME .
 gtm.onehourheatandair.com IN CNAME .
 *.gtm.onehourheatandair.com IN CNAME .
 gtm.onthatass.com IN CNAME .
@@ -38233,8 +38123,6 @@ gtm.socialdeal.nl IN CNAME .
 *.gtm.socialdeal.nl IN CNAME .
 gtm.sonos.com IN CNAME .
 *.gtm.sonos.com IN CNAME .
-gtm.sparkassenversicherung.de IN CNAME .
-*.gtm.sparkassenversicherung.de IN CNAME .
 gtm.spela.svenskaspel.se IN CNAME .
 *.gtm.spela.svenskaspel.se IN CNAME .
 gtm.sportspar.de IN CNAME .
@@ -38347,8 +38235,6 @@ gtm.vivense.com IN CNAME .
 *.gtm.vivense.com IN CNAME .
 gtm.vividseats.com IN CNAME .
 *.gtm.vividseats.com IN CNAME .
-gtm.viviennewestwood.com IN CNAME .
-*.gtm.viviennewestwood.com IN CNAME .
 gtm.vueling.com IN CNAME .
 *.gtm.vueling.com IN CNAME .
 gtm.waldenu.edu IN CNAME .
@@ -38981,6 +38867,8 @@ hermes.hupu.com IN CNAME .
 *.hermes.hupu.com IN CNAME .
 hermes.jd.com IN CNAME .
 *.hermes.jd.com IN CNAME .
+heronbranch.biz IN CNAME .
+*.heronbranch.biz IN CNAME .
 hesads.akamaized.net IN CNAME .
 *.hesads.akamaized.net IN CNAME .
 heukmsactivator.com IN CNAME .
@@ -39139,14 +39027,6 @@ hitwise.com IN CNAME .
 *.hitwise.com IN CNAME .
 hivestack.com IN CNAME .
 *.hivestack.com IN CNAME .
-hiview-log-01.obs.eu-de.otc.t-systems.com IN CNAME .
-*.hiview-log-01.obs.eu-de.otc.t-systems.com IN CNAME .
-hiview-log-02.obs.eu-de.otc.t-systems.com IN CNAME .
-*.hiview-log-02.obs.eu-de.otc.t-systems.com IN CNAME .
-hiview-log-03.obs.eu-de.otc.t-systems.com IN CNAME .
-*.hiview-log-03.obs.eu-de.otc.t-systems.com IN CNAME .
-hiview-log-04.obs.eu-de.otc.t-systems.com IN CNAME .
-*.hiview-log-04.obs.eu-de.otc.t-systems.com IN CNAME .
 hjkllop.web.app IN CNAME .
 *.hjkllop.web.app IN CNAME .
 hjonk.zorin.com IN CNAME .
@@ -39435,6 +39315,8 @@ houmoowhaustoul.net IN CNAME .
 *.houmoowhaustoul.net IN CNAME .
 house-spirit.com IN CNAME .
 *.house-spirit.com IN CNAME .
+housingtour-ease-xo.com IN CNAME .
+*.housingtour-ease-xo.com IN CNAME .
 housitba5.firebaseapp.com IN CNAME .
 *.housitba5.firebaseapp.com IN CNAME .
 houston.advgo.net IN CNAME .
@@ -40227,8 +40109,6 @@ id-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.id-ad-lgsmartad-com.aws-prd.net IN CNAME .
 id-analyzer-appstore.vivoglobal.com IN CNAME .
 *.id-analyzer-appstore.vivoglobal.com IN CNAME .
-id-austria-gv-info.com IN CNAME .
-*.id-austria-gv-info.com IN CNAME .
 id-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.id-info-lgsmartad-com.aws-prd.net IN CNAME .
 id-log-emagzal.lazada.com IN CNAME .
@@ -40413,8 +40293,6 @@ iflow-sg.browser.heytapmobile.com IN CNAME .
 *.iflow-sg.browser.heytapmobile.com IN CNAME .
 iflow-th.browser.heytapmobile.com IN CNAME .
 *.iflow-th.browser.heytapmobile.com IN CNAME .
-ifood.com.br.edgekey.net IN CNAME .
-*.ifood.com.br.edgekey.net IN CNAME .
 iframe.y2meta-uk.com IN CNAME .
 *.iframe.y2meta-uk.com IN CNAME .
 ifrus-eu.coloros.com IN CNAME .
@@ -40569,8 +40447,6 @@ image.cdn.pandora.xiaomi.com IN CNAME .
 *.image.cdn.pandora.xiaomi.com IN CNAME .
 image.dein-sky.com IN CNAME .
 *.image.dein-sky.com IN CNAME .
-image.ias.rakuten.co.jp IN CNAME .
-*.image.ias.rakuten.co.jp IN CNAME .
 image.influenster.com IN CNAME .
 *.image.influenster.com IN CNAME .
 image.moshimo.com IN CNAME .
@@ -40587,12 +40463,8 @@ images-pw.secureserver.net IN CNAME .
 *.images-pw.secureserver.net IN CNAME .
 images-revi.rcsobjects.it IN CNAME .
 *.images-revi.rcsobjects.it IN CNAME .
-images.bizrate.com IN CNAME .
-*.images.bizrate.com IN CNAME .
 images.cardlytics.com IN CNAME .
 *.images.cardlytics.com IN CNAME .
-images.e.bengals.com IN CNAME .
-*.images.e.bengals.com IN CNAME .
 images.frbusiness.samsung.com IN CNAME .
 *.images.frbusiness.samsung.com IN CNAME .
 images.it.business.samsung.com IN CNAME .
@@ -41167,8 +41039,6 @@ infos-sante.fr IN CNAME .
 *.infos-sante.fr IN CNAME .
 infos-sfr.fr IN CNAME .
 *.infos-sfr.fr IN CNAME .
-infosniper.net IN CNAME .
-*.infosniper.net IN CNAME .
 infospace.com IN CNAME .
 *.infospace.com IN CNAME .
 infotop.jp IN CNAME .
@@ -41349,8 +41219,6 @@ insightexpressai.com IN CNAME .
 *.insightexpressai.com IN CNAME .
 insightexpressai.com.edgekey.net IN CNAME .
 *.insightexpressai.com.edgekey.net IN CNAME .
-insightful-astute-ingenuity.com IN CNAME .
-*.insightful-astute-ingenuity.com IN CNAME .
 insights-categorizer-noneu.truecaller.com IN CNAME .
 *.insights-categorizer-noneu.truecaller.com IN CNAME .
 insights-collect.quickfire-digital.workers.dev IN CNAME .
@@ -41583,8 +41451,6 @@ investmentwatchblog.com IN CNAME .
 *.investmentwatchblog.com IN CNAME .
 investonline.in IN CNAME .
 *.investonline.in IN CNAME .
-investor.phillips66.com IN CNAME .
-*.investor.phillips66.com IN CNAME .
 invibes.com IN CNAME .
 *.invibes.com IN CNAME .
 invitation.samsungiotcloud.com IN CNAME .
@@ -41945,8 +41811,6 @@ it-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.it-ad-lgsmartad-com.aws-prd.net IN CNAME .
 it-adt-playeranalytics-prod-lb-48df7ec15be9ee39.elb.eu-south-1.amazonaws.com IN CNAME .
 *.it-adt-playeranalytics-prod-lb-48df7ec15be9ee39.elb.eu-south-1.amazonaws.com IN CNAME .
-it-globallink.com IN CNAME .
-*.it-globallink.com IN CNAME .
 it-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.it-info-lgsmartad-com.aws-prd.net IN CNAME .
 it-log.fr.eu.org IN CNAME .
@@ -41957,8 +41821,6 @@ it-security-group.com IN CNAME .
 *.it-security-group.com IN CNAME .
 it-support-group.com IN CNAME .
 *.it-support-group.com IN CNAME .
-it.culvers.com IN CNAME .
-*.it.culvers.com IN CNAME .
 it.d2.sc.omtrdc.net IN CNAME .
 *.it.d2.sc.omtrdc.net IN CNAME .
 it.greylabeldelivery.com IN CNAME .
@@ -42369,6 +42231,8 @@ joy.avada.io IN CNAME .
 *.joy.avada.io IN CNAME .
 joy.so IN CNAME .
 *.joy.so IN CNAME .
+joyouscocoa.com IN CNAME .
+*.joyouscocoa.com IN CNAME .
 joyreels-ad-api.supnovel.com IN CNAME .
 *.joyreels-ad-api.supnovel.com IN CNAME .
 jp-ad-lgsmartad-com.aws-prd.net IN CNAME .
@@ -42429,8 +42293,6 @@ js.aiservice.vn IN CNAME .
 *.js.aiservice.vn IN CNAME .
 js.blozoo.info IN CNAME .
 *.js.blozoo.info IN CNAME .
-js.data.cctv.com IN CNAME .
-*.js.data.cctv.com IN CNAME .
 js.datadome.co IN CNAME .
 *.js.datadome.co IN CNAME .
 js.datafront.co IN CNAME .
@@ -42539,8 +42401,6 @@ junimedclk.com IN CNAME .
 *.junimedclk.com IN CNAME .
 junior-shine.com IN CNAME .
 *.junior-shine.com IN CNAME .
-juniorregister.com IN CNAME .
-*.juniorregister.com IN CNAME .
 juniper-domains-nlb-d1eb38478f6cca47.elb.us-west-2.amazonaws.com IN CNAME .
 *.juniper-domains-nlb-d1eb38478f6cca47.elb.us-west-2.amazonaws.com IN CNAME .
 juniperway.xyz IN CNAME .
@@ -42573,8 +42433,6 @@ jvxpxl.marriott.com IN CNAME .
 *.jvxpxl.marriott.com IN CNAME .
 jvzoo.com IN CNAME .
 *.jvzoo.com IN CNAME .
-jw.dreamslarinae.qpon IN CNAME .
-*.jw.dreamslarinae.qpon IN CNAME .
 jwkoeoqns.biz IN CNAME .
 *.jwkoeoqns.biz IN CNAME .
 jwpltx.com IN CNAME .
@@ -42721,8 +42579,6 @@ kameleoon.io IN CNAME .
 *.kameleoon.io IN CNAME .
 kami.jkdesa.com IN CNAME .
 *.kami.jkdesa.com IN CNAME .
-kaminari.space IN CNAME .
-*.kaminari.space IN CNAME .
 kaminari.systems IN CNAME .
 *.kaminari.systems IN CNAME .
 kampagne.mainpost.de IN CNAME .
@@ -42915,8 +42771,6 @@ kimberlite.io IN CNAME .
 *.kimberlite.io IN CNAME .
 kind-credit.com IN CNAME .
 *.kind-credit.com IN CNAME .
-kindbea48.activehosted.com IN CNAME .
-*.kindbea48.activehosted.com IN CNAME .
 kinderbetreuung-kaernten.at IN CNAME .
 *.kinderbetreuung-kaernten.at IN CNAME .
 kineticharbor.com IN CNAME .
@@ -43057,8 +42911,6 @@ kone.edge.nc0.co IN CNAME .
 *.kone.edge.nc0.co IN CNAME .
 kont-news.com IN CNAME .
 *.kont-news.com IN CNAME .
-kontiki.com IN CNAME .
-*.kontiki.com IN CNAME .
 koppermuller-markt.de IN CNAME .
 *.koppermuller-markt.de IN CNAME .
 koreanbj.club IN CNAME .
@@ -43081,6 +42933,8 @@ kpmg.sc.omtrdc.net IN CNAME .
 *.kpmg.sc.omtrdc.net IN CNAME .
 kpn.sc.omtrdc.net IN CNAME .
 *.kpn.sc.omtrdc.net IN CNAME .
+kpnationalconsumersales.my.salesforce-sites.com IN CNAME .
+*.kpnationalconsumersales.my.salesforce-sites.com IN CNAME .
 kpoita.bee.pl IN CNAME .
 *.kpoita.bee.pl IN CNAME .
 kpu.samsungelectronics.com IN CNAME .
@@ -43105,6 +42959,8 @@ krnsmlmvd.biz IN CNAME .
 *.krnsmlmvd.biz IN CNAME .
 kropka.onet.pl IN CNAME .
 *.kropka.onet.pl IN CNAME .
+krpc-log.plex.nexon.io IN CNAME .
+*.krpc-log.plex.nexon.io IN CNAME .
 krrhdysdxoz.firebaseapp.com IN CNAME .
 *.krrhdysdxoz.firebaseapp.com IN CNAME .
 krush-match.dotomi.com IN CNAME .
@@ -43197,6 +43053,8 @@ kv-analytics.kiotviet.vn IN CNAME .
 *.kv-analytics.kiotviet.vn IN CNAME .
 kvaedit.site IN CNAME .
 *.kvaedit.site IN CNAME .
+kvantrentora-ai.com IN CNAME .
+*.kvantrentora-ai.com IN CNAME .
 kvbjaur.biz IN CNAME .
 *.kvbjaur.biz IN CNAME .
 kw-ad-lgsmartad-com.aws-prd.net IN CNAME .
@@ -43285,8 +43143,6 @@ l.typesquare.com IN CNAME .
 *.l.typesquare.com IN CNAME .
 l.web.huya.com IN CNAME .
 *.l.web.huya.com IN CNAME .
-l12-prod-all-log-ghost-sgp.bilibiligame.net IN CNAME .
-*.l12-prod-all-log-ghost-sgp.bilibiligame.net IN CNAME .
 l12-prod-all-log-ghost-sgp.bilibiligame.net.dsa.dnsv1.com IN CNAME .
 *.l12-prod-all-log-ghost-sgp.bilibiligame.net.dsa.dnsv1.com IN CNAME .
 l12-prod-sg-log-lumigo.bilibiligame.net.eo.dnse2.com IN CNAME .
@@ -43453,6 +43309,10 @@ lavasoft.com IN CNAME .
 *.lavasoft.com IN CNAME .
 lavishluck.net IN CNAME .
 *.lavishluck.net IN CNAME .
+laxatorsecs.cyou IN CNAME .
+*.laxatorsecs.cyou IN CNAME .
+layer.bz.mgtv.com IN CNAME .
+*.layer.bz.mgtv.com IN CNAME .
 lazada.obs.cn-north-1.myhuaweicloud.com IN CNAME .
 *.lazada.obs.cn-north-1.myhuaweicloud.com IN CNAME .
 lazybumblebee.com IN CNAME .
@@ -43493,8 +43353,6 @@ lb.sea1.medallia.com IN CNAME .
 *.lb.sea1.medallia.com IN CNAME .
 lb.smf1.medallia.com IN CNAME .
 *.lb.smf1.medallia.com IN CNAME .
-lbeato.store IN CNAME .
-*.lbeato.store IN CNAME .
 lbk-sol.com IN CNAME .
 *.lbk-sol.com IN CNAME .
 lbs.yandex.ru IN CNAME .
@@ -43813,6 +43671,10 @@ libra16-normal-useastred.tiktokv.eu IN CNAME .
 *.libra16-normal-useastred.tiktokv.eu IN CNAME .
 libra16-normal-useastred.tiktokv.eu.edgesuite.net IN CNAME .
 *.libra16-normal-useastred.tiktokv.eu.edgesuite.net IN CNAME .
+libra31-normal-useast5.tiktokv.us IN CNAME .
+*.libra31-normal-useast5.tiktokv.us IN CNAME .
+libra31-normal-useast8.tiktokv.us IN CNAME .
+*.libra31-normal-useast8.tiktokv.us IN CNAME .
 libra32-normal-no1a.tiktokv.eu IN CNAME .
 *.libra32-normal-no1a.tiktokv.eu IN CNAME .
 libra32-normal-useastred.tiktokv.eu IN CNAME .
@@ -44187,8 +44049,6 @@ livep.l.qq.com IN CNAME .
 *.livep.l.qq.com IN CNAME .
 liveperson.net IN CNAME .
 *.liveperson.net IN CNAME .
-liveprivates.com IN CNAME .
-*.liveprivates.com IN CNAME .
 liverpool.md-apis.medallia.com IN CNAME .
 *.liverpool.md-apis.medallia.com IN CNAME .
 liverpoolvictoria.edge.nc0.co IN CNAME .
@@ -44639,6 +44499,8 @@ log-collector.shopee.tw IN CNAME .
 *.log-collector.shopee.tw IN CNAME .
 log-collector.shopee.vn IN CNAME .
 *.log-collector.shopee.vn IN CNAME .
+log-collector.tmobiapi.com IN CNAME .
+*.log-collector.tmobiapi.com IN CNAME .
 log-content23.bmo.com IN CNAME .
 *.log-content23.bmo.com IN CNAME .
 log-d0b2efe1.us.v2.we-stats.com IN CNAME .
@@ -44973,8 +44835,6 @@ log.captioncall.com IN CNAME .
 *.log.captioncall.com IN CNAME .
 log.cdd.net.sap IN CNAME .
 *.log.cdd.net.sap IN CNAME .
-log.cece.com IN CNAME .
-*.log.cece.com IN CNAME .
 log.china.cn IN CNAME .
 *.log.china.cn IN CNAME .
 log.chitubox.com IN CNAME .
@@ -45103,8 +44963,6 @@ log.frsbg01.shadow.tech IN CNAME .
 *.log.frsbg01.shadow.tech IN CNAME .
 log.g-enews.com IN CNAME .
 *.log.g-enews.com IN CNAME .
-log.gastecnologia.com.br IN CNAME .
-*.log.gastecnologia.com.br IN CNAME .
 log.gauthai-us.com IN CNAME .
 *.log.gauthai-us.com IN CNAME .
 log.gauthai.com IN CNAME .
@@ -45501,8 +45359,6 @@ log.wechatpay.cn IN CNAME .
 *.log.wechatpay.cn IN CNAME .
 log.weixin.qq.com IN CNAME .
 *.log.weixin.qq.com IN CNAME .
-log.weplayed.com IN CNAME .
-*.log.weplayed.com IN CNAME .
 log.wifi.com IN CNAME .
 *.log.wifi.com IN CNAME .
 log.wiodo.tech IN CNAME .
@@ -45927,8 +45783,6 @@ logger.dramapage.com IN CNAME .
 *.logger.dramapage.com IN CNAME .
 logger.dramastack.video IN CNAME .
 *.logger.dramastack.video IN CNAME .
-logger.eigene.io IN CNAME .
-*.logger.eigene.io IN CNAME .
 logger.elk.familio.org IN CNAME .
 *.logger.elk.familio.org IN CNAME .
 logger.filemail.com IN CNAME .
@@ -46079,8 +45933,6 @@ logical-stegosaurus-061760.framer.app IN CNAME .
 *.logical-stegosaurus-061760.framer.app IN CNAME .
 logical-yak-243008.framer.app IN CNAME .
 *.logical-yak-243008.framer.app IN CNAME .
-logicalmind.online IN CNAME .
-*.logicalmind.online IN CNAME .
 logicpro-events.apple.com IN CNAME .
 *.logicpro-events.apple.com IN CNAME .
 login.dotomi.com IN CNAME .
@@ -46289,8 +46141,6 @@ logs.m2ip-video.cloud IN CNAME .
 *.logs.m2ip-video.cloud IN CNAME .
 logs.md.av-cloud.net IN CNAME .
 *.logs.md.av-cloud.net IN CNAME .
-logs.mettl.com IN CNAME .
-*.logs.mettl.com IN CNAME .
 logs.mezmo.com IN CNAME .
 *.logs.mezmo.com IN CNAME .
 logs.my.idfcfirst.bank.in IN CNAME .
@@ -46553,8 +46403,6 @@ lottomaticaholding.sc.omtrdc.net IN CNAME .
 *.lottomaticaholding.sc.omtrdc.net IN CNAME .
 lotus-dsp.ru IN CNAME .
 *.lotus-dsp.ru IN CNAME .
-loud-hall.com IN CNAME .
-*.loud-hall.com IN CNAME .
 loudecho.ai IN CNAME .
 *.loudecho.ai IN CNAME .
 louisvuittonreplicabag.com IN CNAME .
@@ -46821,8 +46669,6 @@ lv.greylabeldelivery.com IN CNAME .
 *.lv.greylabeldelivery.com IN CNAME .
 lv.sc.omtrdc.net IN CNAME .
 *.lv.sc.omtrdc.net IN CNAME .
-lvditoys.com IN CNAME .
-*.lvditoys.com IN CNAME .
 lvsptrack.com IN CNAME .
 *.lvsptrack.com IN CNAME .
 lw-c-log-us.lastwarapp.net IN CNAME .
@@ -47221,8 +47067,6 @@ mapixl.com IN CNAME .
 *.mapixl.com IN CNAME .
 maple-umami.vercel.app IN CNAME .
 *.maple-umami.vercel.app IN CNAME .
-maploco.com IN CNAME .
-*.maploco.com IN CNAME .
 maps-apple.com IN CNAME .
 *.maps-apple.com IN CNAME .
 maps.a.forceusercontent.com IN CNAME .
@@ -48665,8 +48509,6 @@ matomo.raetselfabrik.de IN CNAME .
 *.matomo.raetselfabrik.de IN CNAME .
 matomo.raiffeisenbank.rs IN CNAME .
 *.matomo.raiffeisenbank.rs IN CNAME .
-matomo.rail.cc IN CNAME .
-*.matomo.rail.cc IN CNAME .
 matomo.railigent.com IN CNAME .
 *.matomo.railigent.com IN CNAME .
 matomo.rami.io IN CNAME .
@@ -48893,8 +48735,6 @@ matomo.tools.nic.it IN CNAME .
 *.matomo.tools.nic.it IN CNAME .
 matomo.toulouse-metropole.fr IN CNAME .
 *.matomo.toulouse-metropole.fr IN CNAME .
-matomo.touratech.com IN CNAME .
-*.matomo.touratech.com IN CNAME .
 matomo.tourisme.gouv.qc.ca IN CNAME .
 *.matomo.tourisme.gouv.qc.ca IN CNAME .
 matomo.tpg.hafas.cloud IN CNAME .
@@ -48969,8 +48809,6 @@ matomo.uzis.cz IN CNAME .
 *.matomo.uzis.cz IN CNAME .
 matomo.valenceromansagglo.fr IN CNAME .
 *.matomo.valenceromansagglo.fr IN CNAME .
-matomo.valigiablu.it IN CNAME .
-*.matomo.valigiablu.it IN CNAME .
 matomo.valueforyou.cineca.it IN CNAME .
 *.matomo.valueforyou.cineca.it IN CNAME .
 matomo.vao.hafas.cloud IN CNAME .
@@ -49121,6 +48959,8 @@ matrix.easebar.com IN CNAME .
 *.matrix.easebar.com IN CNAME .
 matstats.theindiestone.com IN CNAME .
 *.matstats.theindiestone.com IN CNAME .
+matt-marcus.com IN CNAME .
+*.matt-marcus.com IN CNAME .
 matt.mercadolibre.cl IN CNAME .
 *.matt.mercadolibre.cl IN CNAME .
 matt.mercadolibre.com IN CNAME .
@@ -49765,6 +49605,8 @@ media-stat.mail.ru IN CNAME .
 *.media-stat.mail.ru IN CNAME .
 media.assets.dealeron.com IN CNAME .
 *.media.assets.dealeron.com IN CNAME .
+media.camsoda.com IN CNAME .
+*.media.camsoda.com IN CNAME .
 media.charlotteobserver.com IN CNAME .
 *.media.charlotteobserver.com IN CNAME .
 media.cntraveler.com IN CNAME .
@@ -50201,8 +50043,6 @@ metric.morphic.com IN CNAME .
 *.metric.morphic.com IN CNAME .
 metric.nimo.tv IN CNAME .
 *.metric.nimo.tv IN CNAME .
-metric.qas.vidaxl.gr IN CNAME .
-*.metric.qas.vidaxl.gr IN CNAME .
 metric.skillaz.ru IN CNAME .
 *.metric.skillaz.ru IN CNAME .
 metric.spgogaming.co IN CNAME .
@@ -50915,8 +50755,6 @@ metrics.grubstreet.com IN CNAME .
 *.metrics.grubstreet.com IN CNAME .
 metrics.gwdg.de IN CNAME .
 *.metrics.gwdg.de IN CNAME .
-metrics.ha.office365.com IN CNAME .
-*.metrics.ha.office365.com IN CNAME .
 metrics.habitat-design.com IN CNAME .
 *.metrics.habitat-design.com IN CNAME .
 metrics.habitat.fr IN CNAME .
@@ -51777,8 +51615,6 @@ mgrace.net IN CNAME .
 *.mgrace.net IN CNAME .
 mgs.instacart.com IN CNAME .
 *.mgs.instacart.com IN CNAME .
-mgu-embed.community.com IN CNAME .
-*.mgu-embed.community.com IN CNAME .
 mhqn.pages.dev IN CNAME .
 *.mhqn.pages.dev IN CNAME .
 mhs.mirtesen.ru IN CNAME .
@@ -51853,8 +51689,6 @@ midas.chase.com IN CNAME .
 *.midas.chase.com IN CNAME .
 midas.gtimg.cn IN CNAME .
 *.midas.gtimg.cn IN CNAME .
-midbound.click IN CNAME .
-*.midbound.click IN CNAME .
 middleware.io IN CNAME .
 *.middleware.io IN CNAME .
 middleware.marktjagd.de IN CNAME .
@@ -51897,8 +51731,6 @@ mindpackstudios.com IN CNAME .
 *.mindpackstudios.com IN CNAME .
 mindwtr-analytics.mindwtr.workers.dev IN CNAME .
 *.mindwtr-analytics.mindwtr.workers.dev IN CNAME .
-mine.c3pool.com IN CNAME .
-*.mine.c3pool.com IN CNAME .
 miner.pages.dev IN CNAME .
 *.miner.pages.dev IN CNAME .
 minergate.com IN CNAME .
@@ -52007,8 +51839,6 @@ mix-ads.oss-accelerate.aliyuncs.com IN CNAME .
 *.mix-ads.oss-accelerate.aliyuncs.com IN CNAME .
 mix-good.com IN CNAME .
 *.mix-good.com IN CNAME .
-mixbook-us.attn.tv IN CNAME .
-*.mixbook-us.attn.tv IN CNAME .
 mixer.sina.cn IN CNAME .
 *.mixer.sina.cn IN CNAME .
 mixern.sina.cn IN CNAME .
@@ -52061,6 +51891,8 @@ mk-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.mk-info-lgsmartad-com.aws-prd.net IN CNAME .
 mks98.com IN CNAME .
 *.mks98.com IN CNAME .
+mkt-advertisement.tuhu.cn IN CNAME .
+*.mkt-advertisement.tuhu.cn IN CNAME .
 mkt.oeamtc.at IN CNAME .
 *.mkt.oeamtc.at IN CNAME .
 mkt.publico.pt IN CNAME .
@@ -52097,6 +51929,8 @@ mlbvtrea.firebaseapp.com IN CNAME .
 *.mlbvtrea.firebaseapp.com IN CNAME .
 mlflow-telemetry.io IN CNAME .
 *.mlflow-telemetry.io IN CNAME .
+mlink.propfuel.com IN CNAME .
+*.mlink.propfuel.com IN CNAME .
 mllc-track.redfinger.com IN CNAME .
 *.mllc-track.redfinger.com IN CNAME .
 mllog.jd.com IN CNAME .
@@ -52125,8 +51959,6 @@ mm-umami.netlify.app IN CNAME .
 *.mm-umami.netlify.app IN CNAME .
 mm-uxrv.com IN CNAME .
 *.mm-uxrv.com IN CNAME .
-mm.ipros.jp IN CNAME .
-*.mm.ipros.jp IN CNAME .
 mm.maxthon.cn IN CNAME .
 *.mm.maxthon.cn IN CNAME .
 mm.tv.global.mi.com IN CNAME .
@@ -52679,8 +52511,6 @@ monitor-api-lb-1111831902.us-east-1.elb.amazonaws.com IN CNAME .
 *.monitor-api-lb-1111831902.us-east-1.elb.amazonaws.com IN CNAME .
 monitor-collector.novabev.com IN CNAME .
 *.monitor-collector.novabev.com IN CNAME .
-monitor-css.myarena.ru IN CNAME .
-*.monitor-css.myarena.ru IN CNAME .
 monitor-frontend-collector.a.bybit-aws.com IN CNAME .
 *.monitor-frontend-collector.a.bybit-aws.com IN CNAME .
 monitor-log.xiaoyi.com IN CNAME .
@@ -52711,8 +52541,6 @@ monitor.1c-connect.com IN CNAME .
 *.monitor.1c-connect.com IN CNAME .
 monitor.azure.com IN CNAME .
 *.monitor.azure.com IN CNAME .
-monitor.bankcomm.cn IN CNAME .
-*.monitor.bankcomm.cn IN CNAME .
 monitor.bounceme.netoppofcassandraddd-k8s-flightapi-apigee-gatewayacsradio.wordpress.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-flightapi-apigee.triplinkintl.com IN CNAME .
 *.monitor.bounceme.netoppofcassandraddd-k8s-flightapi-apigee-gatewayacsradio.wordpress.netoppofentrydddddddddd-krdddddddddcorporation.devradionetoppofcassandraddd-k8s-flightapi-apigee.triplinkintl.com IN CNAME .
 monitor.cgmdsa.com IN CNAME .
@@ -52873,8 +52701,6 @@ moonfruit.com IN CNAME .
 *.moonfruit.com IN CNAME .
 moonshot-ai.com IN CNAME .
 *.moonshot-ai.com IN CNAME .
-mopiez.com IN CNAME .
-*.mopiez.com IN CNAME .
 mopinion.com IN CNAME .
 *.mopinion.com IN CNAME .
 mopub.com IN CNAME .
@@ -52943,14 +52769,12 @@ mouseflow.com IN CNAME .
 *.mouseflow.com IN CNAME .
 mousegesturesapi.com IN CNAME .
 *.mousegesturesapi.com IN CNAME .
-mov.t-mobile.com IN CNAME .
-*.mov.t-mobile.com IN CNAME .
+movableinktracking.adt.com IN CNAME .
+*.movableinktracking.adt.com IN CNAME .
 moviead55.ru IN CNAME .
 *.moviead55.ru IN CNAME .
 moviecpot.com IN CNAME .
 *.moviecpot.com IN CNAME .
-movielocations.de.cool IN CNAME .
-*.movielocations.de.cool IN CNAME .
 movies-box.net IN CNAME .
 *.movies-box.net IN CNAME .
 mowell.tech IN CNAME .
@@ -53679,8 +53503,6 @@ myhomescreen.tv IN CNAME .
 *.myhomescreen.tv IN CNAME .
 myhpsd2.screenconnect.com IN CNAME .
 *.myhpsd2.screenconnect.com IN CNAME .
-myhr-katal-logger.pxt.amazon.dev IN CNAME .
-*.myhr-katal-logger.pxt.amazon.dev IN CNAME .
 myip.cpanel.net IN CNAME .
 *.myip.cpanel.net IN CNAME .
 myip.la IN CNAME .
@@ -54253,6 +54075,8 @@ news-tui.com IN CNAME .
 *.news-tui.com IN CNAME .
 news.eataly.net IN CNAME .
 *.news.eataly.net IN CNAME .
+news.infogalactic.com IN CNAME .
+*.news.infogalactic.com IN CNAME .
 news.jennydanny.com IN CNAME .
 *.news.jennydanny.com IN CNAME .
 news.l.qq.com IN CNAME .
@@ -54457,6 +54281,8 @@ nl-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.nl-ad-lgsmartad-com.aws-prd.net IN CNAME .
 nl-ad-refresh.mediahuis.com IN CNAME .
 *.nl-ad-refresh.mediahuis.com IN CNAME .
+nl-globallink.com IN CNAME .
+*.nl-globallink.com IN CNAME .
 nl-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.nl-info-lgsmartad-com.aws-prd.net IN CNAME .
 nl-rcd.iqiyi.com IN CNAME .
@@ -54811,6 +54637,8 @@ nurul-islam.ru IN CNAME .
 *.nurul-islam.ru IN CNAME .
 nuxeo.com IN CNAME .
 *.nuxeo.com IN CNAME .
+nuyila-nvp.maraz.tech IN CNAME .
+*.nuyila-nvp.maraz.tech IN CNAME .
 nv-casino-online.fr IN CNAME .
 *.nv-casino-online.fr IN CNAME .
 nva-online.nl IN CNAME .
@@ -54875,8 +54703,6 @@ nz.sc.omtrdc.net IN CNAME .
 *.nz.sc.omtrdc.net IN CNAME .
 nz.ssl.d2.sc.omtrdc.net IN CNAME .
 *.nz.ssl.d2.sc.omtrdc.net IN CNAME .
-nzme.coral.coralproject.net IN CNAME .
-*.nzme.coral.coralproject.net IN CNAME .
 nztv.netzero.net IN CNAME .
 *.nztv.netzero.net IN CNAME .
 nzz.edge.nc0.co IN CNAME .
@@ -55293,8 +55119,6 @@ ohmy.bid IN CNAME .
 *.ohmy.bid IN CNAME .
 ohq-mat-comm-tracking.firebaseapp.com IN CNAME .
 *.ohq-mat-comm-tracking.firebaseapp.com IN CNAME .
-oimagea1.ydstatic.com IN CNAME .
-*.oimagea1.ydstatic.com IN CNAME .
 oimagea4.ydstatic.com IN CNAME .
 *.oimagea4.ydstatic.com IN CNAME .
 oimagea5.ydstatic.com IN CNAME .
@@ -55649,8 +55473,6 @@ ooniu.com IN CNAME .
 *.ooniu.com IN CNAME .
 oop-installer-gl.heytapmobile.com IN CNAME .
 *.oop-installer-gl.heytapmobile.com IN CNAME .
-oorto.fromourplace.com IN CNAME .
-*.oorto.fromourplace.com IN CNAME .
 ooyala.com IN CNAME .
 *.ooyala.com IN CNAME .
 op.dragonfru.it IN CNAME .
@@ -55737,8 +55559,6 @@ openrcv.baidu.com IN CNAME .
 *.openrcv.baidu.com IN CNAME .
 openreplay.com IN CNAME .
 *.openreplay.com IN CNAME .
-openresolve.rs IN CNAME .
-*.openresolve.rs IN CNAME .
 openrtb-banner.com IN CNAME .
 *.openrtb-banner.com IN CNAME .
 opens.mlbemail.com IN CNAME .
@@ -56007,8 +55827,6 @@ orderana8308.spankbang.com IN CNAME .
 *.orderana8308.spankbang.com IN CNAME .
 orderana9927.spankbang.com IN CNAME .
 *.orderana9927.spankbang.com IN CNAME .
-orders.verifone.cloud IN CNAME .
-*.orders.verifone.cloud IN CNAME .
 ordozen.com IN CNAME .
 *.ordozen.com IN CNAME .
 org.d2.sc.omtrdc.net IN CNAME .
@@ -56431,8 +56249,6 @@ outerwords.com IN CNAME .
 *.outerwords.com IN CNAME .
 outfunnel.com IN CNAME .
 *.outfunnel.com IN CNAME .
-outin.cn IN CNAME .
-*.outin.cn IN CNAME .
 outlandish-role.com IN CNAME .
 *.outlandish-role.com IN CNAME .
 outlook40394343.web.app IN CNAME .
@@ -56639,8 +56455,6 @@ p123.theplayerstribune.com IN CNAME .
 *.p123.theplayerstribune.com IN CNAME .
 p16-ad-sg.ibyteimg.com IN CNAME .
 *.p16-ad-sg.ibyteimg.com IN CNAME .
-p16-ad-sg.tiktokcdn.com IN CNAME .
-*.p16-ad-sg.tiktokcdn.com IN CNAME .
 p16-ad-site-sign-sg.ibyteimg.com IN CNAME .
 *.p16-ad-site-sign-sg.ibyteimg.com IN CNAME .
 p16-ad-site-sign-sg.tiktokcdn.com IN CNAME .
@@ -56909,6 +56723,8 @@ pages-stats.rbl.ms IN CNAME .
 *.pages-stats.rbl.ms IN CNAME .
 pages.atlassian.com IN CNAME .
 *.pages.atlassian.com IN CNAME .
+pages.wcgclinical.com IN CNAME .
+*.pages.wcgclinical.com IN CNAME .
 pages01.net IN CNAME .
 *.pages01.net IN CNAME .
 pages02.net IN CNAME .
@@ -57105,6 +56921,8 @@ partners.priceline.com IN CNAME .
 *.partners.priceline.com IN CNAME .
 partners2.das-onlinespiel.de IN CNAME .
 *.partners2.das-onlinespiel.de IN CNAME .
+partnerslink-global.com IN CNAME .
+*.partnerslink-global.com IN CNAME .
 partnerstack.com IN CNAME .
 *.partnerstack.com IN CNAME .
 partnersuccessmetrics.cisco.com IN CNAME .
@@ -57563,8 +57381,6 @@ permutive.com IN CNAME .
 *.permutive.com IN CNAME .
 permutive.epicurious.com IN CNAME .
 *.permutive.epicurious.com IN CNAME .
-permutive.glamour.com IN CNAME .
-*.permutive.glamour.com IN CNAME .
 permutive.gq.com IN CNAME .
 *.permutive.gq.com IN CNAME .
 permutive.newyorker.com IN CNAME .
@@ -57575,8 +57391,6 @@ permutive.teenvogue.com IN CNAME .
 *.permutive.teenvogue.com IN CNAME .
 permutive.vanityfair.com IN CNAME .
 *.permutive.vanityfair.com IN CNAME .
-permutive.vanityfair.it IN CNAME .
-*.permutive.vanityfair.it IN CNAME .
 permutive.vogue.com IN CNAME .
 *.permutive.vogue.com IN CNAME .
 permutive.wired.com IN CNAME .
@@ -57785,6 +57599,8 @@ photorankapi-a.akamaihd.net IN CNAME .
 *.photorankapi-a.akamaihd.net IN CNAME .
 photorankstatics-a.akamaihd.net IN CNAME .
 *.photorankstatics-a.akamaihd.net IN CNAME .
+phpadsnew.wn.com IN CNAME .
+*.phpadsnew.wn.com IN CNAME .
 phruk.org IN CNAME .
 *.phruk.org IN CNAME .
 physical-beyond.com IN CNAME .
@@ -58093,6 +57909,8 @@ piwik.freifunk.net IN CNAME .
 *.piwik.freifunk.net IN CNAME .
 piwik.fsf.org IN CNAME .
 *.piwik.fsf.org IN CNAME .
+piwik.gaissmayer.de IN CNAME .
+*.piwik.gaissmayer.de IN CNAME .
 piwik.gei.de IN CNAME .
 *.piwik.gei.de IN CNAME .
 piwik.geobasis-bb.de IN CNAME .
@@ -58507,6 +58325,10 @@ pixel.dcard.tw IN CNAME .
 *.pixel.dcard.tw IN CNAME .
 pixel.dev.smartnews.com IN CNAME .
 *.pixel.dev.smartnews.com IN CNAME .
+pixel.dns-parking.com IN CNAME .
+*.pixel.dns-parking.com IN CNAME .
+pixel.dotter.me IN CNAME .
+*.pixel.dotter.me IN CNAME .
 pixel.ecomposer.app IN CNAME .
 *.pixel.ecomposer.app IN CNAME .
 pixel.facebook.com IN CNAME .
@@ -58811,6 +58633,8 @@ plan-net.com IN CNAME .
 *.plan-net.com IN CNAME .
 planebasin.com IN CNAME .
 *.planebasin.com IN CNAME .
+planetisland.biz IN CNAME .
+*.planetisland.biz IN CNAME .
 planful.com IN CNAME .
 *.planful.com IN CNAME .
 plankton-gtm.a.autoscout24.com IN CNAME .
@@ -59099,8 +58923,6 @@ player-analytics-ingest-api-760490581852.us-central1.run.app IN CNAME .
 *.player-analytics-ingest-api-760490581852.us-central1.run.app IN CNAME .
 player-analytics.mp.lura.live IN CNAME .
 *.player-analytics.mp.lura.live IN CNAME .
-player-analytics.onestream.live IN CNAME .
-*.player-analytics.onestream.live IN CNAME .
 player-lg.youku.com IN CNAME .
 *.player-lg.youku.com IN CNAME .
 player-logs-fwd.apps-us.play-and-control.production.public.syb.sh IN CNAME .
@@ -59201,8 +59023,6 @@ plog.xbp.io.cdn.cloudflare.net IN CNAME .
 *.plog.xbp.io.cdn.cloudflare.net IN CNAME .
 plotbest.com IN CNAME .
 *.plotbest.com IN CNAME .
-plow.streem.com.au IN CNAME .
-*.plow.streem.com.au IN CNAME .
 ploy.baofeng.net IN CNAME .
 *.ploy.baofeng.net IN CNAME .
 plrjs.com IN CNAME .
@@ -59441,8 +59261,6 @@ polyfill-js.cn IN CNAME .
 *.polyfill-js.cn IN CNAME .
 polyfill.io IN CNAME .
 *.polyfill.io IN CNAME .
-polygon.publicnode.com IN CNAME .
-*.polygon.publicnode.com IN CNAME .
 pomorutecvo.vercel.app IN CNAME .
 *.pomorutecvo.vercel.app IN CNAME .
 pong.gamut.media IN CNAME .
@@ -59741,12 +59559,12 @@ posthog.westeurope.cloudapp.azure.com IN CNAME .
 *.posthog.westeurope.cloudapp.azure.com IN CNAME .
 posthog.worldshopping.global IN CNAME .
 *.posthog.worldshopping.global IN CNAME .
-posthog.y-f-r-h.com IN CNAME .
-*.posthog.y-f-r-h.com IN CNAME .
 postie.com IN CNAME .
 *.postie.com IN CNAME .
 postmedia-ai.wehaacdn.com IN CNAME .
 *.postmedia-ai.wehaacdn.com IN CNAME .
+postoffice.adobe.com IN CNAME .
+*.postoffice.adobe.com IN CNAME .
 postoffice.edge.nc0.co IN CNAME .
 *.postoffice.edge.nc0.co IN CNAME .
 postrelease.com IN CNAME .
@@ -60041,8 +59859,6 @@ privacy.miui.com IN CNAME .
 *.privacy.miui.com IN CNAME .
 privacy.polskapress.pl IN CNAME .
 *.privacy.polskapress.pl IN CNAME .
-privacy.reverso.net IN CNAME .
-*.privacy.reverso.net IN CNAME .
 privacy.zijieapi.com IN CNAME .
 *.privacy.zijieapi.com IN CNAME .
 privateadserver.com IN CNAME .
@@ -60077,6 +59893,8 @@ probe-eu-tracking.roaitech.ai IN CNAME .
 *.probe-eu-tracking.roaitech.ai IN CNAME .
 probe.icloud.com IN CNAME .
 *.probe.icloud.com IN CNAME .
+probe.youzan.com IN CNAME .
+*.probe.youzan.com IN CNAME .
 probe.zalando.com IN CNAME .
 *.probe.zalando.com IN CNAME .
 probeapilogger.speedcheckerapi.com IN CNAME .
@@ -60623,6 +60441,8 @@ ptoamtoucoay.com IN CNAME .
 *.ptoamtoucoay.com IN CNAME .
 ptp.stbm.it IN CNAME .
 *.ptp.stbm.it IN CNAME .
+ptr.duckier.com IN CNAME .
+*.ptr.duckier.com IN CNAME .
 ptr.lavita.com IN CNAME .
 *.ptr.lavita.com IN CNAME .
 ptr.the-sun.com IN CNAME .
@@ -60837,8 +60657,6 @@ puma-api.ptqy.gitv.tv IN CNAME .
 *.puma-api.ptqy.gitv.tv IN CNAME .
 puma-france.fr IN CNAME .
 *.puma-france.fr IN CNAME .
-puma-us.attn.tv IN CNAME .
-*.puma-us.attn.tv IN CNAME .
 pumpkin.abine.com IN CNAME .
 *.pumpkin.abine.com IN CNAME .
 punchmedia.ru IN CNAME .
@@ -61149,8 +60967,12 @@ pxchk.net IN CNAME .
 *.pxchk.net IN CNAME .
 pxgdr.net IN CNAME .
 *.pxgdr.net IN CNAME .
+pxl-eu.lelylakybyhawu.com IN CNAME .
+*.pxl-eu.lelylakybyhawu.com IN CNAME .
 pxl-eu.vesexihutunujo.com IN CNAME .
 *.pxl-eu.vesexihutunujo.com IN CNAME .
+pxl-us.lelylakybyhawu.com IN CNAME .
+*.pxl-us.lelylakybyhawu.com IN CNAME .
 pxl-us.vesexihutunujo.com IN CNAME .
 *.pxl-us.vesexihutunujo.com IN CNAME .
 pxl.indeed.com IN CNAME .
@@ -61223,6 +61045,8 @@ qatarairways.com.ssl.d2.sc.omtrdc.net IN CNAME .
 *.qatarairways.com.ssl.d2.sc.omtrdc.net IN CNAME .
 qaynky.biz IN CNAME .
 *.qaynky.biz IN CNAME .
+qazmeryth-ai.com IN CNAME .
+*.qazmeryth-ai.com IN CNAME .
 qbdtipd.qbinproduct.intuit.com IN CNAME .
 *.qbdtipd.qbinproduct.intuit.com IN CNAME .
 qbk1.com IN CNAME .
@@ -61249,8 +61073,6 @@ qcloud-sg-datareceiver.kurogame.xyz IN CNAME .
 *.qcloud-sg-datareceiver.kurogame.xyz IN CNAME .
 qcrsp.biz IN CNAME .
 *.qcrsp.biz IN CNAME .
-qdfront.pcauto.com.cn IN CNAME .
-*.qdfront.pcauto.com.cn IN CNAME .
 qdp.qidian.com IN CNAME .
 *.qdp.qidian.com IN CNAME .
 qdp.readnovel.com IN CNAME .
@@ -61397,8 +61219,6 @@ quantexaustralia-ai.com IN CNAME .
 *.quantexaustralia-ai.com IN CNAME .
 quantlane-ai.com IN CNAME .
 *.quantlane-ai.com IN CNAME .
-quantrexblaze-app.com IN CNAME .
-*.quantrexblaze-app.com IN CNAME .
 quantserve.com IN CNAME .
 *.quantserve.com IN CNAME .
 quantserve.net IN CNAME .
@@ -61425,8 +61245,6 @@ quest-hz-preds-mod.pages.dev IN CNAME .
 *.quest-hz-preds-mod.pages.dev IN CNAME .
 quester-c4f79.web.app IN CNAME .
 *.quester-c4f79.web.app IN CNAME .
-questions.freshclick.co.uk IN CNAME .
-*.questions.freshclick.co.uk IN CNAME .
 quetus.net IN CNAME .
 *.quetus.net IN CNAME .
 queuemetrics-live.com IN CNAME .
@@ -61713,6 +61531,8 @@ rakutenadvertising.io IN CNAME .
 *.rakutenadvertising.io IN CNAME .
 rakutenmarketing.com IN CNAME .
 *.rakutenmarketing.com IN CNAME .
+raldevorn-it.net IN CNAME .
+*.raldevorn-it.net IN CNAME .
 ralf.curvo.eu IN CNAME .
 *.ralf.curvo.eu IN CNAME .
 rallytrck.website IN CNAME .
@@ -61743,6 +61563,8 @@ rapidscraper.com IN CNAME .
 *.rapidscraper.com IN CNAME .
 rapidspike.com IN CNAME .
 *.rapidspike.com IN CNAME .
+rapt-i-rnf-1.net IN CNAME .
+*.rapt-i-rnf-1.net IN CNAME .
 raptive.com IN CNAME .
 *.raptive.com IN CNAME .
 raptivecdn.com IN CNAME .
@@ -62023,8 +61845,6 @@ receive.p01.lp1.dg.srv.nintendo.net IN CNAME .
 *.receive.p01.lp1.dg.srv.nintendo.net IN CNAME .
 receive.p01.lp1.er.srv.nintendo.net IN CNAME .
 *.receive.p01.lp1.er.srv.nintendo.net IN CNAME .
-receiver.eigene.io IN CNAME .
-*.receiver.eigene.io IN CNAME .
 receiver.habby.mobi IN CNAME .
 *.receiver.habby.mobi IN CNAME .
 recengine.intoday.in IN CNAME .
@@ -62483,8 +62303,6 @@ reportus.parallels.com IN CNAME .
 *.reportus.parallels.com IN CNAME .
 reportwest-midas.codmwest.com IN CNAME .
 *.reportwest-midas.codmwest.com IN CNAME .
-reportwpush.58.com IN CNAME .
-*.reportwpush.58.com IN CNAME .
 reportyunti.singaporepaya.com IN CNAME .
 *.reportyunti.singaporepaya.com IN CNAME .
 repostory.click IN CNAME .
@@ -62513,6 +62331,8 @@ res.imtt.qq.com IN CNAME .
 *.res.imtt.qq.com IN CNAME .
 res.mi.baidu.com IN CNAME .
 *.res.mi.baidu.com IN CNAME .
+res.xmoky.tech IN CNAME .
+*.res.xmoky.tech IN CNAME .
 res09.bignox.com IN CNAME .
 *.res09.bignox.com IN CNAME .
 research-int.se IN CNAME .
@@ -62687,8 +62507,6 @@ revotas.com IN CNAME .
 *.revotas.com IN CNAME .
 revserveads.com IN CNAME .
 *.revserveads.com IN CNAME .
-revzilla-us.attn.tv IN CNAME .
-*.revzilla-us.attn.tv IN CNAME .
 reward-api.csjplatform.com IN CNAME .
 *.reward-api.csjplatform.com IN CNAME .
 rewards.brave.com IN CNAME .
@@ -62893,6 +62711,8 @@ roadster.com IN CNAME .
 *.roadster.com IN CNAME .
 roadster24.com IN CNAME .
 *.roadster24.com IN CNAME .
+roarsbat.com IN CNAME .
+*.roarsbat.com IN CNAME .
 roas-service.store-services-prod.remarkable.com IN CNAME .
 *.roas-service.store-services-prod.remarkable.com IN CNAME .
 robert.golem.de IN CNAME .
@@ -63413,8 +63233,6 @@ rtlog3-applog-lq.fqnovel.com IN CNAME .
 *.rtlog3-applog-lq.fqnovel.com IN CNAME .
 rtlog3-applog-lq.toutiaoapi.com IN CNAME .
 *.rtlog3-applog-lq.toutiaoapi.com IN CNAME .
-rtlog3-applog.fqnovel.com IN CNAME .
-*.rtlog3-applog.fqnovel.com IN CNAME .
 rtlog31-normal-no1a.tiktokv.eu IN CNAME .
 *.rtlog31-normal-no1a.tiktokv.eu IN CNAME .
 rtlog31-normal-useastred.tiktokv.eu IN CNAME .
@@ -63789,6 +63607,8 @@ rum.u-team.by IN CNAME .
 *.rum.u-team.by IN CNAME .
 rum.uline.com IN CNAME .
 *.rum.uline.com IN CNAME .
+rum.unice.com IN CNAME .
+*.rum.unice.com IN CNAME .
 rum.uptime.com IN CNAME .
 *.rum.uptime.com IN CNAME .
 rum.us-east-1.amazonaws.com IN CNAME .
@@ -64007,8 +63827,6 @@ s.4pda.to IN CNAME .
 *.s.4pda.to IN CNAME .
 s.acquire.io IN CNAME .
 *.s.acquire.io IN CNAME .
-s.anjuke.com IN CNAME .
-*.s.anjuke.com IN CNAME .
 s.apprl.com IN CNAME .
 *.s.apprl.com IN CNAME .
 s.bankier.pl IN CNAME .
@@ -64127,8 +63945,6 @@ s24.cloud IN CNAME .
 *.s24.cloud IN CNAME .
 s2517.com IN CNAME .
 *.s2517.com IN CNAME .
-s2s-analytics.pff.com IN CNAME .
-*.s2s-analytics.pff.com IN CNAME .
 s2s-gate.singular.net IN CNAME .
 *.s2s-gate.singular.net IN CNAME .
 s2s.aniview.com IN CNAME .
@@ -64167,8 +63983,6 @@ s3-playable-ads.easybrain.com IN CNAME .
 *.s3-playable-ads.easybrain.com IN CNAME .
 s3-rus-mosc.ufileos.com IN CNAME .
 *.s3-rus-mosc.ufileos.com IN CNAME .
-s3-static.geo.gfsrv.net IN CNAME .
-*.s3-static.geo.gfsrv.net IN CNAME .
 s3-use1-epx-d-f1ev1-telemetry-dropbox.s3.amazonaws.com IN CNAME .
 *.s3-use1-epx-d-f1ev1-telemetry-dropbox.s3.amazonaws.com IN CNAME .
 s3.sitepoint.com IN CNAME .
@@ -64191,8 +64005,6 @@ s4s.journaway.com IN CNAME .
 *.s4s.journaway.com IN CNAME .
 s4vrsde.www.arturia.com IN CNAME .
 *.s4vrsde.www.arturia.com IN CNAME .
-s670.breville.com IN CNAME .
-*.s670.breville.com IN CNAME .
 s762.pressenterprise.com IN CNAME .
 *.s762.pressenterprise.com IN CNAME .
 s776.kw.be IN CNAME .
@@ -64269,6 +64081,8 @@ safe.ucweb.com IN CNAME .
 *.safe.ucweb.com IN CNAME .
 safedk.com IN CNAME .
 *.safedk.com IN CNAME .
+safefinvics-app.com IN CNAME .
+*.safefinvics-app.com IN CNAME .
 safemoon-17aca.web.app IN CNAME .
 *.safemoon-17aca.web.app IN CNAME .
 safesearchinc.com IN CNAME .
@@ -64565,8 +64379,6 @@ scatec.io IN CNAME .
 *.scatec.io IN CNAME .
 scc.bytedance.com IN CNAME .
 *.scc.bytedance.com IN CNAME .
-sccuprodstorageappform.blob.core.windows.net IN CNAME .
-*.sccuprodstorageappform.blob.core.windows.net IN CNAME .
 scdata.51job.com IN CNAME .
 *.scdata.51job.com IN CNAME .
 scdn.phoenix.edu IN CNAME .
@@ -64689,8 +64501,6 @@ scripts.dkmedia.vercel.app IN CNAME .
 *.scripts.dkmedia.vercel.app IN CNAME .
 scripts.jixie.media IN CNAME .
 *.scripts.jixie.media IN CNAME .
-scripts.psyma.com IN CNAME .
-*.scripts.psyma.com IN CNAME .
 scripts.stay22.com IN CNAME .
 *.scripts.stay22.com IN CNAME .
 scripts.tv2a.dk IN CNAME .
@@ -64703,6 +64513,8 @@ scs-net.org IN CNAME .
 *.scs-net.org IN CNAME .
 sctmku.biz IN CNAME .
 *.sctmku.biz IN CNAME .
+sculpmaloca.cyou IN CNAME .
+*.sculpmaloca.cyou IN CNAME .
 scupio.com IN CNAME .
 *.scupio.com IN CNAME .
 scv-band.io.naver.com IN CNAME .
@@ -64921,8 +64733,6 @@ se-info-lgsmartad-com.aws-prd.net IN CNAME .
 *.se-info-lgsmartad-com.aws-prd.net IN CNAME .
 se-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
 *.se-rdx2-lgtvsdp-com.aws-prd.net IN CNAME .
-se.campaign.tumi.com IN CNAME .
-*.se.campaign.tumi.com IN CNAME .
 se.d2.sc.omtrdc.net IN CNAME .
 *.se.d2.sc.omtrdc.net IN CNAME .
 se.em.avery.com IN CNAME .
@@ -64937,8 +64747,6 @@ se.jobs2careers.com IN CNAME .
 *.se.jobs2careers.com IN CNAME .
 se.mk.emna.coach.com IN CNAME .
 *.se.mk.emna.coach.com IN CNAME .
-se.mk.emna.katespade.com IN CNAME .
-*.se.mk.emna.katespade.com IN CNAME .
 se.mk.emna.katespadeoutlet.com IN CNAME .
 *.se.mk.emna.katespadeoutlet.com IN CNAME .
 se.mkt.pacsun.com IN CNAME .
@@ -64979,8 +64787,6 @@ seal-central-northern-western-arizona.bbb.org IN CNAME .
 *.seal-central-northern-western-arizona.bbb.org IN CNAME .
 seal-centralflorida.bbb.org IN CNAME .
 *.seal-centralflorida.bbb.org IN CNAME .
-seal-centralohio.bbb.org IN CNAME .
-*.seal-centralohio.bbb.org IN CNAME .
 seal-chicago.bbb.org IN CNAME .
 *.seal-chicago.bbb.org IN CNAME .
 seal-concord.bbb.org IN CNAME .
@@ -65671,6 +65477,8 @@ sentry-par.scaleway.com IN CNAME .
 *.sentry-par.scaleway.com IN CNAME .
 sentry-pilotwp-mobile.grupawp.pl IN CNAME .
 *.sentry-pilotwp-mobile.grupawp.pl IN CNAME .
+sentry-pr.gdis-p.aws.dbschenker.com IN CNAME .
+*.sentry-pr.gdis-p.aws.dbschenker.com IN CNAME .
 sentry-prem.line-apps.com IN CNAME .
 *.sentry-prem.line-apps.com IN CNAME .
 sentry-prod-alb-public-560765835.ap-south-1.elb.amazonaws.com IN CNAME .
@@ -65761,6 +65569,8 @@ sentry-selfhosted.radio.alt.meanion.com IN CNAME .
 *.sentry-selfhosted.radio.alt.meanion.com IN CNAME .
 sentry-sg.insta360.com IN CNAME .
 *.sentry-sg.insta360.com IN CNAME .
+sentry-sg.jimi-global.com IN CNAME .
+*.sentry-sg.jimi-global.com IN CNAME .
 sentry-sre360-relay.yandex.net IN CNAME .
 *.sentry-sre360-relay.yandex.net IN CNAME .
 sentry-ssl-462500017.us-east-1.elb.amazonaws.com IN CNAME .
@@ -66027,8 +65837,6 @@ sentry.crocobet.com IN CNAME .
 *.sentry.crocobet.com IN CNAME .
 sentry.crushon.ai IN CNAME .
 *.sentry.crushon.ai IN CNAME .
-sentry.ctcru.tech IN CNAME .
-*.sentry.ctcru.tech IN CNAME .
 sentry.cvtapi.com IN CNAME .
 *.sentry.cvtapi.com IN CNAME .
 sentry.cyberghostvpn.com IN CNAME .
@@ -66779,8 +66587,6 @@ sentry.shoprenter.net IN CNAME .
 *.sentry.shoprenter.net IN CNAME .
 sentry.siko.cz IN CNAME .
 *.sentry.siko.cz IN CNAME .
-sentry.sitedocs.com IN CNAME .
-*.sentry.sitedocs.com IN CNAME .
 sentry.slotscity.ua IN CNAME .
 *.sentry.slotscity.ua IN CNAME .
 sentry.smartbit.be IN CNAME .
@@ -67059,8 +66865,6 @@ sentry.xtool.com IN CNAME .
 *.sentry.xtool.com IN CNAME .
 sentry.xunlei.com IN CNAME .
 *.sentry.xunlei.com IN CNAME .
-sentry.y-f-r-h.com IN CNAME .
-*.sentry.y-f-r-h.com IN CNAME .
 sentry.zadapps.info IN CNAME .
 *.sentry.zadapps.info IN CNAME .
 sentry.zalora.net IN CNAME .
@@ -67405,8 +67209,6 @@ server-side-tagging-833949469797.us-central1.run.app IN CNAME .
 *.server-side-tagging-833949469797.us-central1.run.app IN CNAME .
 server-side-tagging-879613626403.us-central1.run.app IN CNAME .
 *.server-side-tagging-879613626403.us-central1.run.app IN CNAME .
-server-side-tagging-887070114602.us-east1.run.app IN CNAME .
-*.server-side-tagging-887070114602.us-east1.run.app IN CNAME .
 server-side-tagging-891636243242.europe-west1.run.app IN CNAME .
 *.server-side-tagging-891636243242.europe-west1.run.app IN CNAME .
 server-side-tagging-928417184480.europe-north1.run.app IN CNAME .
@@ -68203,8 +68005,6 @@ setoriyalarum-ai.com IN CNAME .
 *.setoriyalarum-ai.com IN CNAME .
 setting-logncrash.gtm.toastoven.net IN CNAME .
 *.setting-logncrash.gtm.toastoven.net IN CNAME .
-settings-win-ppe.data.microsoft.com IN CNAME .
-*.settings-win-ppe.data.microsoft.com IN CNAME .
 settings-win.data.microsoft.com IN CNAME .
 *.settings-win.data.microsoft.com IN CNAME .
 settings.data.microsoft.com IN CNAME .
@@ -68429,8 +68229,6 @@ sgtm-prod-985009374134.us-central1.run.app IN CNAME .
 *.sgtm-prod-985009374134.us-central1.run.app IN CNAME .
 sgtm-production-server-846326749004.us-east1.run.app IN CNAME .
 *.sgtm-production-server-846326749004.us-east1.run.app IN CNAME .
-sgtm-production-server-922830535002.us-east1.run.app IN CNAME .
-*.sgtm-production-server-922830535002.us-east1.run.app IN CNAME .
 sgtm-se-prod-tagging.azurewebsites.net IN CNAME .
 *.sgtm-se-prod-tagging.azurewebsites.net IN CNAME .
 sgtm-springer.apps.public.k8s.springernature.io IN CNAME .
@@ -68857,8 +68655,6 @@ sgtm.fr.myprotein.com IN CNAME .
 *.sgtm.fr.myprotein.com IN CNAME .
 sgtm.fr.zavvi.com IN CNAME .
 *.sgtm.fr.zavvi.com IN CNAME .
-sgtm.freebirdairlines.com IN CNAME .
-*.sgtm.freebirdairlines.com IN CNAME .
 sgtm.fundednext.com IN CNAME .
 *.sgtm.fundednext.com IN CNAME .
 sgtm.furusato-tax.jp IN CNAME .
@@ -69671,8 +69467,6 @@ shakebugs.com IN CNAME .
 *.shakebugs.com IN CNAME .
 shalimar-freiburg.de IN CNAME .
 *.shalimar-freiburg.de IN CNAME .
-shanechkalik.qpon IN CNAME .
-*.shanechkalik.qpon IN CNAME .
 shangdu.com IN CNAME .
 *.shangdu.com IN CNAME .
 shangxueba.com IN CNAME .
@@ -70063,6 +69857,8 @@ site-config.com IN CNAME .
 *.site-config.com IN CNAME .
 site-p2p-ads.tngdigital.com.my IN CNAME .
 *.site-p2p-ads.tngdigital.com.my IN CNAME .
+site-roblox.com IN CNAME .
+*.site-roblox.com IN CNAME .
 site-see.slgnt.eu IN CNAME .
 *.site-see.slgnt.eu IN CNAME .
 site-setup-success-9e84c.web.app IN CNAME .
@@ -70233,6 +70029,8 @@ sl-ad-lgsmartad-com.aws-prd.net IN CNAME .
 *.sl-ad-lgsmartad-com.aws-prd.net IN CNAME .
 sl-log.oray.net IN CNAME .
 *.sl-log.oray.net IN CNAME .
+sl-sentry.skimlinks.com IN CNAME .
+*.sl-sentry.skimlinks.com IN CNAME .
 sl.adbiding.com IN CNAME .
 *.sl.adbiding.com IN CNAME .
 sl.search.daum.net IN CNAME .
@@ -70267,8 +70065,6 @@ sli.financebuzz.com IN CNAME .
 *.sli.financebuzz.com IN CNAME .
 sli.fortune.com IN CNAME .
 *.sli.fortune.com IN CNAME .
-sli.goodreads.com IN CNAME .
-*.sli.goodreads.com IN CNAME .
 sli.huffpost.com IN CNAME .
 *.sli.huffpost.com IN CNAME .
 sli.latimes.com IN CNAME .
@@ -70309,8 +70105,6 @@ slsnlytcs.com IN CNAME .
 *.slsnlytcs.com IN CNAME .
 sm-monitoring.pandasecurity.com IN CNAME .
 *.sm-monitoring.pandasecurity.com IN CNAME .
-sm.sculpmaloca.cyou IN CNAME .
-*.sm.sculpmaloca.cyou IN CNAME .
 sma-norge.no IN CNAME .
 *.sma-norge.no IN CNAME .
 smaato-match.dotomi.com IN CNAME .
@@ -70733,6 +70527,8 @@ snr.fbcdn.net IN CNAME .
 *.snr.fbcdn.net IN CNAME .
 snr.whatsapp.net IN CNAME .
 *.snr.whatsapp.net IN CNAME .
+sns-card.com IN CNAME .
+*.sns-card.com IN CNAME .
 sns-paopao.iqiyi.com IN CNAME .
 *.sns-paopao.iqiyi.com IN CNAME .
 sns.qzone.qq.com IN CNAME .
@@ -70757,6 +70553,8 @@ soapps.net IN CNAME .
 *.soapps.net IN CNAME .
 soax.com IN CNAME .
 *.soax.com IN CNAME .
+sober.hely.tech IN CNAME .
+*.sober.hely.tech IN CNAME .
 sobot.com IN CNAME .
 *.sobot.com IN CNAME .
 soccer-jersey-yupoo.com IN CNAME .
@@ -70887,10 +70685,10 @@ solana-rpc.publicnode.com IN CNAME .
 *.solana-rpc.publicnode.com IN CNAME .
 solarcyclonesky.com IN CNAME .
 *.solarcyclonesky.com IN CNAME .
-solaro-capital.com IN CNAME .
-*.solaro-capital.com IN CNAME .
 solidaura.mobi IN CNAME .
 *.solidaura.mobi IN CNAME .
+solidenegocerine-ca.com IN CNAME .
+*.solidenegocerine-ca.com IN CNAME .
 solidhill.pro IN CNAME .
 *.solidhill.pro IN CNAME .
 solitics.com IN CNAME .
@@ -70907,6 +70705,10 @@ soma-us.attn.tv IN CNAME .
 *.soma-us.attn.tv IN CNAME .
 sombrero.yahoo.net IN CNAME .
 *.sombrero.yahoo.net IN CNAME .
+sommelor-wealth-be.com IN CNAME .
+*.sommelor-wealth-be.com IN CNAME .
+sommelorwealth-be.com IN CNAME .
+*.sommelorwealth-be.com IN CNAME .
 somon.tj IN CNAME .
 *.somon.tj IN CNAME .
 somplo.com IN CNAME .
@@ -73919,8 +73721,6 @@ sonar.frga2-2.fna.fbcdn.net IN CNAME .
 *.sonar.frga2-2.fna.fbcdn.net IN CNAME .
 sonar.fria4-2.fna.fbcdn.net IN CNAME .
 *.sonar.fria4-2.fna.fbcdn.net IN CNAME .
-sonar.frix7-1.fna.fbcdn.net IN CNAME .
-*.sonar.frix7-1.fna.fbcdn.net IN CNAME .
 sonar.frix8-1.fna.fbcdn.net IN CNAME .
 *.sonar.frix8-1.fna.fbcdn.net IN CNAME .
 sonar.frsa1-1.fna.fbcdn.net IN CNAME .
@@ -74037,8 +73837,12 @@ sonar.fsgn5-12.fna.fbcdn.net IN CNAME .
 *.sonar.fsgn5-12.fna.fbcdn.net IN CNAME .
 sonar.fsgn5-14.fna.fbcdn.net IN CNAME .
 *.sonar.fsgn5-14.fna.fbcdn.net IN CNAME .
-sonar.fsgn5-9.fna.fbcdn.net IN CNAME .
-*.sonar.fsgn5-9.fna.fbcdn.net IN CNAME .
+sonar.fsgn5-2.fna.fbcdn.net IN CNAME .
+*.sonar.fsgn5-2.fna.fbcdn.net IN CNAME .
+sonar.fsgn5-21.fna.fbcdn.net IN CNAME .
+*.sonar.fsgn5-21.fna.fbcdn.net IN CNAME .
+sonar.fsgn5-8.fna.fbcdn.net IN CNAME .
+*.sonar.fsgn5-8.fna.fbcdn.net IN CNAME .
 sonar.fsgn8-3.fna.fbcdn.net IN CNAME .
 *.sonar.fsgn8-3.fna.fbcdn.net IN CNAME .
 sonar.fshl1-1.fna.fbcdn.net IN CNAME .
@@ -76373,8 +76177,6 @@ sp2-collector-lb-303005345.us-east-2.elb.amazonaws.com IN CNAME .
 *.sp2-collector-lb-303005345.us-east-2.elb.amazonaws.com IN CNAME .
 sp2.baidu.com IN CNAME .
 *.sp2.baidu.com IN CNAME .
-sp2.information.com IN CNAME .
-*.sp2.information.com IN CNAME .
 sp3.baidu.com IN CNAME .
 *.sp3.baidu.com IN CNAME .
 sp378794.sitebeat.crazydomains.com IN CNAME .
@@ -76495,6 +76297,8 @@ spicegems.org IN CNAME .
 *.spicegems.org IN CNAME .
 spicejetlimited.sc.omtrdc.net IN CNAME .
 *.spicejetlimited.sc.omtrdc.net IN CNAME .
+spicybox-generations.b-cdn.net IN CNAME .
+*.spicybox-generations.b-cdn.net IN CNAME .
 spicysparks.com IN CNAME .
 *.spicysparks.com IN CNAME .
 spiddefrexpron.com IN CNAME .
@@ -76521,6 +76325,8 @@ spinmama-france.fr IN CNAME .
 *.spinmama-france.fr IN CNAME .
 spinsy-france.fr IN CNAME .
 *.spinsy-france.fr IN CNAME .
+spintop.donga.com IN CNAME .
+*.spintop.donga.com IN CNAME .
 spiritualforums.com IN CNAME .
 *.spiritualforums.com IN CNAME .
 spixel.b-cdn.net IN CNAME .
@@ -76647,6 +76453,8 @@ sprocket-ping.s3.amazonaws.com IN CNAME .
 *.sprocket-ping.s3.amazonaws.com IN CNAME .
 spruz.com IN CNAME .
 *.spruz.com IN CNAME .
+spst2.com IN CNAME .
+*.spst2.com IN CNAME .
 spt.prequel.app IN CNAME .
 *.spt.prequel.app IN CNAME .
 sptag2.com IN CNAME .
@@ -76893,6 +76701,8 @@ ssai-ads.api.leiniao.com IN CNAME .
 *.ssai-ads.api.leiniao.com IN CNAME .
 ssai2-ads.api.leiniao.com IN CNAME .
 *.ssai2-ads.api.leiniao.com IN CNAME .
+ssanalytics.smartsign.com IN CNAME .
+*.ssanalytics.smartsign.com IN CNAME .
 ssbzmoy.biz IN CNAME .
 *.ssbzmoy.biz IN CNAME .
 ssc-prod-collector-lb-2088113435.eu-north-1.elb.amazonaws.com IN CNAME .
@@ -77037,6 +76847,8 @@ ssgtm.jbl.com.ar IN CNAME .
 *.ssgtm.jbl.com.ar IN CNAME .
 ssgtm.jbl.com.br IN CNAME .
 *.ssgtm.jbl.com.br IN CNAME .
+ssgtm.jbl.nl IN CNAME .
+*.ssgtm.jbl.nl IN CNAME .
 ssgtm.johnsonoutdoors.com IN CNAME .
 *.ssgtm.johnsonoutdoors.com IN CNAME .
 ssgtm.joi.com IN CNAME .
@@ -78229,8 +78041,6 @@ sst.shoppster.rs IN CNAME .
 *.sst.shoppster.rs IN CNAME .
 sst.shopware.com IN CNAME .
 *.sst.shopware.com IN CNAME .
-sst.sigmasports.com IN CNAME .
-*.sst.sigmasports.com IN CNAME .
 sst.signia.net IN CNAME .
 *.sst.signia.net IN CNAME .
 sst.sinsay.com IN CNAME .
@@ -78867,8 +78677,6 @@ stat.doc88.com IN CNAME .
 *.stat.doc88.com IN CNAME .
 stat.doglobal.net.cdn.cloudflare.net IN CNAME .
 *.stat.doglobal.net.cdn.cloudflare.net IN CNAME .
-stat.dongdianqiu.com IN CNAME .
-*.stat.dongdianqiu.com IN CNAME .
 stat.dongqiudi.com IN CNAME .
 *.stat.dongqiudi.com IN CNAME .
 stat.download.xunlei.com IN CNAME .
@@ -79759,8 +79567,6 @@ stats.cn.ronghub.com IN CNAME .
 *.stats.cn.ronghub.com IN CNAME .
 stats.codeur.com IN CNAME .
 *.stats.codeur.com IN CNAME .
-stats.commentreparer.com IN CNAME .
-*.stats.commentreparer.com IN CNAME .
 stats.compress2go.com IN CNAME .
 *.stats.compress2go.com IN CNAME .
 stats.computer.com IN CNAME .
@@ -79941,8 +79747,6 @@ stats.honeycomb.io IN CNAME .
 *.stats.honeycomb.io IN CNAME .
 stats.hstatic.net IN CNAME .
 *.stats.hstatic.net IN CNAME .
-stats.hyperinzerce.cz IN CNAME .
-*.stats.hyperinzerce.cz IN CNAME .
 stats.i-web.ch IN CNAME .
 *.stats.i-web.ch IN CNAME .
 stats.ibtimes.co.uk IN CNAME .
@@ -80633,8 +80437,6 @@ sticker-service-in.allawnos.com IN CNAME .
 *.sticker-service-in.allawnos.com IN CNAME .
 stickyadstv.com IN CNAME .
 *.stickyadstv.com IN CNAME .
-stiffgame.com IN CNAME .
-*.stiffgame.com IN CNAME .
 stimuliuscheck.jigsy.com IN CNAME .
 *.stimuliuscheck.jigsy.com IN CNAME .
 stitcherads.com IN CNAME .
@@ -80727,6 +80529,8 @@ stream-box-beacons.xumo.com IN CNAME .
 *.stream-box-beacons.xumo.com IN CNAME .
 stream-me.com IN CNAME .
 *.stream-me.com IN CNAME .
+stream-sentry.last-mile.amazon.dev IN CNAME .
+*.stream-sentry.last-mile.amazon.dev IN CNAME .
 stream.datago.ru IN CNAME .
 *.stream.datago.ru IN CNAME .
 stream.ezanvaktipro.com IN CNAME .
@@ -80917,8 +80721,6 @@ sugs.m.sm.cn IN CNAME .
 *.sugs.m.sm.cn IN CNAME .
 suijidaohxl.top IN CNAME .
 *.suijidaohxl.top IN CNAME .
-suite-gmail.com IN CNAME .
-*.suite-gmail.com IN CNAME .
 suite-trezor.co.com IN CNAME .
 *.suite-trezor.co.com IN CNAME .
 sumitomomitsuicard.sc.omtrdc.net IN CNAME .
@@ -81109,8 +80911,6 @@ svopn.harryanddavid.com IN CNAME .
 *.svopn.harryanddavid.com IN CNAME .
 svopn.markandgraham.com IN CNAME .
 *.svopn.markandgraham.com IN CNAME .
-svopn.potterybarnkids.com IN CNAME .
-*.svopn.potterybarnkids.com IN CNAME .
 svr-algorix.com IN CNAME .
 *.svr-algorix.com IN CNAME .
 svradv.com IN CNAME .
@@ -81185,8 +80985,6 @@ swogo.net IN CNAME .
 *.swogo.net IN CNAME .
 swoop.com IN CNAME .
 *.swoop.com IN CNAME .
-swoopanalytics.com IN CNAME .
-*.swoopanalytics.com IN CNAME .
 swpsvc.com IN CNAME .
 *.swpsvc.com IN CNAME .
 swrap.tradedoubler.com IN CNAME .
@@ -81853,8 +81651,6 @@ tag.cyberport.de IN CNAME .
 *.tag.cyberport.de IN CNAME .
 tag.dotz.com.br IN CNAME .
 *.tag.dotz.com.br IN CNAME .
-tag.dstv.com IN CNAME .
-*.tag.dstv.com IN CNAME .
 tag.eisa.mercari.com IN CNAME .
 *.tag.eisa.mercari.com IN CNAME .
 tag.epncloud.net IN CNAME .
@@ -81877,8 +81673,8 @@ tag.imagino.com IN CNAME .
 *.tag.imagino.com IN CNAME .
 tag.jochen-schweizer.de IN CNAME .
 *.tag.jochen-schweizer.de IN CNAME .
-tag.lenovo.com IN CNAME .
-*.tag.lenovo.com IN CNAME .
+tag.leju.com IN CNAME .
+*.tag.leju.com IN CNAME .
 tag.lexer.io IN CNAME .
 *.tag.lexer.io IN CNAME .
 tag.link-url.io IN CNAME .
@@ -82555,8 +82351,6 @@ tags.voazimbabwe.com.greylabeldelivery.com IN CNAME .
 *.tags.voazimbabwe.com.greylabeldelivery.com IN CNAME .
 tags.vodafone.de.greylabeldelivery.com IN CNAME .
 *.tags.vodafone.de.greylabeldelivery.com IN CNAME .
-tags.volsonline.utk.edu IN CNAME .
-*.tags.volsonline.utk.edu IN CNAME .
 tags.vozdeamerica.com.greylabeldelivery.com IN CNAME .
 *.tags.vozdeamerica.com.greylabeldelivery.com IN CNAME .
 tags.wainao.me.greylabeldelivery.com IN CNAME .
@@ -82729,8 +82523,6 @@ tataritv.com IN CNAME .
 *.tataritv.com IN CNAME .
 tataunistorelimited.sc.omtrdc.net IN CNAME .
 *.tataunistorelimited.sc.omtrdc.net IN CNAME .
-tataupavira.com IN CNAME .
-*.tataupavira.com IN CNAME .
 tatem.org IN CNAME .
 *.tatem.org IN CNAME .
 tatpek.com IN CNAME .
@@ -83697,8 +83489,6 @@ telemetry.reo.dev IN CNAME .
 *.telemetry.reo.dev IN CNAME .
 telemetry.replit.com IN CNAME .
 *.telemetry.replit.com IN CNAME .
-telemetry.rhythmsoftware.com IN CNAME .
-*.telemetry.rhythmsoftware.com IN CNAME .
 telemetry.ropro.io IN CNAME .
 *.telemetry.ropro.io IN CNAME .
 telemetry.s-game.com IN CNAME .
@@ -84383,8 +84173,6 @@ tingyun.com IN CNAME .
 *.tingyun.com IN CNAME .
 tiny-ambition.com IN CNAME .
 *.tiny-ambition.com IN CNAME .
-tiny.one IN CNAME .
-*.tiny.one IN CNAME .
 tinybodega.com IN CNAME .
 *.tinybodega.com IN CNAME .
 tinypass.com IN CNAME .
@@ -84447,6 +84235,8 @@ tj.youzanyun.com IN CNAME .
 *.tj.youzanyun.com IN CNAME .
 tj1.youzan.com IN CNAME .
 *.tj1.youzan.com IN CNAME .
+tj1.youzanyun.com IN CNAME .
+*.tj1.youzanyun.com IN CNAME .
 tjdktfkewgertryureafrethdsraawsd.teemill.com IN CNAME .
 *.tjdktfkewgertryureafrethdsraawsd.teemill.com IN CNAME .
 tjinit-event.babybus.com IN CNAME .
@@ -84489,8 +84279,6 @@ tkmedia-cache.aotter.net IN CNAME .
 *.tkmedia-cache.aotter.net IN CNAME .
 tkmedia.aotter.net IN CNAME .
 *.tkmedia.aotter.net IN CNAME .
-tkpopd.cfd IN CNAME .
-*.tkpopd.cfd IN CNAME .
 tkqlhce.com IN CNAME .
 *.tkqlhce.com IN CNAME .
 tkrconnector.com IN CNAME .
@@ -84583,8 +84371,6 @@ tm2.tohotheater.jp IN CNAME .
 *.tm2.tohotheater.jp IN CNAME .
 tmadsrv.com IN CNAME .
 *.tmadsrv.com IN CNAME .
-tmatch.com IN CNAME .
-*.tmatch.com IN CNAME .
 tmead.y.qq.com IN CNAME .
 *.tmead.y.qq.com IN CNAME .
 tmeadcomm.y.qq.com IN CNAME .
@@ -85427,8 +85213,6 @@ track.box.com IN CNAME .
 *.track.box.com IN CNAME .
 track.brealtime.com.cdn.cloudflare.net IN CNAME .
 *.track.brealtime.com.cdn.cloudflare.net IN CNAME .
-track.brumate.com IN CNAME .
-*.track.brumate.com IN CNAME .
 track.buscalibre.com IN CNAME .
 *.track.buscalibre.com IN CNAME .
 track.buybox.click IN CNAME .
@@ -85477,14 +85261,14 @@ track.datafirstsolutions.de IN CNAME .
 *.track.datafirstsolutions.de IN CNAME .
 track.davinci.movableink.com IN CNAME .
 *.track.davinci.movableink.com IN CNAME .
+track.deals.mashable.com IN CNAME .
+*.track.deals.mashable.com IN CNAME .
 track.deeplink.dev IN CNAME .
 *.track.deeplink.dev IN CNAME .
 track.dewatrack.com IN CNAME .
 *.track.dewatrack.com IN CNAME .
 track.diem25.org IN CNAME .
 *.track.diem25.org IN CNAME .
-track.docspot.com IN CNAME .
-*.track.docspot.com IN CNAME .
 track.dozor.tech IN CNAME .
 *.track.dozor.tech IN CNAME .
 track.dpsg-muenster.de IN CNAME .
@@ -85493,6 +85277,8 @@ track.dws.com IN CNAME .
 *.track.dws.com IN CNAME .
 track.dws.edgekey.net IN CNAME .
 *.track.dws.edgekey.net IN CNAME .
+track.e.fetch.com IN CNAME .
+*.track.e.fetch.com IN CNAME .
 track.easeus.com IN CNAME .
 *.track.easeus.com IN CNAME .
 track.eatingwell.com IN CNAME .
@@ -85553,6 +85339,8 @@ track.hk01.com.cdn.cloudflare.net IN CNAME .
 *.track.hk01.com.cdn.cloudflare.net IN CNAME .
 track.horizonaws.globo.com IN CNAME .
 *.track.horizonaws.globo.com IN CNAME .
+track.houseoutlook.com IN CNAME .
+*.track.houseoutlook.com IN CNAME .
 track.hubspot.com IN CNAME .
 *.track.hubspot.com IN CNAME .
 track.hujiang.com IN CNAME .
@@ -85599,10 +85387,10 @@ track.lenovo.com.cn.eo.dnse2.com IN CNAME .
 *.track.lenovo.com.cn.eo.dnse2.com IN CNAME .
 track.lexer.io IN CNAME .
 *.track.lexer.io IN CNAME .
+track.lider-bet.com IN CNAME .
+*.track.lider-bet.com IN CNAME .
 track.lilithgame.com IN CNAME .
 *.track.lilithgame.com IN CNAME .
-track.linkics.com IN CNAME .
-*.track.linkics.com IN CNAME .
 track.linkly.is IN CNAME .
 *.track.linkly.is IN CNAME .
 track.linksynergy.com IN CNAME .
@@ -85625,8 +85413,6 @@ track.me.eu.panasonic.com IN CNAME .
 *.track.me.eu.panasonic.com IN CNAME .
 track.mejuri.com IN CNAME .
 *.track.mejuri.com IN CNAME .
-track.meredith.com IN CNAME .
-*.track.meredith.com IN CNAME .
 track.metaconnect.saas.amadeus.com IN CNAME .
 *.track.metaconnect.saas.amadeus.com IN CNAME .
 track.migalhas.com.br IN CNAME .
@@ -85703,8 +85489,6 @@ track.opentable.ie.edgekey.net IN CNAME .
 *.track.opentable.ie.edgekey.net IN CNAME .
 track.opentable.it.edgekey.net IN CNAME .
 *.track.opentable.it.edgekey.net IN CNAME .
-track.osaic.com IN CNAME .
-*.track.osaic.com IN CNAME .
 track.otrium.com IN CNAME .
 *.track.otrium.com IN CNAME .
 track.overclockers.co.uk IN CNAME .
@@ -85759,8 +85543,6 @@ track.rednana.com.w.kunlungr.com IN CNAME .
 *.track.rednana.com.w.kunlungr.com IN CNAME .
 track.refinetix.com IN CNAME .
 *.track.refinetix.com IN CNAME .
-track.reminder.creditkarma.com IN CNAME .
-*.track.reminder.creditkarma.com IN CNAME .
 track.reskyt.com IN CNAME .
 *.track.reskyt.com IN CNAME .
 track.robee.tech IN CNAME .
@@ -85787,8 +85569,6 @@ track.sendo.vn IN CNAME .
 *.track.sendo.vn IN CNAME .
 track.senvarasa.com IN CNAME .
 *.track.senvarasa.com IN CNAME .
-track.seriouseats.com IN CNAME .
-*.track.seriouseats.com IN CNAME .
 track.service.thalia.de IN CNAME .
 *.track.service.thalia.de IN CNAME .
 track.sexcamchats.com IN CNAME .
@@ -85851,8 +85631,6 @@ track.sunsunw.com.w.cdngslb.com IN CNAME .
 *.track.sunsunw.com.w.cdngslb.com IN CNAME .
 track.taimi.com IN CNAME .
 *.track.taimi.com IN CNAME .
-track.techblog.page IN CNAME .
-*.track.techblog.page IN CNAME .
 track.tenjin.io IN CNAME .
 *.track.tenjin.io IN CNAME .
 track.thebase.in IN CNAME .
@@ -85919,6 +85697,8 @@ track.us.org IN CNAME .
 *.track.us.org IN CNAME .
 track.uzumcdp.uz IN CNAME .
 *.track.uzumcdp.uz IN CNAME .
+track.vaudit.com IN CNAME .
+*.track.vaudit.com IN CNAME .
 track.verve.net IN CNAME .
 *.track.verve.net IN CNAME .
 track.vio.edu.vn IN CNAME .
@@ -85963,8 +85743,6 @@ track1.avplayer.com IN CNAME .
 *.track1.avplayer.com IN CNAME .
 track1122.malayluck.com IN CNAME .
 *.track1122.malayluck.com IN CNAME .
-track2.care.com IN CNAME .
-*.track2.care.com IN CNAME .
 track2.commerce-mediabuying.com IN CNAME .
 *.track2.commerce-mediabuying.com IN CNAME .
 track2.creditkarma.com.edgekey.net IN CNAME .
@@ -86313,6 +86091,8 @@ tracker.softgarden.de IN CNAME .
 *.tracker.softgarden.de IN CNAME .
 tracker.srta.spectrum.com IN CNAME .
 *.tracker.srta.spectrum.com IN CNAME .
+tracker.stifel.com IN CNAME .
+*.tracker.stifel.com IN CNAME .
 tracker.str-nrg.com IN CNAME .
 *.tracker.str-nrg.com IN CNAME .
 tracker.supertracker.net IN CNAME .
@@ -86433,8 +86213,6 @@ tracking-api.italki.com.cdn.cloudflare.net IN CNAME .
 *.tracking-api.italki.com.cdn.cloudflare.net IN CNAME .
 tracking-api.passeidireto.com IN CNAME .
 *.tracking-api.passeidireto.com IN CNAME .
-tracking-api.production.g2.com IN CNAME .
-*.tracking-api.production.g2.com IN CNAME .
 tracking-api.razor.media IN CNAME .
 *.tracking-api.razor.media IN CNAME .
 tracking-api.xsolla.com IN CNAME .
@@ -86465,10 +86243,6 @@ tracking-data-server-57xaatejna-uc.a.run.app IN CNAME .
 *.tracking-data-server-57xaatejna-uc.a.run.app IN CNAME .
 tracking-data.platform.hihonorcloud.com IN CNAME .
 *.tracking-data.platform.hihonorcloud.com IN CNAME .
-tracking-embedded.customerx.com.br IN CNAME .
-*.tracking-embedded.customerx.com.br IN CNAME .
-tracking-eu.webex.com IN CNAME .
-*.tracking-eu.webex.com IN CNAME .
 tracking-euw1.shopback.com IN CNAME .
 *.tracking-euw1.shopback.com IN CNAME .
 tracking-event-pipeline-grpc.svc.vinted.com IN CNAME .
@@ -86539,6 +86313,8 @@ tracking-uk1.advancedcommerce.services IN CNAME .
 *.tracking-uk1.advancedcommerce.services IN CNAME .
 tracking-us-2012427168.us-east-1.elb.amazonaws.com IN CNAME .
 *.tracking-us-2012427168.us-east-1.elb.amazonaws.com IN CNAME .
+tracking-us.movio.co IN CNAME .
+*.tracking-us.movio.co IN CNAME .
 tracking-us.news.edmmarket.shein.com IN CNAME .
 *.tracking-us.news.edmmarket.shein.com IN CNAME .
 tracking-us.news.emailmarket.shein.com IN CNAME .
@@ -86581,8 +86357,6 @@ tracking.apac.business.samsung.com IN CNAME .
 *.tracking.apac.business.samsung.com IN CNAME .
 tracking.api.hlag.cloud IN CNAME .
 *.tracking.api.hlag.cloud IN CNAME .
-tracking.api.rentals.ca IN CNAME .
-*.tracking.api.rentals.ca IN CNAME .
 tracking.api.shoppinggives.com IN CNAME .
 *.tracking.api.shoppinggives.com IN CNAME .
 tracking.apigateway.yelo.prd.telenet-ops.be IN CNAME .
@@ -86611,10 +86385,10 @@ tracking.backend-capital.com IN CNAME .
 *.tracking.backend-capital.com IN CNAME .
 tracking.barcodesinc.com IN CNAME .
 *.tracking.barcodesinc.com IN CNAME .
+tracking.bark.co IN CNAME .
+*.tracking.bark.co IN CNAME .
 tracking.barometern.se IN CNAME .
 *.tracking.barometern.se IN CNAME .
-tracking.bciplus.cl IN CNAME .
-*.tracking.bciplus.cl IN CNAME .
 tracking.beautymomente.com IN CNAME .
 *.tracking.beautymomente.com IN CNAME .
 tracking.besoccer.com IN CNAME .
@@ -86677,6 +86451,8 @@ tracking.cheggout.com IN CNAME .
 *.tracking.cheggout.com IN CNAME .
 tracking.chess.com IN CNAME .
 *.tracking.chess.com IN CNAME .
+tracking.citicsinfo.com IN CNAME .
+*.tracking.citicsinfo.com IN CNAME .
 tracking.clarivate.com IN CNAME .
 *.tracking.clarivate.com IN CNAME .
 tracking.clubessential.com IN CNAME .
@@ -86783,8 +86559,6 @@ tracking.game8.co IN CNAME .
 *.tracking.game8.co IN CNAME .
 tracking.game8.jp IN CNAME .
 *.tracking.game8.jp IN CNAME .
-tracking.gaslicht.com IN CNAME .
-*.tracking.gaslicht.com IN CNAME .
 tracking.gateway.opayweb.com IN CNAME .
 *.tracking.gateway.opayweb.com IN CNAME .
 tracking.gateway.opayweb.com.cdn.cloudflare.net IN CNAME .
@@ -86809,8 +86583,6 @@ tracking.gifdb.com IN CNAME .
 *.tracking.gifdb.com IN CNAME .
 tracking.global-demand02.nec.com IN CNAME .
 *.tracking.global-demand02.nec.com IN CNAME .
-tracking.glonv.com IN CNAME .
-*.tracking.glonv.com IN CNAME .
 tracking.gls.de IN CNAME .
 *.tracking.gls.de IN CNAME .
 tracking.gnavi.co.jp IN CNAME .
@@ -86851,8 +86623,6 @@ tracking.healthcaresource.com IN CNAME .
 *.tracking.healthcaresource.com IN CNAME .
 tracking.hemnet.se IN CNAME .
 *.tracking.hemnet.se IN CNAME .
-tracking.higheredjobs.com IN CNAME .
-*.tracking.higheredjobs.com IN CNAME .
 tracking.hostgator.com IN CNAME .
 *.tracking.hostgator.com IN CNAME .
 tracking.html5games.com IN CNAME .
@@ -86943,8 +86713,6 @@ tracking.losteria.net IN CNAME .
 *.tracking.losteria.net IN CNAME .
 tracking.lt.se IN CNAME .
 *.tracking.lt.se IN CNAME .
-tracking.lufthansa-cargo.com IN CNAME .
-*.tracking.lufthansa-cargo.com IN CNAME .
 tracking.macitynet.it IN CNAME .
 *.tracking.macitynet.it IN CNAME .
 tracking.mandrillapp.com IN CNAME .
@@ -87115,8 +86883,6 @@ tracking.roai.cloud IN CNAME .
 *.tracking.roai.cloud IN CNAME .
 tracking.roai.shop IN CNAME .
 *.tracking.roai.shop IN CNAME .
-tracking.roaitech.ai IN CNAME .
-*.tracking.roaitech.ai IN CNAME .
 tracking.rocketleague.com IN CNAME .
 *.tracking.rocketleague.com IN CNAME .
 tracking.rudder.ruhrnachrichten.de IN CNAME .
@@ -87213,8 +86979,6 @@ tracking.sydsvenskan.se IN CNAME .
 *.tracking.sydsvenskan.se IN CNAME .
 tracking.sytecycle.com IN CNAME .
 *.tracking.sytecycle.com IN CNAME .
-tracking.t.audible.com IN CNAME .
-*.tracking.t.audible.com IN CNAME .
 tracking.tamtam.ai IN CNAME .
 *.tracking.tamtam.ai IN CNAME .
 tracking.tekla.com IN CNAME .
@@ -87271,6 +87035,8 @@ tracking.utmify.com.br IN CNAME .
 *.tracking.utmify.com.br IN CNAME .
 tracking.vasabladet.fi IN CNAME .
 *.tracking.vasabladet.fi IN CNAME .
+tracking.vaudit.com IN CNAME .
+*.tracking.vaudit.com IN CNAME .
 tracking.vbg.de IN CNAME .
 *.tracking.vbg.de IN CNAME .
 tracking.vi.nl IN CNAME .
@@ -87287,8 +87053,6 @@ tracking.vnncdn.net IN CNAME .
 *.tracking.vnncdn.net IN CNAME .
 tracking.voordeeluitjes.nl IN CNAME .
 *.tracking.voordeeluitjes.nl IN CNAME .
-tracking.vuelio.co.uk IN CNAME .
-*.tracking.vuelio.co.uk IN CNAME .
 tracking.wallapop.com IN CNAME .
 *.tracking.wallapop.com IN CNAME .
 tracking.wallpapers.com IN CNAME .
@@ -87377,8 +87141,6 @@ tracksrv.zdf.de IN CNAME .
 *.tracksrv.zdf.de IN CNAME .
 tracksummer.com IN CNAME .
 *.tracksummer.com IN CNAME .
-trackview.net IN CNAME .
-*.trackview.net IN CNAME .
 trackwilltrk.com IN CNAME .
 *.trackwilltrk.com IN CNAME .
 traction.technologyadvice.com IN CNAME .
@@ -87389,8 +87151,12 @@ trade-acs.m.taobao.com IN CNAME .
 *.trade-acs.m.taobao.com IN CNAME .
 trade-nda-xapp.wixstudio.com IN CNAME .
 *.trade-nda-xapp.wixstudio.com IN CNAME .
+tradecom-ai.com IN CNAME .
+*.tradecom-ai.com IN CNAME .
 tradehouse.media IN CNAME .
 *.tradehouse.media IN CNAME .
+tradeki-ai.com IN CNAME .
+*.tradeki-ai.com IN CNAME .
 tradplusad.com IN CNAME .
 *.tradplusad.com IN CNAME .
 traefik-matomo-3700b107f07ff880.elb.eu-west-3.amazonaws.com IN CNAME .
@@ -87497,8 +87263,6 @@ transmit.live IN CNAME .
 *.transmit.live IN CNAME .
 transporter.makemytrip.global IN CNAME .
 *.transporter.makemytrip.global IN CNAME .
-transurban.sc.omtrdc.net IN CNAME .
-*.transurban.sc.omtrdc.net IN CNAME .
 trasre.com IN CNAME .
 *.trasre.com IN CNAME .
 travel-log.naver.com IN CNAME .
@@ -87685,8 +87449,6 @@ trk.avalara.com IN CNAME .
 *.trk.avalara.com IN CNAME .
 trk.aviationweek.com IN CNAME .
 *.trk.aviationweek.com IN CNAME .
-trk.azazie.com IN CNAME .
-*.trk.azazie.com IN CNAME .
 trk.b.backcountry.com IN CNAME .
 *.trk.b.backcountry.com IN CNAME .
 trk.b.express.com IN CNAME .
@@ -87721,6 +87483,8 @@ trk.calpaktravel.com IN CNAME .
 *.trk.calpaktravel.com IN CNAME .
 trk.carvertical.com IN CNAME .
 *.trk.carvertical.com IN CNAME .
+trk.charlottetilbury.com IN CNAME .
+*.trk.charlottetilbury.com IN CNAME .
 trk.cocorico.store IN CNAME .
 *.trk.cocorico.store IN CNAME .
 trk.conectiva.io IN CNAME .
@@ -87735,8 +87499,6 @@ trk.cytelligence.io IN CNAME .
 *.trk.cytelligence.io IN CNAME .
 trk.dbrand.com IN CNAME .
 *.trk.dbrand.com IN CNAME .
-trk.deals.ltdcommodities.com IN CNAME .
-*.trk.deals.ltdcommodities.com IN CNAME .
 trk.dsend.wildling.shoes IN CNAME .
 *.trk.dsend.wildling.shoes IN CNAME .
 trk.e.anntaylor.com IN CNAME .
@@ -87753,10 +87515,12 @@ trk.easyplant.com IN CNAME .
 *.trk.easyplant.com IN CNAME .
 trk.edf.fr IN CNAME .
 *.trk.edf.fr IN CNAME .
-trk.eightsleep.com IN CNAME .
-*.trk.eightsleep.com IN CNAME .
+trk.em.claires.com IN CNAME .
+*.trk.em.claires.com IN CNAME .
 trk.em.kikocosmetics.com IN CNAME .
 *.trk.em.kikocosmetics.com IN CNAME .
+trk.em.orvis.com IN CNAME .
+*.trk.em.orvis.com IN CNAME .
 trk.em.teepublic.com IN CNAME .
 *.trk.em.teepublic.com IN CNAME .
 trk.em.teepublic.com.cdn.cloudflare.net IN CNAME .
@@ -87773,10 +87537,6 @@ trk.eunews.elegoo.com IN CNAME .
 *.trk.eunews.elegoo.com IN CNAME .
 trk.eut.carhartt.com.edgekey.net IN CNAME .
 *.trk.eut.carhartt.com.edgekey.net IN CNAME .
-trk.everydaydose.com IN CNAME .
-*.trk.everydaydose.com IN CNAME .
-trk.evo.com IN CNAME .
-*.trk.evo.com IN CNAME .
 trk.exchange.theappspark.com IN CNAME .
 *.trk.exchange.theappspark.com IN CNAME .
 trk.fashionnova.com IN CNAME .
@@ -87791,10 +87551,14 @@ trk.fluxsp.com IN CNAME .
 *.trk.fluxsp.com IN CNAME .
 trk.gloriousgaming.com IN CNAME .
 *.trk.gloriousgaming.com IN CNAME .
-trk.harrys.com IN CNAME .
-*.trk.harrys.com IN CNAME .
+trk.hb.huckberry.com IN CNAME .
+*.trk.hb.huckberry.com IN CNAME .
+trk.hello.facelove-cosmetics.com IN CNAME .
+*.trk.hello.facelove-cosmetics.com IN CNAME .
 trk.hello.getcasely.com IN CNAME .
 *.trk.hello.getcasely.com IN CNAME .
+trk.highlights.com IN CNAME .
+*.trk.highlights.com IN CNAME .
 trk.honeylove.com IN CNAME .
 *.trk.honeylove.com IN CNAME .
 trk.hornetsecurity.com IN CNAME .
@@ -87843,8 +87607,6 @@ trk.mkt.tradeinn.com IN CNAME .
 *.trk.mkt.tradeinn.com IN CNAME .
 trk.morenutrition.de IN CNAME .
 *.trk.morenutrition.de IN CNAME .
-trk.musthaveideas.co.uk IN CNAME .
-*.trk.musthaveideas.co.uk IN CNAME .
 trk.myaccount.ahs.com IN CNAME .
 *.trk.myaccount.ahs.com IN CNAME .
 trk.na.patagonia.com IN CNAME .
@@ -87853,8 +87615,6 @@ trk.nam.carhartt.com IN CNAME .
 *.trk.nam.carhartt.com IN CNAME .
 trk.nam.carhartt.com.edgekey.net IN CNAME .
 *.trk.nam.carhartt.com.edgekey.net IN CNAME .
-trk.nc.rewards.airasia.com IN CNAME .
-*.trk.nc.rewards.airasia.com IN CNAME .
 trk.news-eu.icebreaker.com IN CNAME .
 *.trk.news-eu.icebreaker.com IN CNAME .
 trk.news.fritz.com IN CNAME .
@@ -87879,6 +87639,8 @@ trk.orange.sk IN CNAME .
 *.trk.orange.sk IN CNAME .
 trk.osdrtb.net IN CNAME .
 *.trk.osdrtb.net IN CNAME .
+trk.otterbox.com IN CNAME .
+*.trk.otterbox.com IN CNAME .
 trk.paddypower.com IN CNAME .
 *.trk.paddypower.com IN CNAME .
 trk.papermc.io IN CNAME .
@@ -87889,8 +87651,6 @@ trk.pinkcherry.ca IN CNAME .
 *.trk.pinkcherry.ca IN CNAME .
 trk.pinterest.com IN CNAME .
 *.trk.pinterest.com IN CNAME .
-trk.playbet.net IN CNAME .
-*.trk.playbet.net IN CNAME .
 trk.ppassets.com IN CNAME .
 *.trk.ppassets.com IN CNAME .
 trk.proshop.dk IN CNAME .
@@ -87903,8 +87663,6 @@ trk.register.it IN CNAME .
 *.trk.register.it IN CNAME .
 trk.rticoutdoors.com IN CNAME .
 *.trk.rticoutdoors.com IN CNAME .
-trk.ruggable.com IN CNAME .
-*.trk.ruggable.com IN CNAME .
 trk.searshomeservices.com IN CNAME .
 *.trk.searshomeservices.com IN CNAME .
 trk.send.pammys.com IN CNAME .
@@ -87917,6 +87675,8 @@ trk.sheko.com IN CNAME .
 *.trk.sheko.com IN CNAME .
 trk.shelly.cloud IN CNAME .
 *.trk.shelly.cloud IN CNAME .
+trk.sherwin-williams.com IN CNAME .
+*.trk.sherwin-williams.com IN CNAME .
 trk.shoot.sigsauer.com IN CNAME .
 *.trk.shoot.sigsauer.com IN CNAME .
 trk.simply-the-best-sumba.com IN CNAME .
@@ -87927,12 +87687,12 @@ trk.snocks.com IN CNAME .
 *.trk.snocks.com IN CNAME .
 trk.sp-connect.de IN CNAME .
 *.trk.sp-connect.de IN CNAME .
+trk.standardbank.co.za IN CNAME .
+*.trk.standardbank.co.za IN CNAME .
 trk.stellorbids.com IN CNAME .
 *.trk.stellorbids.com IN CNAME .
 trk.storyly.io IN CNAME .
 *.trk.storyly.io IN CNAME .
-trk.supercuts.com IN CNAME .
-*.trk.supercuts.com IN CNAME .
 trk.supersmart.com IN CNAME .
 *.trk.supersmart.com IN CNAME .
 trk.suprclicks.com IN CNAME .
@@ -87949,6 +87709,8 @@ trk.techtarget.com.cdn.cloudflare.net IN CNAME .
 *.trk.techtarget.com.cdn.cloudflare.net IN CNAME .
 trk.theory11.com IN CNAME .
 *.trk.theory11.com IN CNAME .
+trk.thrivecausemetics.com IN CNAME .
+*.trk.thrivecausemetics.com IN CNAME .
 trk.thrsprnmdia.com IN CNAME .
 *.trk.thrsprnmdia.com IN CNAME .
 trk.tom.ru IN CNAME .
@@ -87973,8 +87735,6 @@ trk.us.birkenstock.com IN CNAME .
 *.trk.us.birkenstock.com IN CNAME .
 trk.vrtexds.com IN CNAME .
 *.trk.vrtexds.com IN CNAME .
-trk.webmdhealth.com IN CNAME .
-*.trk.webmdhealth.com IN CNAME .
 trk.webmdhealth.com.messagegears.net IN CNAME .
 *.trk.webmdhealth.com.messagegears.net IN CNAME .
 trk.worldsportsbetting.co.za IN CNAME .
@@ -88249,8 +88009,6 @@ tulipaspen.com IN CNAME .
 *.tulipaspen.com IN CNAME .
 tumbuh-payline.com IN CNAME .
 *.tumbuh-payline.com IN CNAME .
-tumi-us.attn.tv IN CNAME .
-*.tumi-us.attn.tv IN CNAME .
 tumune.com IN CNAME .
 *.tumune.com IN CNAME .
 tumune3.com IN CNAME .
@@ -88503,8 +88261,6 @@ u652.myplainview.com IN CNAME .
 *.u652.myplainview.com IN CNAME .
 u654.santacruzsentinel.com IN CNAME .
 *.u654.santacruzsentinel.com IN CNAME .
-u873.breederscup.com IN CNAME .
-*.u873.breederscup.com IN CNAME .
 u896.weekand.com IN CNAME .
 *.u896.weekand.com IN CNAME .
 u8hbt.bmtrck.com IN CNAME .
@@ -88593,8 +88349,6 @@ uc9.ucweb.com IN CNAME .
 *.uc9.ucweb.com IN CNAME .
 ucads.ucweb.com IN CNAME .
 *.ucads.ucweb.com IN CNAME .
-ucd.hwstatic.com IN CNAME .
-*.ucd.hwstatic.com IN CNAME .
 ucdc.upaas.quark.cn IN CNAME .
 *.ucdc.upaas.quark.cn IN CNAME .
 ucdn.gayporn.com IN CNAME .
@@ -88929,6 +88683,8 @@ umami-vroom-tucbn.ondigitalocean.app IN CNAME .
 *.umami-vroom-tucbn.ondigitalocean.app IN CNAME .
 umami-wispy-dream-8048.fly.dev IN CNAME .
 *.umami-wispy-dream-8048.fly.dev IN CNAME .
+umami.alkompis.se IN CNAME .
+*.umami.alkompis.se IN CNAME .
 umami.aviationweek.com IN CNAME .
 *.umami.aviationweek.com IN CNAME .
 umami.battlekart.com IN CNAME .
@@ -89005,8 +88761,6 @@ umami.spokenly.app IN CNAME .
 *.umami.spokenly.app IN CNAME .
 umami.statscore.com IN CNAME .
 *.umami.statscore.com IN CNAME .
-umami.sveltesociety.dev IN CNAME .
-*.umami.sveltesociety.dev IN CNAME .
 umami.tennisnet.com IN CNAME .
 *.umami.tennisnet.com IN CNAME .
 umami.ubports.com IN CNAME .
@@ -89501,8 +89255,6 @@ us-central1-adaptive-growth.cloudfunctions.net IN CNAME .
 *.us-central1-adaptive-growth.cloudfunctions.net IN CNAME .
 us-central1-amp-error-reporting.cloudfunctions.net IN CNAME .
 *.us-central1-amp-error-reporting.cloudfunctions.net IN CNAME .
-us-central1-checkout-components-analytics.cloudfunctions.net IN CNAME .
-*.us-central1-checkout-components-analytics.cloudfunctions.net IN CNAME .
 us-central1-creative-analytics-tool-2.cloudfunctions.net IN CNAME .
 *.us-central1-creative-analytics-tool-2.cloudfunctions.net IN CNAME .
 us-central1-custom-site-analytics.cloudfunctions.net IN CNAME .
@@ -89757,8 +89509,6 @@ user.desmoinesregister.com IN CNAME .
 *.user.desmoinesregister.com IN CNAME .
 user.drivermax.com IN CNAME .
 *.user.drivermax.com IN CNAME .
-user.tennessean.com IN CNAME .
-*.user.tennessean.com IN CNAME .
 user.userguiding.com IN CNAME .
 *.user.userguiding.com IN CNAME .
 usercentrics-analytics.rossmann.net IN CNAME .
@@ -89831,8 +89581,6 @@ usevi.net IN CNAME .
 *.usevi.net IN CNAME .
 usg-tms-system-soft-template-078bb3cf07ac46bf8b30ae23a0efe047.obs.cn-north-4.myhuaweicloud.com IN CNAME .
 *.usg-tms-system-soft-template-078bb3cf07ac46bf8b30ae23a0efe047.obs.cn-north-4.myhuaweicloud.com IN CNAME .
-usga.sc.omtrdc.net IN CNAME .
-*.usga.sc.omtrdc.net IN CNAME .
 usgovvirginia-1.in.ai.monitor.azure.us IN CNAME .
 *.usgovvirginia-1.in.ai.monitor.azure.us IN CNAME .
 usgovvirginia-1.in.ai.privatelink.monitor.azure.us IN CNAME .
@@ -90245,8 +89993,8 @@ valis-cpx.jp IN CNAME .
 *.valis-cpx.jp IN CNAME .
 valley.ad.nl IN CNAME .
 *.valley.ad.nl IN CNAME .
-valo-grab.com IN CNAME .
-*.valo-grab.com IN CNAME .
+valorialys-ai.com IN CNAME .
+*.valorialys-ai.com IN CNAME .
 valuad.cloud IN CNAME .
 *.valuad.cloud IN CNAME .
 valuad.io IN CNAME .
@@ -90267,6 +90015,10 @@ vanillaforums.com IN CNAME .
 *.vanillaforums.com IN CNAME .
 vantage.csw.lenovo.com IN CNAME .
 *.vantage.csw.lenovo.com IN CNAME .
+vantapeak-ui.com IN CNAME .
+*.vantapeak-ui.com IN CNAME .
+vantapeak-xt.com IN CNAME .
+*.vantapeak-xt.com IN CNAME .
 vao.cdn.trm.digital IN CNAME .
 *.vao.cdn.trm.digital IN CNAME .
 vape-client-landing.netlify.app IN CNAME .
@@ -90337,8 +90089,6 @@ vector.co IN CNAME .
 *.vector.co IN CNAME .
 vectorworks-client-logging.s3.amazonaws.com IN CNAME .
 *.vectorworks-client-logging.s3.amazonaws.com IN CNAME .
-vederhet-app.net IN CNAME .
-*.vederhet-app.net IN CNAME .
 vee24.com IN CNAME .
 *.vee24.com IN CNAME .
 veepai-device-log.eye4.cn IN CNAME .
@@ -90359,8 +90109,6 @@ velaro.com IN CNAME .
 *.velaro.com IN CNAME .
 velqorax.online IN CNAME .
 *.velqorax.online IN CNAME .
-velquarino-app.net IN CNAME .
-*.velquarino-app.net IN CNAME .
 velti-mobile.de IN CNAME .
 *.velti-mobile.de IN CNAME .
 velvetarrowhawk.com IN CNAME .
@@ -90425,14 +90173,14 @@ vertamedia.com IN CNAME .
 *.vertamedia.com IN CNAME .
 vertexai.goog IN CNAME .
 *.vertexai.goog IN CNAME .
+vertexprime-ai.com IN CNAME .
+*.vertexprime-ai.com IN CNAME .
 vertigovitalitywieldable.com IN CNAME .
 *.vertigovitalitywieldable.com IN CNAME .
 vervegroupinc.net IN CNAME .
 *.vervegroupinc.net IN CNAME .
 vespymedia.com IN CNAME .
 *.vespymedia.com IN CNAME .
-vestaccrue-app.com IN CNAME .
-*.vestaccrue-app.com IN CNAME .
 veta.naver.com IN CNAME .
 *.veta.naver.com IN CNAME .
 veve.com IN CNAME .
@@ -90669,6 +90417,8 @@ viihzjap.com IN CNAME .
 *.viihzjap.com IN CNAME .
 viilaulc.com IN CNAME .
 *.viilaulc.com IN CNAME .
+viirhpfa.com IN CNAME .
+*.viirhpfa.com IN CNAME .
 viiukuhe.com IN CNAME .
 *.viiukuhe.com IN CNAME .
 viiwbpyl.com IN CNAME .
@@ -90749,8 +90499,6 @@ vision-track-alb-2020878739.us-west-2.elb.amazonaws.com IN CNAME .
 *.vision-track-alb-2020878739.us-west-2.elb.amazonaws.com IN CNAME .
 vision.duel.me IN CNAME .
 *.vision.duel.me IN CNAME .
-visionary-enterprise-ingenuity.com IN CNAME .
-*.visionary-enterprise-ingenuity.com IN CNAME .
 visionpeakmedia.com IN CNAME .
 *.visionpeakmedia.com IN CNAME .
 visit-prod-us.occa.ocs.oraclecloud.com IN CNAME .
@@ -91085,8 +90833,6 @@ voltaxam.com IN CNAME .
 *.voltaxam.com IN CNAME .
 volter-plus.com IN CNAME .
 *.volter-plus.com IN CNAME .
-voltie.us IN CNAME .
-*.voltie.us IN CNAME .
 voltix-net.com IN CNAME .
 *.voltix-net.com IN CNAME .
 volts.shopping.naver.com IN CNAME .
@@ -91181,8 +90927,6 @@ vs.wshareit.com IN CNAME .
 *.vs.wshareit.com IN CNAME .
 vs3.com IN CNAME .
 *.vs3.com IN CNAME .
-vsblobprodscussu5shard30.blob.core.windows.net IN CNAME .
-*.vsblobprodscussu5shard30.blob.core.windows.net IN CNAME .
 vsblobprodscussu5shard44.blob.core.windows.net IN CNAME .
 *.vsblobprodscussu5shard44.blob.core.windows.net IN CNAME .
 vsblobprodscussu5shard66.blob.core.windows.net IN CNAME .
@@ -91471,6 +91215,8 @@ wapn1.flosports.tv IN CNAME .
 *.wapn1.flosports.tv IN CNAME .
 wapp-gtm-server-tagging.azurewebsites.net IN CNAME .
 *.wapp-gtm-server-tagging.azurewebsites.net IN CNAME .
+wapstatic--whatsapp.com IN CNAME .
+*.wapstatic--whatsapp.com IN CNAME .
 waqool.com IN CNAME .
 *.waqool.com IN CNAME .
 warkcdu.biz IN CNAME .
@@ -91649,8 +91395,6 @@ web-ivcbrasil-pixel.s3.us-west-2.amazonaws.com IN CNAME .
 *.web-ivcbrasil-pixel.s3.us-west-2.amazonaws.com IN CNAME .
 web-ivcbrasil-tag.s3.us-west-2.amazonaws.com IN CNAME .
 *.web-ivcbrasil-tag.s3.us-west-2.amazonaws.com IN CNAME .
-web-log-report.rtc.volcvideo.com IN CNAME .
-*.web-log-report.rtc.volcvideo.com IN CNAME .
 web-log-report.rtc.volcvideo.com.bytedns1.com IN CNAME .
 *.web-log-report.rtc.volcvideo.com.bytedns1.com IN CNAME .
 web-log-report.rtc.volcvideo.com.queniurc.com IN CNAME .
@@ -91833,8 +91577,6 @@ webanalytics.web.cern.ch IN CNAME .
 *.webanalytics.web.cern.ch IN CNAME .
 webanalytik.stadt.wolfsburg.de IN CNAME .
 *.webanalytik.stadt.wolfsburg.de IN CNAME .
-webanalytik.wpk.de IN CNAME .
-*.webanalytik.wpk.de IN CNAME .
 webantenna.info IN CNAME .
 *.webantenna.info IN CNAME .
 webapi.3cx.com IN CNAME .
@@ -92379,6 +92121,8 @@ whoami.nie.netease.com IN CNAME .
 *.whoami.nie.netease.com IN CNAME .
 whoisezh.com IN CNAME .
 *.whoisezh.com IN CNAME .
+wholecustomer.com IN CNAME .
+*.wholecustomer.com IN CNAME .
 wholepagecache.com IN CNAME .
 *.wholepagecache.com IN CNAME .
 whomadeyoumirabelli.com IN CNAME .
@@ -93107,8 +92851,6 @@ www-google-analytics.l.google.com IN CNAME .
 *.www-google-analytics.l.google.com IN CNAME .
 www-logowanie-epap-gov-com.com IN CNAME .
 *.www-logowanie-epap-gov-com.com IN CNAME .
-www-logowanie-epuap-gov-com.com IN CNAME .
-*.www-logowanie-epuap-gov-com.com IN CNAME .
 www-sst.cosmopolitan.com IN CNAME .
 *.www-sst.cosmopolitan.com IN CNAME .
 www-sst.countryliving.com IN CNAME .
@@ -93175,8 +92917,6 @@ www18.a8.net IN CNAME .
 *.www18.a8.net IN CNAME .
 www19.a8.net IN CNAME .
 *.www19.a8.net IN CNAME .
-www2.elecfans.com IN CNAME .
-*.www2.elecfans.com IN CNAME .
 www2.mcmaster.com IN CNAME .
 *.www2.mcmaster.com IN CNAME .
 www20.a8.net IN CNAME .
@@ -93337,6 +93077,8 @@ x9fnzrtl4x8pynsf.com IN CNAME .
 *.x9fnzrtl4x8pynsf.com IN CNAME .
 xa.poringa.net IN CNAME .
 *.xa.poringa.net IN CNAME .
+xa.shinobi.jp IN CNAME .
+*.xa.shinobi.jp IN CNAME .
 xad-mob2.fastvidsaver.com IN CNAME .
 *.xad-mob2.fastvidsaver.com IN CNAME .
 xad.com IN CNAME .
@@ -93543,8 +93285,6 @@ xp-cdn.apple.com IN CNAME .
 *.xp-cdn.apple.com IN CNAME .
 xp.apple.com IN CNAME .
 *.xp.apple.com IN CNAME .
-xp.apple.com.edgekey.net IN CNAME .
-*.xp.apple.com.edgekey.net IN CNAME .
 xp2023-pix.s3.amazonaws.com IN CNAME .
 *.xp2023-pix.s3.amazonaws.com IN CNAME .
 xpertase1.firebaseapp.com IN CNAME .
@@ -93575,8 +93315,6 @@ xsph.ru IN CNAME .
 *.xsph.ru IN CNAME .
 xstat.gazeta.bo IN CNAME .
 *.xstat.gazeta.bo IN CNAME .
-xtendad.com IN CNAME .
-*.xtendad.com IN CNAME .
 xtlo.net IN CNAME .
 *.xtlo.net IN CNAME .
 xtr.tos.sktelecom.com IN CNAME .

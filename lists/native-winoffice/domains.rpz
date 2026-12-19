@@ -1,8 +1,6 @@
 ; RPZ "NATIVE-WINOFFICE"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797564186 12h 15m 3w 3h
-75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net IN CNAME .
-*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net IN CNAME .
+@ SOA dummy-ns hostmaster 1797650607 12h 15m 3w 3h
 a-ring-fallback.msedge.net IN CNAME .
 *.a-ring-fallback.msedge.net IN CNAME .
 a-ring.msedge.net IN CNAME .
@@ -397,6 +395,8 @@ js.cdn.applicationinsights.io IN CNAME .
 *.js.cdn.applicationinsights.io IN CNAME .
 js.monitor.azure.com IN CNAME .
 *.js.monitor.azure.com IN CNAME .
+js.monitor.azure.com.homeonair.net IN CNAME .
+*.js.monitor.azure.com.homeonair.net IN CNAME .
 js0.cdn.applicationinsights.io IN CNAME .
 *.js0.cdn.applicationinsights.io IN CNAME .
 js0.tst.applicationinsights.io IN CNAME .
@@ -437,6 +437,8 @@ measure.office.com IN CNAME .
 *.measure.office.com IN CNAME .
 measure.office.com.akamaized.net IN CNAME .
 *.measure.office.com.akamaized.net IN CNAME .
+measure.office.com.homeonair.net IN CNAME .
+*.measure.office.com.homeonair.net IN CNAME .
 measure.office.net IN CNAME .
 *.measure.office.net IN CNAME .
 measure.office.net.edgesuite.net IN CNAME .
@@ -445,6 +447,8 @@ measure.office.net.homeonair.net IN CNAME .
 *.measure.office.net.homeonair.net IN CNAME .
 measure.office.net.intern.schreinereistumpf.de IN CNAME .
 *.measure.office.net.intern.schreinereistumpf.de IN CNAME .
+measure.office.net.wifi.microdoc.com IN CNAME .
+*.measure.office.net.wifi.microdoc.com IN CNAME .
 metric.appex-rf.msn.com IN CNAME .
 *.metric.appex-rf.msn.com IN CNAME .
 mobileads.msn.com IN CNAME .
@@ -689,8 +693,6 @@ stjjp.msn.com IN CNAME .
 *.stjjp.msn.com IN CNAME .
 swiftanalyticsprod.servicebus.windows.net IN CNAME .
 *.swiftanalyticsprod.servicebus.windows.net IN CNAME .
-t-ring-fallback-s2.msedge.net IN CNAME .
-*.t-ring-fallback-s2.msedge.net IN CNAME .
 t-ring-fallback.msedge.net IN CNAME .
 *.t-ring-fallback.msedge.net IN CNAME .
 t-ring-fallbacks1.msedge.net IN CNAME .

@@ -1,6 +1,6 @@
 ; RPZ "DYNDNS-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797563870 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797650280 12h 15m 3w 3h
 1cooldns.com IN CNAME .
 *.1cooldns.com IN CNAME .
 25u.com IN CNAME .
@@ -17,6 +17,8 @@ $TTL 3600
 *.3utilities.com IN CNAME .
 4dq.com IN CNAME .
 *.4dq.com IN CNAME .
+4nmn.com IN CNAME .
+*.4nmn.com IN CNAME .
 4pu.com IN CNAME .
 *.4pu.com IN CNAME .
 8866.org IN CNAME .
@@ -93,8 +95,6 @@ cloud-ip.cc IN CNAME .
 *.cloud-ip.cc IN CNAME .
 cloudns.asia IN CNAME .
 *.cloudns.asia IN CNAME .
-cloudns.be IN CNAME .
-*.cloudns.be IN CNAME .
 cloudns.biz IN CNAME .
 *.cloudns.biz IN CNAME .
 cloudns.cc IN CNAME .
@@ -113,8 +113,6 @@ cloudns.ph IN CNAME .
 *.cloudns.ph IN CNAME .
 com.se IN CNAME .
 *.com.se IN CNAME .
-comxa.com IN CNAME .
-*.comxa.com IN CNAME .
 corbina.ru IN CNAME .
 *.corbina.ru IN CNAME .
 crabdance.com IN CNAME .
