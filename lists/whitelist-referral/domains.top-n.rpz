@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797824562 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797911721 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -541,8 +541,6 @@ cl.s11.exct.net IN CNAME .
 *.cl.s11.exct.net IN CNAME .
 cl.s12.exct.net IN CNAME .
 *.cl.s12.exct.net IN CNAME .
-cl.s13.exct.net IN CNAME .
-*.cl.s13.exct.net IN CNAME .
 cl.s50.exct.net IN CNAME .
 *.cl.s50.exct.net IN CNAME .
 cl.s51.exct.net IN CNAME .
@@ -953,6 +951,8 @@ l.facebook.com IN CNAME .
 *.l.facebook.com IN CNAME .
 l.lefigaro.fr IN CNAME .
 *.l.lefigaro.fr IN CNAME .
+l.ouest-france.fr IN CNAME .
+*.l.ouest-france.fr IN CNAME .
 link.dana.id IN CNAME .
 *.link.dana.id IN CNAME .
 link.springer.com IN CNAME .
