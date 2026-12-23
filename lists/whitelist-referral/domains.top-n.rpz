@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797911721 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1797998400 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -393,6 +393,8 @@ app.us.adjust.com IN CNAME .
 *.app.us.adjust.com IN CNAME .
 app1a.gateway.portal.outreach.io IN CNAME .
 *.app1a.gateway.portal.outreach.io IN CNAME .
+app1a.outreach.io IN CNAME .
+*.app1a.outreach.io IN CNAME .
 app1c.gateway.portal.outreach.io IN CNAME .
 *.app1c.gateway.portal.outreach.io IN CNAME .
 app1c.outreach.io IN CNAME .
@@ -401,6 +403,10 @@ app1e.gateway.portal.outreach.io IN CNAME .
 *.app1e.gateway.portal.outreach.io IN CNAME .
 app1e.outreach.io IN CNAME .
 *.app1e.outreach.io IN CNAME .
+app1f.gateway.portal.outreach.io IN CNAME .
+*.app1f.gateway.portal.outreach.io IN CNAME .
+app1f.outreach.io IN CNAME .
+*.app1f.outreach.io IN CNAME .
 app2.salesmanago.pl IN CNAME .
 *.app2.salesmanago.pl IN CNAME .
 app2a.gateway.portal.outreach.io IN CNAME .
@@ -409,6 +415,8 @@ app2a.outreach.io IN CNAME .
 *.app2a.outreach.io IN CNAME .
 app2c.gateway.portal.outreach.io IN CNAME .
 *.app2c.gateway.portal.outreach.io IN CNAME .
+app2c.outreach.io IN CNAME .
+*.app2c.outreach.io IN CNAME .
 app3.salesmanago.pl IN CNAME .
 *.app3.salesmanago.pl IN CNAME .
 arttrk.com IN CNAME .
@@ -431,6 +439,8 @@ awstrack.me IN CNAME .
 *.awstrack.me IN CNAME .
 aylink.co IN CNAME .
 *.aylink.co IN CNAME .
+bapi-01.moengage.com IN CNAME .
+*.bapi-01.moengage.com IN CNAME .
 bapi-02.moengage.com IN CNAME .
 *.bapi-02.moengage.com IN CNAME .
 bapi-04.moengage.com IN CNAME .
@@ -541,6 +551,8 @@ cl.s11.exct.net IN CNAME .
 *.cl.s11.exct.net IN CNAME .
 cl.s12.exct.net IN CNAME .
 *.cl.s12.exct.net IN CNAME .
+cl.s13.exct.net IN CNAME .
+*.cl.s13.exct.net IN CNAME .
 cl.s50.exct.net IN CNAME .
 *.cl.s50.exct.net IN CNAME .
 cl.s51.exct.net IN CNAME .
@@ -607,8 +619,6 @@ click.figma.com IN CNAME .
 *.click.figma.com IN CNAME .
 click.icptrack.com IN CNAME .
 *.click.icptrack.com IN CNAME .
-click.idprotect.experian.com IN CNAME .
-*.click.idprotect.experian.com IN CNAME .
 click.instantink.hpsmart.com IN CNAME .
 *.click.instantink.hpsmart.com IN CNAME .
 click.justwatch.com IN CNAME .
@@ -643,6 +653,8 @@ click.s.kohls.com IN CNAME .
 *.click.s.kohls.com IN CNAME .
 click.s91.exacttarget.com IN CNAME .
 *.click.s91.exacttarget.com IN CNAME .
+click.simba.taobao.com IN CNAME .
+*.click.simba.taobao.com IN CNAME .
 click.taobao.com IN CNAME .
 *.click.taobao.com IN CNAME .
 click.trackier.io IN CNAME .
@@ -1533,8 +1545,6 @@ suite60.emarsys.net IN CNAME .
 *.suite60.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
-suite67-cf.emarsys.net IN CNAME .
-*.suite67-cf.emarsys.net IN CNAME .
 suite7-cf.emarsys.net IN CNAME .
 *.suite7-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .
