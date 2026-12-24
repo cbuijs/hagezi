@@ -1,6 +1,6 @@
 ; RPZ "DOH"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1797995890 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798082333 12h 15m 3w 3h
 003153.xyz IN CNAME .
 *.003153.xyz IN CNAME .
 0815cloud.de IN CNAME .
@@ -1753,6 +1753,8 @@ dns.adfreedns.org IN CNAME .
 *.dns.adfreedns.org IN CNAME .
 dns.adguard.com IN CNAME .
 *.dns.adguard.com IN CNAME .
+dns.adguarddns.com IN CNAME .
+*.dns.adguarddns.com IN CNAME .
 dns.adnull.com IN CNAME .
 *.dns.adnull.com IN CNAME .
 dns.adrianlam.com IN CNAME .
@@ -4253,6 +4255,8 @@ doh.xorlet.ru IN CNAME .
 *.doh.xorlet.ru IN CNAME .
 doh.xyz IN CNAME .
 *.doh.xyz IN CNAME .
+doh.yspv.ru IN CNAME .
+*.doh.yspv.ru IN CNAME .
 doh.ywhost.com IN CNAME .
 *.doh.ywhost.com IN CNAME .
 doh.zhongbr.uk IN CNAME .
@@ -5749,8 +5753,6 @@ nsnacho.sytes.net IN CNAME .
 *.nsnacho.sytes.net IN CNAME .
 nsown.com IN CNAME .
 *.nsown.com IN CNAME .
-ntwrkh.pro IN CNAME .
-*.ntwrkh.pro IN CNAME .
 nue01.dnscry.pt IN CNAME .
 *.nue01.dnscry.pt IN CNAME .
 nvi-dns.bitdefender.net IN CNAME .
