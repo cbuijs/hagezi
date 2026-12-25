@@ -1,6 +1,6 @@
 ; RPZ "DYNDNS"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1798082348 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798168761 12h 15m 3w 3h
 0000000000000000000000.com IN CNAME .
 *.0000000000000000000000.com IN CNAME .
 0000004.xyz IN CNAME .
@@ -119,8 +119,6 @@ $TTL 3600
 *.6bc.us IN CNAME .
 7766.org IN CNAME .
 *.7766.org IN CNAME .
-77uam.com IN CNAME .
-*.77uam.com IN CNAME .
 7dns.org IN CNAME .
 *.7dns.org IN CNAME .
 8005566.com IN CNAME .
@@ -411,6 +409,8 @@ changeip.co.uk IN CNAME .
 *.changeip.co.uk IN CNAME .
 changeip.com IN CNAME .
 *.changeip.com IN CNAME .
+changeip.me IN CNAME .
+*.changeip.me IN CNAME .
 changeip.name IN CNAME .
 *.changeip.name IN CNAME .
 changeip.net IN CNAME .
@@ -801,8 +801,6 @@ dnsoray.com IN CNAME .
 *.dnsoray.com IN CNAME .
 dnsoray.net IN CNAME .
 *.dnsoray.net IN CNAME .
-dnspod.cn IN CNAME .
-*.dnspod.cn IN CNAME .
 dnsrd.com IN CNAME .
 *.dnsrd.com IN CNAME .
 dnsup.net IN CNAME .
@@ -2343,6 +2341,8 @@ mobie.in IN CNAME .
 *.mobie.in IN CNAME .
 moneyhome.biz IN CNAME .
 *.moneyhome.biz IN CNAME .
+monitorip.com IN CNAME .
+*.monitorip.com IN CNAME .
 monopolepower.com IN CNAME .
 *.monopolepower.com IN CNAME .
 moonangel.com IN CNAME .
