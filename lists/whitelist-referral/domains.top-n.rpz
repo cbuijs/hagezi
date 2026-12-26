@@ -1,6 +1,6 @@
 ; RPZ "WHITELIST-REFERRAL-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1798171374 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798257452 12h 15m 3w 3h
 1l-go.my.games IN CNAME .
 *.1l-go.my.games IN CNAME .
 1l.my.games IN CNAME .
@@ -65,6 +65,8 @@ aax-eu.amazon.se IN CNAME .
 *.aax-eu.amazon.se IN CNAME .
 aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com IN CNAME .
 *.aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com IN CNAME .
+aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com IN CNAME .
+*.aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com IN CNAME .
 aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com IN CNAME .
 *.aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com IN CNAME .
 aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com IN CNAME .
@@ -403,8 +405,6 @@ app1e.gateway.portal.outreach.io IN CNAME .
 *.app1e.gateway.portal.outreach.io IN CNAME .
 app1e.outreach.io IN CNAME .
 *.app1e.outreach.io IN CNAME .
-app1f.outreach.io IN CNAME .
-*.app1f.outreach.io IN CNAME .
 app2.salesmanago.pl IN CNAME .
 *.app2.salesmanago.pl IN CNAME .
 app2a.gateway.portal.outreach.io IN CNAME .
@@ -1395,6 +1395,8 @@ sites.hscoscdn-eu1.net IN CNAME .
 *.sites.hscoscdn-eu1.net IN CNAME .
 sites.hscoscdn-na2.net IN CNAME .
 *.sites.hscoscdn-na2.net IN CNAME .
+sites.hscoscdn-na3.net IN CNAME .
+*.sites.hscoscdn-na3.net IN CNAME .
 sites.hscoscdn00.net IN CNAME .
 *.sites.hscoscdn00.net IN CNAME .
 sites.hscoscdn10.net IN CNAME .
@@ -1567,6 +1569,8 @@ suite60.emarsys.net IN CNAME .
 *.suite60.emarsys.net IN CNAME .
 suite63.emarsys.net IN CNAME .
 *.suite63.emarsys.net IN CNAME .
+suite67-cf.emarsys.net IN CNAME .
+*.suite67-cf.emarsys.net IN CNAME .
 suite7-cf.emarsys.net IN CNAME .
 *.suite7-cf.emarsys.net IN CNAME .
 suite7.emarsys.net IN CNAME .

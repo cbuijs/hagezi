@@ -1,6 +1,6 @@
 ; RPZ "HOSTER-TOP-N"
 $TTL 3600
-@ SOA dummy-ns hostmaster 1798168940 12h 15m 3w 3h
+@ SOA dummy-ns hostmaster 1798255305 12h 15m 3w 3h
 000nethost.com IN CNAME .
 *.000nethost.com IN CNAME .
 000webhost.com IN CNAME .
@@ -285,6 +285,8 @@ faceboook-app.com IN CNAME .
 *.faceboook-app.com IN CNAME .
 fashion.blog IN CNAME .
 *.fashion.blog IN CNAME .
+fb-business.com IN CNAME .
+*.fb-business.com IN CNAME .
 filebin.net IN CNAME .
 *.filebin.net IN CNAME .
 filedropper.com IN CNAME .
@@ -417,8 +419,6 @@ livebloggs.com IN CNAME .
 *.livebloggs.com IN CNAME .
 loca.lt IN CNAME .
 *.loca.lt IN CNAME .
-localhost.run IN CNAME .
-*.localhost.run IN CNAME .
 localto.net IN CNAME .
 *.localto.net IN CNAME .
 localtonet.com IN CNAME .
@@ -575,8 +575,6 @@ site.pro IN CNAME .
 *.site.pro IN CNAME .
 site123.me IN CNAME .
 *.site123.me IN CNAME .
-site44.com IN CNAME .
-*.site44.com IN CNAME .
 sitebeat.crazydomains.com IN CNAME .
 *.sitebeat.crazydomains.com IN CNAME .
 sitey.me IN CNAME .
